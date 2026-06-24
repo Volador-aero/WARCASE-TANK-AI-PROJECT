@@ -1,0 +1,23 @@
+[0.208s] Invoking command in '/home/adhithyan/tank_ai_ws/build/target_database': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/target_database -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/target_database
+[0.209s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.354s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.366s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.538s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.542s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.553s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.568s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.582s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.625s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.626s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.413s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.480s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[5.497s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[5.667s] -- Configuring done
+[5.693s] -- Generating done
+[5.703s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/target_database
+[5.718s] Invoked command in '/home/adhithyan/tank_ai_ws/build/target_database' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/target_database -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/target_database
+[5.721s] Invoking command in '/home/adhithyan/tank_ai_ws/build/target_database': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/target_database -- -j16 -l16
+[5.826s] Consolidate compiler generated dependencies of target target_database_node
+[5.852s] [ 12%] Building CXX object CMakeFiles/target_database_node.dir/src/target_database_node.cpp.o
+[251.485s] [ 25%] Linking CXX executable target_database_node
+[252.864s] [100%] Built target target_database_node

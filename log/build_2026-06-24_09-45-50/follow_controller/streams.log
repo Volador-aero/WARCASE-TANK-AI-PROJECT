@@ -1,0 +1,56 @@
+[0.285s] Invoking command in '/home/adhithyan/tank_ai_ws/build/follow_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/follow_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/follow_controller
+[1.191s] -- The C compiler identification is GNU 11.4.0
+[2.866s] -- The CXX compiler identification is GNU 11.4.0
+[4.085s] -- Detecting C compiler ABI info
+[4.581s] -- Detecting C compiler ABI info - done
+[4.598s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.599s] -- Detecting C compile features
+[4.599s] -- Detecting C compile features - done
+[4.606s] -- Detecting CXX compiler ABI info
+[5.051s] -- Detecting CXX compiler ABI info - done
+[5.067s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[5.068s] -- Detecting CXX compile features
+[5.069s] -- Detecting CXX compile features - done
+[5.075s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.376s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.500s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.541s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[5.949s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.962s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.982s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[6.006s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.049s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.164s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[6.168s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.702s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[10.797s] -- Found FastRTPS: /opt/ros/humble/include  
+[44.314s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[44.580s] -- Looking for pthread.h
+[58.583s] -- Looking for pthread.h - found
+[59.129s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[61.471s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[61.487s] -- Found Threads: TRUE  
+[62.438s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[62.972s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[63.241s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[63.481s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[64.256s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[84.319s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[84.491s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[84.491s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[84.491s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[85.867s] -- Configuring done
+[86.730s] -- Generating done
+[86.847s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/follow_controller
+[91.004s] Invoked command in '/home/adhithyan/tank_ai_ws/build/follow_controller' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/follow_controller -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/follow_controller
+[99.200s] Invoking command in '/home/adhithyan/tank_ai_ws/build/follow_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/follow_controller -- -j16 -l16
+[100.381s] [ 11%] Building CXX object CMakeFiles/follow_controller_node.dir/src/follow_controller_node.cpp.o
+[316.080s] [ 22%] Building CXX object CMakeFiles/follow_controller_node.dir/src/health_manager.cpp.o
+[342.986s] [ 33%] Building CXX object CMakeFiles/follow_controller_node.dir/src/log_manager.cpp.o
+[355.201s] [ 44%] Building CXX object CMakeFiles/follow_controller_node.dir/src/yaw_controller.cpp.o
+[355.204s] [ 55%] Building CXX object CMakeFiles/follow_controller_node.dir/src/geometry_manager.cpp.o
+[355.205s] [ 66%] Building CXX object CMakeFiles/follow_controller_node.dir/src/event_manager.cpp.o
+[355.210s] [ 88%] Building CXX object CMakeFiles/follow_controller_node.dir/src/velocity_controller.cpp.o
+[355.214s] [ 88%] Building CXX object CMakeFiles/follow_controller_node.dir/src/target_centering_manager.cpp.o
+[369.531s] [100%] Linking CXX executable follow_controller_node
+[371.987s] [100%] Built target follow_controller_node

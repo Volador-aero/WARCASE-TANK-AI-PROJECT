@@ -1,0 +1,179 @@
+[0.000000] (-) TimerEvent: {}
+[0.000281] (-) JobUnselected: {'identifier': 'follow_controller'}
+[0.000347] (-) JobUnselected: {'identifier': 'messages'}
+[0.000397] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000744] (-) JobUnselected: {'identifier': 'navigation_controller'}
+[0.000822] (-) JobUnselected: {'identifier': 'operator_interface'}
+[0.001104] (-) JobUnselected: {'identifier': 'search'}
+[0.001443] (-) JobUnselected: {'identifier': 'target_database'}
+[0.001603] (px4_interface) JobQueued: {'identifier': 'px4_interface', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages')])}
+[0.001802] (px4_interface) JobStarted: {'identifier': 'px4_interface'}
+[0.099814] (-) TimerEvent: {}
+[0.135536] (px4_interface) JobProgress: {'identifier': 'px4_interface', 'progress': 'cmake'}
+[0.141627] (px4_interface) Command: {'cmd': ['/usr/bin/cmake', '/home/adhithyan/tank_ai_ws/src/px4_interface', '-DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/px4_interface'], 'cwd': '/home/adhithyan/tank_ai_ws/build/px4_interface', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/31069_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/px4_interface'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[0.200018] (-) TimerEvent: {}
+[0.300467] (-) TimerEvent: {}
+[0.400884] (-) TimerEvent: {}
+[0.501209] (-) TimerEvent: {}
+[0.529970] (px4_interface) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.601448] (-) TimerEvent: {}
+[0.701894] (-) TimerEvent: {}
+[0.802260] (-) TimerEvent: {}
+[0.902651] (-) TimerEvent: {}
+[1.002993] (-) TimerEvent: {}
+[1.103383] (-) TimerEvent: {}
+[1.203796] (-) TimerEvent: {}
+[1.235443] (px4_interface) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.304050] (-) TimerEvent: {}
+[1.404485] (-) TimerEvent: {}
+[1.504996] (-) TimerEvent: {}
+[1.605403] (-) TimerEvent: {}
+[1.690521] (px4_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.705611] (-) TimerEvent: {}
+[1.805961] (-) TimerEvent: {}
+[1.906352] (-) TimerEvent: {}
+[1.934047] (px4_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.941951] (px4_interface) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.944223] (px4_interface) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.945088] (px4_interface) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.952085] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.006666] (-) TimerEvent: {}
+[2.107171] (-) TimerEvent: {}
+[2.184949] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.191098] (px4_interface) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.191610] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.191981] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.207411] (-) TimerEvent: {}
+[2.215341] (px4_interface) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.307607] (-) TimerEvent: {}
+[2.407968] (-) TimerEvent: {}
+[2.418762] (px4_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.508168] (-) TimerEvent: {}
+[2.583771] (px4_interface) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.608366] (-) TimerEvent: {}
+[2.708783] (-) TimerEvent: {}
+[2.809153] (-) TimerEvent: {}
+[2.864915] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.876150] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.895601] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.909377] (-) TimerEvent: {}
+[2.924933] (px4_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.957705] (px4_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[3.009646] (-) TimerEvent: {}
+[3.061047] (px4_interface) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[3.067600] (px4_interface) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[3.109860] (-) TimerEvent: {}
+[3.210279] (-) TimerEvent: {}
+[3.310802] (-) TimerEvent: {}
+[3.411248] (-) TimerEvent: {}
+[3.511716] (-) TimerEvent: {}
+[3.612156] (-) TimerEvent: {}
+[3.712624] (-) TimerEvent: {}
+[3.813065] (-) TimerEvent: {}
+[3.913459] (-) TimerEvent: {}
+[4.013849] (-) TimerEvent: {}
+[4.114281] (-) TimerEvent: {}
+[4.214796] (-) TimerEvent: {}
+[4.315234] (-) TimerEvent: {}
+[4.415656] (-) TimerEvent: {}
+[4.516029] (-) TimerEvent: {}
+[4.616432] (-) TimerEvent: {}
+[4.716839] (-) TimerEvent: {}
+[4.815672] (px4_interface) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.816994] (-) TimerEvent: {}
+[4.917359] (-) TimerEvent: {}
+[5.017829] (-) TimerEvent: {}
+[5.118193] (-) TimerEvent: {}
+[5.218569] (-) TimerEvent: {}
+[5.318915] (-) TimerEvent: {}
+[5.419195] (-) TimerEvent: {}
+[5.519560] (-) TimerEvent: {}
+[5.619921] (-) TimerEvent: {}
+[5.720305] (-) TimerEvent: {}
+[5.820803] (-) TimerEvent: {}
+[5.921295] (-) TimerEvent: {}
+[6.021690] (-) TimerEvent: {}
+[6.122042] (-) TimerEvent: {}
+[6.222513] (-) TimerEvent: {}
+[6.322917] (-) TimerEvent: {}
+[6.423359] (-) TimerEvent: {}
+[6.523796] (-) TimerEvent: {}
+[6.624098] (-) TimerEvent: {}
+[6.664481] (px4_interface) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[6.724313] (-) TimerEvent: {}
+[6.824708] (-) TimerEvent: {}
+[6.925076] (-) TimerEvent: {}
+[7.025433] (-) TimerEvent: {}
+[7.125875] (-) TimerEvent: {}
+[7.226299] (-) TimerEvent: {}
+[7.326722] (-) TimerEvent: {}
+[7.427056] (-) TimerEvent: {}
+[7.527418] (-) TimerEvent: {}
+[7.627848] (-) TimerEvent: {}
+[7.728190] (-) TimerEvent: {}
+[7.828601] (-) TimerEvent: {}
+[7.929063] (-) TimerEvent: {}
+[8.029908] (-) TimerEvent: {}
+[8.130245] (-) TimerEvent: {}
+[8.230557] (-) TimerEvent: {}
+[8.330975] (-) TimerEvent: {}
+[8.431342] (-) TimerEvent: {}
+[8.531694] (-) TimerEvent: {}
+[8.632047] (-) TimerEvent: {}
+[8.732351] (-) TimerEvent: {}
+[8.832673] (-) TimerEvent: {}
+[8.933011] (-) TimerEvent: {}
+[9.033363] (-) TimerEvent: {}
+[9.133678] (-) TimerEvent: {}
+[9.234016] (-) TimerEvent: {}
+[9.334451] (-) TimerEvent: {}
+[9.434887] (-) TimerEvent: {}
+[9.535184] (-) TimerEvent: {}
+[9.635493] (-) TimerEvent: {}
+[9.735883] (-) TimerEvent: {}
+[9.836468] (-) TimerEvent: {}
+[9.936893] (-) TimerEvent: {}
+[10.037310] (-) TimerEvent: {}
+[10.137653] (-) TimerEvent: {}
+[10.208269] (px4_interface) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[10.227887] (px4_interface) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[10.237868] (-) TimerEvent: {}
+[10.338199] (-) TimerEvent: {}
+[10.438563] (-) TimerEvent: {}
+[10.469049] (px4_interface) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[10.469899] (px4_interface) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.538709] (-) TimerEvent: {}
+[10.639019] (-) TimerEvent: {}
+[10.679874] (px4_interface) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[10.681348] (px4_interface) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[10.739199] (-) TimerEvent: {}
+[10.785141] (px4_interface) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[10.816770] (px4_interface) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[10.839397] (-) TimerEvent: {}
+[10.862532] (px4_interface) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[10.881921] (px4_interface) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[10.939694] (-) TimerEvent: {}
+[11.040120] (-) TimerEvent: {}
+[11.058693] (px4_interface) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[11.140327] (-) TimerEvent: {}
+[11.140700] (px4_interface) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[11.143663] (px4_interface) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[11.143917] (px4_interface) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[11.149116] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[11.174774] (px4_interface) StdoutLine: {'line': b'-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)\n'}
+[11.240537] (-) TimerEvent: {}
+[11.340877] (-) TimerEvent: {}
+[11.441194] (-) TimerEvent: {}
+[11.464488] (px4_interface) StderrLine: {'line': b'CMake Error at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:229 (message):\n'}
+[11.464977] (px4_interface) StderrLine: {'line': b'  Packages installing interfaces must include\n'}
+[11.465120] (px4_interface) StderrLine: {'line': b"  '<member_of_group>rosidl_interface_packages</member_of_group>' in their\n"}
+[11.465208] (px4_interface) StderrLine: {'line': b'  package.xml\n'}
+[11.465276] (px4_interface) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[11.465329] (px4_interface) StderrLine: {'line': b'  CMakeLists.txt:21 (rosidl_generate_interfaces)\n'}
+[11.465369] (px4_interface) StderrLine: {'line': b'\n'}
+[11.465407] (px4_interface) StderrLine: {'line': b'\n'}
+[11.465443] (px4_interface) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[11.465488] (px4_interface) StdoutLine: {'line': b'See also "/home/adhithyan/tank_ai_ws/build/px4_interface/CMakeFiles/CMakeOutput.log".\n'}
+[11.479872] (px4_interface) CommandEnded: {'returncode': 1}
+[11.521355] (px4_interface) JobEnded: {'identifier': 'px4_interface', 'rc': 1}
+[11.532249] (-) EventReactorShutdown: {}

@@ -1,0 +1,26 @@
+[0.154s] Invoking command in '/home/adhithyan/tank_ai_ws/build/navigation_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/navigation_controller -- -j16 -l16
+[0.306s] [100%] Built target navigation_controller_node
+[0.363s] Invoked command in '/home/adhithyan/tank_ai_ws/build/navigation_controller' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/navigation_controller -- -j16 -l16
+[0.365s] Invoking command in '/home/adhithyan/tank_ai_ws/build/navigation_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/navigation_controller
+[0.430s] -- Install configuration: ""
+[0.430s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/lib/navigation_controller/navigation_controller_node
+[0.430s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/config
+[0.431s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/config/navigation_controller.yaml
+[0.431s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/launch
+[0.431s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/launch/navigation_controller.launch.py
+[0.432s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/ament_index/resource_index/package_run_dependencies/navigation_controller
+[0.432s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/ament_index/resource_index/parent_prefix_path/navigation_controller
+[0.436s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/environment/ament_prefix_path.sh
+[0.439s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/environment/ament_prefix_path.dsv
+[0.439s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/environment/path.sh
+[0.441s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/environment/path.dsv
+[0.441s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/local_setup.bash
+[0.442s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/local_setup.sh
+[0.443s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/local_setup.zsh
+[0.443s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/local_setup.dsv
+[0.444s] -- Installing: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/package.dsv
+[0.444s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/ament_index/resource_index/packages/navigation_controller
+[0.445s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/cmake/navigation_controllerConfig.cmake
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/cmake/navigation_controllerConfig-version.cmake
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/navigation_controller/share/navigation_controller/package.xml
+[0.535s] Invoked command in '/home/adhithyan/tank_ai_ws/build/navigation_controller' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/navigation_controller

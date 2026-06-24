@@ -1,0 +1,193 @@
+[0.000000] (-) TimerEvent: {}
+[0.000267] (-) JobUnselected: {'identifier': 'follow_controller'}
+[0.000333] (-) JobUnselected: {'identifier': 'messages'}
+[0.000393] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000469] (-) JobUnselected: {'identifier': 'navigation_controller'}
+[0.000532] (-) JobUnselected: {'identifier': 'operator_interface'}
+[0.000588] (-) JobUnselected: {'identifier': 'px4_interface'}
+[0.000647] (-) JobUnselected: {'identifier': 'search'}
+[0.000700] (-) JobUnselected: {'identifier': 'simulation'}
+[0.000747] (-) JobUnselected: {'identifier': 'target_database'}
+[0.000793] (-) JobUnselected: {'identifier': 'tracker'}
+[0.001067] (detector) JobQueued: {'identifier': 'detector', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages'), ('px4_interface', '/home/adhithyan/tank_ai_ws/install/px4_interface')])}
+[0.001269] (detector) JobStarted: {'identifier': 'detector'}
+[0.099129] (-) TimerEvent: {}
+[0.199543] (-) TimerEvent: {}
+[0.232363] (detector) JobProgress: {'identifier': 'detector', 'progress': 'cmake'}
+[0.233225] (detector) JobProgress: {'identifier': 'detector', 'progress': 'build'}
+[0.234560] (detector) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/adhithyan/tank_ai_ws/build/detector', '--', '-j16', '-l16'], 'cwd': '/home/adhithyan/tank_ai_ws/build/detector', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/45365_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/detector'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[0.299728] (-) TimerEvent: {}
+[0.322365] (detector) StdoutLine: {'line': b'[ 18%] Built target camera_node\n'}
+[0.334412] (detector) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target detector_node\n'}
+[0.361699] (detector) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/detector_node.dir/src/inference_manager.cpp.o\n'}
+[0.399905] (-) TimerEvent: {}
+[0.500266] (-) TimerEvent: {}
+[0.600647] (-) TimerEvent: {}
+[0.700971] (-) TimerEvent: {}
+[0.801339] (-) TimerEvent: {}
+[0.901714] (-) TimerEvent: {}
+[1.001959] (-) TimerEvent: {}
+[1.102281] (-) TimerEvent: {}
+[1.202673] (-) TimerEvent: {}
+[1.303034] (-) TimerEvent: {}
+[1.403448] (-) TimerEvent: {}
+[1.503846] (-) TimerEvent: {}
+[1.604338] (-) TimerEvent: {}
+[1.704654] (-) TimerEvent: {}
+[1.805036] (-) TimerEvent: {}
+[1.905439] (-) TimerEvent: {}
+[2.005829] (-) TimerEvent: {}
+[2.106291] (-) TimerEvent: {}
+[2.206690] (-) TimerEvent: {}
+[2.306994] (-) TimerEvent: {}
+[2.407304] (-) TimerEvent: {}
+[2.507625] (-) TimerEvent: {}
+[2.607952] (-) TimerEvent: {}
+[2.708335] (-) TimerEvent: {}
+[2.808656] (-) TimerEvent: {}
+[2.908953] (-) TimerEvent: {}
+[3.009354] (-) TimerEvent: {}
+[3.109723] (-) TimerEvent: {}
+[3.209975] (-) TimerEvent: {}
+[3.310259] (-) TimerEvent: {}
+[3.410686] (-) TimerEvent: {}
+[3.511021] (-) TimerEvent: {}
+[3.611385] (-) TimerEvent: {}
+[3.711728] (-) TimerEvent: {}
+[3.811998] (-) TimerEvent: {}
+[3.912328] (-) TimerEvent: {}
+[4.012669] (-) TimerEvent: {}
+[4.113103] (-) TimerEvent: {}
+[4.213536] (-) TimerEvent: {}
+[4.313877] (-) TimerEvent: {}
+[4.414250] (-) TimerEvent: {}
+[4.514704] (-) TimerEvent: {}
+[4.615067] (-) TimerEvent: {}
+[4.715515] (-) TimerEvent: {}
+[4.815838] (-) TimerEvent: {}
+[4.916149] (-) TimerEvent: {}
+[5.016471] (-) TimerEvent: {}
+[5.116817] (-) TimerEvent: {}
+[5.217223] (-) TimerEvent: {}
+[5.317696] (-) TimerEvent: {}
+[5.418455] (-) TimerEvent: {}
+[5.519056] (-) TimerEvent: {}
+[5.619440] (-) TimerEvent: {}
+[5.719758] (-) TimerEvent: {}
+[5.820155] (-) TimerEvent: {}
+[5.920485] (-) TimerEvent: {}
+[6.020818] (-) TimerEvent: {}
+[6.121170] (-) TimerEvent: {}
+[6.221508] (-) TimerEvent: {}
+[6.321840] (-) TimerEvent: {}
+[6.422189] (-) TimerEvent: {}
+[6.522522] (-) TimerEvent: {}
+[6.622819] (-) TimerEvent: {}
+[6.723126] (-) TimerEvent: {}
+[6.823535] (-) TimerEvent: {}
+[6.923941] (-) TimerEvent: {}
+[7.024248] (-) TimerEvent: {}
+[7.124598] (-) TimerEvent: {}
+[7.224908] (-) TimerEvent: {}
+[7.325242] (-) TimerEvent: {}
+[7.425608] (-) TimerEvent: {}
+[7.526020] (-) TimerEvent: {}
+[7.626351] (-) TimerEvent: {}
+[7.726676] (-) TimerEvent: {}
+[7.827008] (-) TimerEvent: {}
+[7.927294] (-) TimerEvent: {}
+[8.027656] (-) TimerEvent: {}
+[8.128037] (-) TimerEvent: {}
+[8.228389] (-) TimerEvent: {}
+[8.328723] (-) TimerEvent: {}
+[8.429122] (-) TimerEvent: {}
+[8.529521] (-) TimerEvent: {}
+[8.629869] (-) TimerEvent: {}
+[8.730208] (-) TimerEvent: {}
+[8.830540] (-) TimerEvent: {}
+[8.930974] (-) TimerEvent: {}
+[9.031339] (-) TimerEvent: {}
+[9.131678] (-) TimerEvent: {}
+[9.231989] (-) TimerEvent: {}
+[9.332319] (-) TimerEvent: {}
+[9.432762] (-) TimerEvent: {}
+[9.533240] (-) TimerEvent: {}
+[9.633616] (-) TimerEvent: {}
+[9.733950] (-) TimerEvent: {}
+[9.834299] (-) TimerEvent: {}
+[9.934740] (-) TimerEvent: {}
+[10.035124] (-) TimerEvent: {}
+[10.135538] (-) TimerEvent: {}
+[10.235871] (-) TimerEvent: {}
+[10.336177] (-) TimerEvent: {}
+[10.436509] (-) TimerEvent: {}
+[10.536836] (-) TimerEvent: {}
+[10.637176] (-) TimerEvent: {}
+[10.737513] (-) TimerEvent: {}
+[10.837886] (-) TimerEvent: {}
+[10.938254] (-) TimerEvent: {}
+[11.038588] (-) TimerEvent: {}
+[11.138917] (-) TimerEvent: {}
+[11.239272] (-) TimerEvent: {}
+[11.339740] (-) TimerEvent: {}
+[11.440219] (-) TimerEvent: {}
+[11.540650] (-) TimerEvent: {}
+[11.640972] (-) TimerEvent: {}
+[11.741403] (-) TimerEvent: {}
+[11.841761] (-) TimerEvent: {}
+[11.942112] (-) TimerEvent: {}
+[12.042434] (-) TimerEvent: {}
+[12.142695] (-) TimerEvent: {}
+[12.243030] (-) TimerEvent: {}
+[12.343372] (-) TimerEvent: {}
+[12.443728] (-) TimerEvent: {}
+[12.544060] (-) TimerEvent: {}
+[12.643983] (detector) StdoutLine: {'line': b'[ 36%] Linking CXX executable detector_node\n'}
+[12.644498] (-) TimerEvent: {}
+[12.744744] (-) TimerEvent: {}
+[12.845042] (-) TimerEvent: {}
+[12.945403] (-) TimerEvent: {}
+[13.045687] (-) TimerEvent: {}
+[13.145990] (-) TimerEvent: {}
+[13.246337] (-) TimerEvent: {}
+[13.346654] (-) TimerEvent: {}
+[13.446982] (-) TimerEvent: {}
+[13.547292] (-) TimerEvent: {}
+[13.647654] (-) TimerEvent: {}
+[13.748473] (-) TimerEvent: {}
+[13.848921] (-) TimerEvent: {}
+[13.949611] (-) TimerEvent: {}
+[14.049927] (-) TimerEvent: {}
+[14.150329] (-) TimerEvent: {}
+[14.250671] (-) TimerEvent: {}
+[14.285682] (detector) StdoutLine: {'line': b'[100%] Built target detector_node\n'}
+[14.303962] (detector) CommandEnded: {'returncode': 0}
+[14.306023] (detector) JobProgress: {'identifier': 'detector', 'progress': 'install'}
+[14.319914] (detector) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/adhithyan/tank_ai_ws/build/detector'], 'cwd': '/home/adhithyan/tank_ai_ws/build/detector', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/45365_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/detector'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[14.330539] (detector) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[14.330957] (detector) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/detector/lib/detector/detector_node\n'}
+[14.347481] (detector) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/detector/lib/detector/detector_node" to ""\n'}
+[14.347774] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/lib/detector/camera_node\n'}
+[14.348775] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/config\n'}
+[14.349527] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/config/detector.yaml\n'}
+[14.349656] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/launch\n'}
+[14.349727] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/launch/detector.launch.py\n'}
+[14.349791] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/package_run_dependencies/detector\n'}
+[14.349854] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/parent_prefix_path/detector\n'}
+[14.349961] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/ament_prefix_path.sh\n'}
+[14.350044] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/ament_prefix_path.dsv\n'}
+[14.350114] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/path.sh\n'}
+[14.350175] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/path.dsv\n'}
+[14.350235] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.bash\n'}
+[14.350294] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.sh\n'}
+[14.350369] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.zsh\n'}
+[14.350426] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.dsv\n'}
+[14.350480] (detector) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/package.dsv\n'}
+[14.350878] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/packages/detector\n'}
+[14.351081] (-) TimerEvent: {}
+[14.351109] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/cmake/detectorConfig.cmake\n'}
+[14.351228] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/cmake/detectorConfig-version.cmake\n'}
+[14.351350] (detector) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/package.xml\n'}
+[14.354118] (detector) CommandEnded: {'returncode': 0}
+[14.375576] (detector) JobEnded: {'identifier': 'detector', 'rc': 0}
+[14.377076] (-) EventReactorShutdown: {}

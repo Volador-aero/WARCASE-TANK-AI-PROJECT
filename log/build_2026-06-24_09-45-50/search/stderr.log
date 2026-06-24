@@ -1,0 +1,6 @@
+c++: fatal error: Killed signal terminated program cc1plus
+compilation terminated.
+gmake[2]: *** [CMakeFiles/search_node.dir/build.make:160: CMakeFiles/search_node.dir/src/log_manager.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/search_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

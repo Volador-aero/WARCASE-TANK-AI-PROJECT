@@ -1,0 +1,67 @@
+[0.136s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/mission_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/mission_manager
+[0.220s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.410s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.447s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.662s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.668s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.685s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.707s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.734s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.807s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.811s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.219s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.327s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[5.394s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[5.456s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.589s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.589s] -- Configured cppcheck include dirs: /home/adhithyan/tank_ai_ws/src/mission_manager/include
+[5.589s] -- Configured cppcheck exclude dirs and/or files: 
+[5.590s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.591s] -- Added test 'lint_cmake' to check CMake code style
+[5.592s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.596s] -- Added test 'uncrustify' to check C / C++ code style
+[5.596s] -- Configured uncrustify additional arguments: 
+[5.597s] -- Added test 'xmllint' to check XML markup files
+[5.602s] -- Configuring done
+[5.636s] -- Generating done
+[5.647s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/mission_manager
+[5.668s] Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/mission_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/mission_manager
+[5.672s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[5.780s] Consolidate compiler generated dependencies of target mission_manager_node
+[5.815s] [ 10%] Building CXX object CMakeFiles/mission_manager_node.dir/src/mission_manager_node.cpp.o
+[5.815s] [ 20%] Building CXX object CMakeFiles/mission_manager_node.dir/src/action_manager.cpp.o
+[20.676s] [ 30%] Linking CXX executable mission_manager_node
+[21.749s] [100%] Built target mission_manager_node
+[21.767s] Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[21.769s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/mission_manager
+[21.779s] -- Install configuration: ""
+[21.779s] -- Execute custom install script
+[21.780s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/lib/mission_manager/mission_manager_node
+[21.795s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/action_manager.hpp
+[21.810s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/command_manager.hpp
+[21.824s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/event_ids.hpp
+[21.836s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/event_processor.hpp
+[21.849s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/failure_manager.hpp
+[21.862s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/health_manager.hpp
+[21.874s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/log_manager.hpp
+[21.890s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/state_machine.hpp
+[21.911s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/transition_manager.hpp
+[21.926s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/launch/mission_manager.launch.py
+[21.941s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/config/mission_manager.yaml
+[21.956s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/docs/mission_manager_design.md
+[21.971s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/package_run_dependencies/mission_manager
+[21.987s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/parent_prefix_path/mission_manager
+[22.004s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/ament_prefix_path.sh
+[22.018s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/ament_prefix_path.dsv
+[22.033s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/path.sh
+[22.048s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/path.dsv
+[22.063s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.bash
+[22.079s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.sh
+[22.094s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.zsh
+[22.109s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.dsv
+[22.125s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.dsv
+[22.140s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/packages/mission_manager
+[22.153s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/cmake/mission_managerConfig.cmake
+[22.170s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/cmake/mission_managerConfig-version.cmake
+[22.186s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.xml
+[22.203s] Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/mission_manager

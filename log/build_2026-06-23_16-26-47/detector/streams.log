@@ -1,0 +1,68 @@
+[0.124s] Invoking command in '/home/adhithyan/tank_ai_ws/build/detector': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/detector -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/detector
+[0.337s] -- The C compiler identification is GNU 11.4.0
+[0.962s] -- The CXX compiler identification is GNU 11.4.0
+[1.521s] -- Detecting C compiler ABI info
+[1.759s] -- Detecting C compiler ABI info - done
+[1.770s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.770s] -- Detecting C compile features
+[1.771s] -- Detecting C compile features - done
+[1.776s] -- Detecting CXX compiler ABI info
+[2.036s] -- Detecting CXX compiler ABI info - done
+[2.043s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.044s] -- Detecting CXX compile features
+[2.044s] -- Detecting CXX compile features - done
+[2.047s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.255s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.379s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.625s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.631s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.641s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.653s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.673s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.720s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[2.723s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.506s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.447s] -- Found FastRTPS: /opt/ros/humble/include  
+[9.962s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[9.974s] -- Looking for pthread.h
+[10.195s] -- Looking for pthread.h - found
+[10.195s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[10.416s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[10.418s] -- Found Threads: TRUE  
+[10.475s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[10.518s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[10.563s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[10.587s] -- Found OpenCV: /usr (found version "4.5.4") 
+[10.671s] -- Configuring done
+[10.713s] -- Generating done
+[10.724s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/detector
+[10.742s] Invoked command in '/home/adhithyan/tank_ai_ws/build/detector' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/detector -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/detector
+[10.746s] Invoking command in '/home/adhithyan/tank_ai_ws/build/detector': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/detector -- -j16 -l16
+[10.826s] [  9%] Building CXX object CMakeFiles/detector_node.dir/src/detector_node.cpp.o
+[10.827s] [ 18%] Building CXX object CMakeFiles/detector_node.dir/src/preprocessing_manager.cpp.o
+[10.829s] [ 27%] Building CXX object CMakeFiles/detector_node.dir/src/log_manager.cpp.o
+[10.832s] [ 36%] Building CXX object CMakeFiles/detector_node.dir/src/image_manager.cpp.o
+[10.838s] [ 54%] Building CXX object CMakeFiles/detector_node.dir/src/post_processing_manager.cpp.o
+[10.838s] [ 54%] Building CXX object CMakeFiles/detector_node.dir/src/inference_manager.cpp.o
+[10.838s] [ 63%] Building CXX object CMakeFiles/camera_node.dir/src/camera_node.cpp.o
+[10.838s] [ 81%] Building CXX object CMakeFiles/detector_node.dir/src/event_manager.cpp.o
+[10.838s] [ 81%] Building CXX object CMakeFiles/detector_node.dir/src/health_manager.cpp.o
+[11.562s] In file included from /home/adhithyan/tank_ai_ws/src/detector/src/inference_manager.cpp:1:
+[11.563s] /home/adhithyan/tank_ai_ws/src/detector/include/detector/inference_manager.hpp:9:10: fatal error: px4_interface/msg/telemetry_state.hpp: No such file or directory
+[11.563s]     9 | #include "px4_interface/msg/telemetry_state.hpp"
+[11.563s]       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11.563s] compilation terminated.
+[11.573s] gmake[2]: *** [CMakeFiles/detector_node.dir/build.make:118: CMakeFiles/detector_node.dir/src/inference_manager.cpp.o] Error 1
+[11.574s] gmake[2]: *** Waiting for unfinished jobs....
+[11.577s] In file included from /home/adhithyan/tank_ai_ws/src/detector/include/detector/detector_node.hpp:11,
+[11.577s]                  from /home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp:1:
+[11.577s] /home/adhithyan/tank_ai_ws/src/detector/include/detector/inference_manager.hpp:9:10: fatal error: px4_interface/msg/telemetry_state.hpp: No such file or directory
+[11.578s]     9 | #include "px4_interface/msg/telemetry_state.hpp"
+[11.578s]       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[11.578s] compilation terminated.
+[11.588s] gmake[2]: *** [CMakeFiles/detector_node.dir/build.make:76: CMakeFiles/detector_node.dir/src/detector_node.cpp.o] Error 1
+[20.395s] [ 90%] Linking CXX executable camera_node
+[21.597s] [ 90%] Built target camera_node
+[24.550s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detector_node.dir/all] Error 2
+[24.550s] gmake: *** [Makefile:146: all] Error 2
+[24.558s] Invoked command in '/home/adhithyan/tank_ai_ws/build/detector' returned '2': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/detector -- -j16 -l16

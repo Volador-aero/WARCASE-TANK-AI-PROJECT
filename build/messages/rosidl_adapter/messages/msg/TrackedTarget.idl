@@ -1,0 +1,45 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from messages/msg/TrackedTarget.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+#include "std_msgs/msg/Header.idl"
+
+module messages {
+  module msg {
+    struct TrackedTarget {
+      std_msgs::msg::Header header;
+
+      uint32 interface_version;
+
+      uint32 target_id;
+
+      uint32 class_id;
+
+      string class_name;
+
+      geometry_msgs::msg::Point position;
+
+      geometry_msgs::msg::Vector3 velocity;
+
+      float confidence;
+
+      float age_seconds;
+
+      boolean selected;
+
+      boolean destroyed;
+
+      string frame_id;
+
+      string sensor_source;
+
+      float thermal_confidence;
+
+      float segmentation_confidence;
+
+      float damage_probability;
+    };
+  };
+};

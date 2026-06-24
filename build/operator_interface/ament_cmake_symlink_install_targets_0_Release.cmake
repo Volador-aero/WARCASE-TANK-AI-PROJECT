@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/adhithyan/tank_ai_ws/build/operator_interface/operator_interface_node" "TARGETS" "operator_interface_node" "DESTINATION" "lib/operator_interface")

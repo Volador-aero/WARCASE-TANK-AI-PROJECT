@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from messages/action/FollowTarget.action
+// generated code does not contain a copyright notice
+
+
+module messages {
+  module action {
+    struct FollowTarget_Goal {
+      uint32 target_id;
+
+      float desired_distance;
+    };
+    struct FollowTarget_Result {
+      boolean success;
+
+      string reason;
+    };
+    struct FollowTarget_Feedback {
+      float current_distance;
+
+      float target_speed;
+
+      float tracking_error;
+    };
+  };
+};

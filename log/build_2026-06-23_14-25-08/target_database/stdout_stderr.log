@@ -1,0 +1,75 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/adhithyan/tank_ai_ws/build/target_database
+[ 12%] Building CXX object CMakeFiles/target_database_node.dir/src/target_store.cpp.o
+[ 25%] Building CXX object CMakeFiles/target_database_node.dir/src/history_manager.cpp.o
+[ 37%] Building CXX object CMakeFiles/target_database_node.dir/src/track_manager.cpp.o
+[ 50%] Building CXX object CMakeFiles/target_database_node.dir/src/age_manager.cpp.o
+[ 62%] Building CXX object CMakeFiles/target_database_node.dir/src/target_database_node.cpp.o
+[ 75%] Building CXX object CMakeFiles/target_database_node.dir/src/event_manager.cpp.o
+[ 87%] Building CXX object CMakeFiles/target_database_node.dir/src/health_manager.cpp.o
+[100%] Linking CXX executable target_database_node
+[100%] Built target target_database_node
+-- Install configuration: ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/lib/target_database/target_database_node
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/target_database/lib/target_database/target_database_node" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/age_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/target_store.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/target_record.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/event_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/track_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/history_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/health_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/launch
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/launch/target_database.launch.py
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/config
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/config/target_database.yaml
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/ament_index/resource_index/package_run_dependencies/target_database
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/ament_index/resource_index/parent_prefix_path/target_database
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/ament_prefix_path.sh
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/ament_prefix_path.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/path.sh
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/path.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.bash
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.sh
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.zsh
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/package.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/ament_index/resource_index/packages/target_database
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/cmake/target_databaseConfig.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/cmake/target_databaseConfig-version.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/package.xml

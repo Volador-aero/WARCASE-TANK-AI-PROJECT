@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from messages/msg/HealthStatus.msg
+// generated code does not contain a copyright notice
+
+#include "std_msgs/msg/Header.idl"
+
+module messages {
+  module msg {
+    struct HealthStatus {
+      std_msgs::msg::Header header;
+
+      uint32 interface_version;
+
+      string node_name;
+
+      boolean alive;
+
+      float fps;
+
+      float latency_ms;
+
+      float cpu_usage;
+
+      float memory_usage;
+
+      uint32 error_count;
+    };
+  };
+};

@@ -1,0 +1,6 @@
+Invoking command in '/home/adhithyan/tank_ai_ws/build/simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/simulation -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/simulation
+Invoked command in '/home/adhithyan/tank_ai_ws/build/simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/simulation -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/simulation
+Invoking command in '/home/adhithyan/tank_ai_ws/build/simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/simulation -- -j16 -l16
+Invoked command in '/home/adhithyan/tank_ai_ws/build/simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/simulation -- -j16 -l16
+Invoking command in '/home/adhithyan/tank_ai_ws/build/simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/simulation
+Invoked command in '/home/adhithyan/tank_ai_ws/build/simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/simulation

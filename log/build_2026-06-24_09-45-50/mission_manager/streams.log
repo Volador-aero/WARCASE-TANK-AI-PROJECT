@@ -1,0 +1,60 @@
+[0.380s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/mission_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/mission_manager
+[1.194s] -- The C compiler identification is GNU 11.4.0
+[2.775s] -- The CXX compiler identification is GNU 11.4.0
+[3.899s] -- Detecting C compiler ABI info
+[4.340s] -- Detecting C compiler ABI info - done
+[4.357s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.358s] -- Detecting C compile features
+[4.358s] -- Detecting C compile features - done
+[4.367s] -- Detecting CXX compiler ABI info
+[4.805s] -- Detecting CXX compiler ABI info - done
+[4.822s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.822s] -- Detecting CXX compile features
+[4.823s] -- Detecting CXX compile features - done
+[4.828s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.139s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.272s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.319s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[5.594s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.603s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.617s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.640s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.671s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.761s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.768s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.658s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[10.007s] -- Found FastRTPS: /opt/ros/humble/include  
+[13.665s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[13.683s] -- Looking for pthread.h
+[13.989s] -- Looking for pthread.h - found
+[13.992s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[15.142s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[15.150s] -- Found Threads: TRUE  
+[15.309s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[15.396s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[15.514s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[15.840s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[15.840s] -- Configured cppcheck include dirs: /home/adhithyan/tank_ai_ws/src/mission_manager/include
+[15.841s] -- Configured cppcheck exclude dirs and/or files: 
+[15.846s] -- Added test 'flake8' to check Python code syntax and style conventions
+[15.853s] -- Added test 'lint_cmake' to check CMake code style
+[15.856s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[15.864s] -- Added test 'uncrustify' to check C / C++ code style
+[15.864s] -- Configured uncrustify additional arguments: 
+[15.868s] -- Added test 'xmllint' to check XML markup files
+[15.874s] -- Configuring done
+[15.991s] -- Generating done
+[16.011s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/mission_manager
+[16.080s] Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/mission_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/mission_manager
+[16.091s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[16.639s] [ 10%] Building CXX object CMakeFiles/mission_manager_node.dir/src/mission_manager_node.cpp.o
+[16.706s] [ 20%] Building CXX object CMakeFiles/mission_manager_node.dir/src/state_machine.cpp.o
+[16.707s] [ 30%] Building CXX object CMakeFiles/mission_manager_node.dir/src/event_processor.cpp.o
+[16.717s] [ 40%] Building CXX object CMakeFiles/mission_manager_node.dir/src/transition_manager.cpp.o
+[16.722s] [ 50%] Building CXX object CMakeFiles/mission_manager_node.dir/src/action_manager.cpp.o
+[16.756s] [ 60%] Building CXX object CMakeFiles/mission_manager_node.dir/src/failure_manager.cpp.o
+[16.823s] [ 70%] Building CXX object CMakeFiles/mission_manager_node.dir/src/health_manager.cpp.o
+[16.998s] [ 80%] Building CXX object CMakeFiles/mission_manager_node.dir/src/command_manager.cpp.o
+[17.091s] [ 90%] Building CXX object CMakeFiles/mission_manager_node.dir/src/log_manager.cpp.o
+[354.786s] [100%] Linking CXX executable mission_manager_node
+[357.976s] [100%] Built target mission_manager_node

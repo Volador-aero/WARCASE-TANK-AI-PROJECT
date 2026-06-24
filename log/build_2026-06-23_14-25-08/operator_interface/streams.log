@@ -1,0 +1,83 @@
+[0.127s] Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/operator_interface -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/operator_interface
+[0.337s] -- The C compiler identification is GNU 11.4.0
+[1.117s] -- The CXX compiler identification is GNU 11.4.0
+[1.736s] -- Detecting C compiler ABI info
+[1.976s] -- Detecting C compiler ABI info - done
+[1.986s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.987s] -- Detecting C compile features
+[1.987s] -- Detecting C compile features - done
+[1.992s] -- Detecting CXX compiler ABI info
+[2.250s] -- Detecting CXX compiler ABI info - done
+[2.261s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.262s] -- Detecting CXX compile features
+[2.263s] -- Detecting CXX compile features - done
+[2.267s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.542s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.699s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.922s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.929s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.942s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.959s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.985s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.081s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.089s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.176s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.274s] -- Found FastRTPS: /opt/ros/humble/include  
+[7.203s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.225s] -- Looking for pthread.h
+[7.451s] -- Looking for pthread.h - found
+[7.452s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[7.684s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[7.686s] -- Found Threads: TRUE  
+[7.798s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[7.892s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[8.038s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[8.038s] -- Configured cppcheck include dirs: /home/adhithyan/tank_ai_ws/src/operator_interface/include
+[8.038s] -- Configured cppcheck exclude dirs and/or files: 
+[8.041s] -- Added test 'flake8' to check Python code syntax and style conventions
+[8.044s] -- Added test 'lint_cmake' to check CMake code style
+[8.047s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[8.052s] -- Added test 'uncrustify' to check C / C++ code style
+[8.052s] -- Configured uncrustify additional arguments: 
+[8.054s] -- Added test 'xmllint' to check XML markup files
+[8.060s] -- Configuring done
+[8.095s] -- Generating done
+[8.105s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/operator_interface
+[8.123s] Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/operator_interface -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/operator_interface
+[8.126s] Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/operator_interface -- -j16 -l16
+[8.240s] [ 12%] Building CXX object CMakeFiles/operator_interface_node.dir/src/operator_interface_node.cpp.o
+[8.240s] [ 37%] Building CXX object CMakeFiles/operator_interface_node.dir/src/health_manager.cpp.o
+[8.240s] [ 37%] Building CXX object CMakeFiles/operator_interface_node.dir/src/event_manager.cpp.o
+[8.241s] [ 50%] Building CXX object CMakeFiles/operator_interface_node.dir/src/log_manager.cpp.o
+[8.241s] [ 75%] Building CXX object CMakeFiles/operator_interface_node.dir/src/target_display_manager.cpp.o
+[8.241s] [ 75%] Building CXX object CMakeFiles/operator_interface_node.dir/src/command_manager.cpp.o
+[8.241s] [ 87%] Building CXX object CMakeFiles/operator_interface_node.dir/src/selection_manager.cpp.o
+[53.963s] [100%] Linking CXX executable operator_interface_node
+[55.734s] [100%] Built target operator_interface_node
+[55.835s] Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/operator_interface -- -j16 -l16
+[55.894s] Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/operator_interface
+[55.923s] -- Install configuration: ""
+[55.927s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/lib/operator_interface/operator_interface_node
+[55.944s] -- Set runtime path of "/home/adhithyan/tank_ai_ws/install/operator_interface/lib/operator_interface/operator_interface_node" to ""
+[55.945s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/config
+[55.948s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/config/operator_interface.yaml
+[55.950s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/launch
+[55.951s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/launch/operator_interface.launch.py
+[55.952s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/docs
+[55.954s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/docs/operator_interface_design.md
+[55.960s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/ament_index/resource_index/package_run_dependencies/operator_interface
+[55.963s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/ament_index/resource_index/parent_prefix_path/operator_interface
+[55.966s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/ament_prefix_path.sh
+[55.967s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/ament_prefix_path.dsv
+[55.968s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/path.sh
+[55.969s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/path.dsv
+[55.969s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.bash
+[55.970s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.sh
+[55.971s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.zsh
+[55.971s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.dsv
+[55.972s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.dsv
+[55.974s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/ament_index/resource_index/packages/operator_interface
+[55.976s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/cmake/operator_interfaceConfig.cmake
+[55.977s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/cmake/operator_interfaceConfig-version.cmake
+[55.977s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.xml
+[55.988s] Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/operator_interface

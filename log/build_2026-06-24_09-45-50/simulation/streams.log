@@ -1,0 +1,48 @@
+[0.024s] Invoking command in '/home/adhithyan/tank_ai_ws/build/simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/simulation
+[0.452s] -- The C compiler identification is GNU 11.4.0
+[1.496s] -- The CXX compiler identification is GNU 11.4.0
+[2.086s] -- Detecting C compiler ABI info
+[2.336s] -- Detecting C compiler ABI info - done
+[2.345s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.346s] -- Detecting C compile features
+[2.350s] -- Detecting C compile features - done
+[2.356s] -- Detecting CXX compiler ABI info
+[2.632s] -- Detecting CXX compiler ABI info - done
+[2.644s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.644s] -- Detecting CXX compile features
+[2.645s] -- Detecting CXX compile features - done
+[2.666s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.921s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.048s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.238s] -- Configuring done
+[3.249s] -- Generating done
+[3.254s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/simulation
+[3.263s] Invoked command in '/home/adhithyan/tank_ai_ws/build/simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/simulation -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/simulation
+[3.266s] Invoking command in '/home/adhithyan/tank_ai_ws/build/simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/simulation -- -j16 -l16
+[3.339s] Invoked command in '/home/adhithyan/tank_ai_ws/build/simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/simulation -- -j16 -l16
+[3.358s] Invoking command in '/home/adhithyan/tank_ai_ws/build/simulation': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/simulation
+[3.373s] -- Install configuration: ""
+[3.374s] -- Execute custom install script
+[3.377s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/launch/gazebo.launch.py
+[3.394s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/launch/simulation.launch.py
+[3.410s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/launch/sitl.launch.py
+[3.428s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/worlds/uav_world.world
+[3.448s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/models/uav_target/model.config
+[3.465s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/models/uav_target/model.sdf
+[3.483s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/configs/simulation_config.yaml
+[3.501s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/ament_index/resource_index/package_run_dependencies/simulation
+[3.520s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/ament_index/resource_index/parent_prefix_path/simulation
+[3.540s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/environment/ament_prefix_path.sh
+[3.557s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/environment/ament_prefix_path.dsv
+[3.573s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/environment/path.sh
+[3.591s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/environment/path.dsv
+[3.610s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/local_setup.bash
+[3.628s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/local_setup.sh
+[3.646s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/local_setup.zsh
+[3.664s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/local_setup.dsv
+[3.681s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/package.dsv
+[3.700s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/ament_index/resource_index/packages/simulation
+[3.717s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/cmake/simulationConfig.cmake
+[3.734s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/cmake/simulationConfig-version.cmake
+[3.752s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/simulation/share/simulation/package.xml
+[3.773s] Invoked command in '/home/adhithyan/tank_ai_ws/build/simulation' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/simulation

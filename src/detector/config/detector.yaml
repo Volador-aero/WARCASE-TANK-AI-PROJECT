@@ -1,0 +1,13 @@
+detector_node:
+  ros__parameters:
+    model_type: "mock"
+    weights_path: ""
+    confidence_threshold: 0.25
+    iou_threshold: 0.45
+    device: "cpu"
+    batch_size: 1
+    image_topic: "/camera/image"
+
+camera_node:
+  ros__parameters:
+    fps: 30.0

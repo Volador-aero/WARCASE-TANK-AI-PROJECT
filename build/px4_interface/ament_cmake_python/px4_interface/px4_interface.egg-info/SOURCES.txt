@@ -1,0 +1,8 @@
+setup.py
+px4_interface/__init__.py
+px4_interface.egg-info/PKG-INFO
+px4_interface.egg-info/SOURCES.txt
+px4_interface.egg-info/dependency_links.txt
+px4_interface.egg-info/top_level.txt
+px4_interface/msg/__init__.py
+px4_interface/msg/_telemetry_state.py

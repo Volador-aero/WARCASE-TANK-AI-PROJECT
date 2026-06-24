@@ -1,0 +1,40 @@
+[0.140s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[0.232s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.368s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.378s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.551s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.554s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.563s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.579s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.597s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.639s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.640s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.338s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.409s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[5.454s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[5.499s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.606s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[5.606s] -- Configured cppcheck include dirs: /home/adhithyan/tank_ai_ws/src/mission_manager/include
+[5.607s] -- Configured cppcheck exclude dirs and/or files: 
+[5.607s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.608s] -- Added test 'lint_cmake' to check CMake code style
+[5.609s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.612s] -- Added test 'uncrustify' to check C / C++ code style
+[5.613s] -- Configured uncrustify additional arguments: 
+[5.613s] -- Added test 'xmllint' to check XML markup files
+[5.615s] -- Configuring done
+[5.642s] -- Generating done
+[5.652s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/mission_manager
+[5.727s] Consolidate compiler generated dependencies of target mission_manager_node
+[5.756s] [ 10%] Building CXX object CMakeFiles/mission_manager_node.dir/src/mission_manager_node.cpp.o
+[5.758s] [ 20%] Building CXX object CMakeFiles/mission_manager_node.dir/src/event_processor.cpp.o
+[5.758s] [ 30%] Building CXX object CMakeFiles/mission_manager_node.dir/src/state_machine.cpp.o
+[5.759s] [ 40%] Building CXX object CMakeFiles/mission_manager_node.dir/src/transition_manager.cpp.o
+[5.760s] [ 50%] Building CXX object CMakeFiles/mission_manager_node.dir/src/action_manager.cpp.o
+[5.760s] [ 60%] Building CXX object CMakeFiles/mission_manager_node.dir/src/health_manager.cpp.o
+[100.520s] c++: fatal error: Killed signal terminated program cc1plus
+[100.687s] compilation terminated.
+[100.705s] gmake[2]: *** [CMakeFiles/mission_manager_node.dir/build.make:76: CMakeFiles/mission_manager_node.dir/src/mission_manager_node.cpp.o] Error 1
+[100.705s] gmake[2]: *** Waiting for unfinished jobs....
+[242.987s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/mission_manager_node.dir/all] Error 2
+[242.999s] gmake: *** [Makefile:146: all] Error 2

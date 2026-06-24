@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/detector/ament_cmake_core/detectorConfig.cmake

@@ -1,0 +1,62 @@
+[0.236s] Invoking command in '/home/adhithyan/tank_ai_ws/build/detector': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/detector -- -j16 -l16
+[0.280s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.449s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.651s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.653s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.661s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.673s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.689s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.730s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.732s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.725s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[7.787s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[7.819s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[7.861s] -- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)
+[7.879s] -- Found px4_interface: 0.0.0 (/home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake)
+[7.996s] -- Configuring done
+[8.038s] -- Generating done
+[8.052s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/detector
+[8.110s] Consolidate compiler generated dependencies of target camera_node
+[8.130s] Consolidate compiler generated dependencies of target detector_node
+[8.138s] [ 18%] Built target camera_node
+[8.158s] [ 27%] Building CXX object CMakeFiles/detector_node.dir/src/detector_node.cpp.o
+[8.158s] [ 45%] Building CXX object CMakeFiles/detector_node.dir/src/preprocessing_manager.cpp.o
+[8.158s] [ 45%] Building CXX object CMakeFiles/detector_node.dir/src/image_manager.cpp.o
+[8.160s] [ 54%] Building CXX object CMakeFiles/detector_node.dir/src/inference_manager.cpp.o
+[8.167s] [ 63%] Building CXX object CMakeFiles/detector_node.dir/src/event_manager.cpp.o
+[8.167s] [ 72%] Building CXX object CMakeFiles/detector_node.dir/src/log_manager.cpp.o
+[8.168s] [ 81%] Building CXX object CMakeFiles/detector_node.dir/src/post_processing_manager.cpp.o
+[8.170s] [ 90%] Building CXX object CMakeFiles/detector_node.dir/src/health_manager.cpp.o
+[14.588s] /home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp: In member function ‘void detector::DetectorNode::imageCallback(sensor_msgs::msg::Image_<std::allocator<void> >::ConstSharedPtr)’:
+[14.588s] /home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp:74:80: warning: unused parameter ‘msg’ [-Wunused-parameter]
+[14.589s]    74 | void DetectorNode::imageCallback(const sensor_msgs::msg::Image::ConstSharedPtr msg)
+[14.589s]       |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~
+[22.342s] [100%] Linking CXX executable detector_node
+[24.096s] [100%] Built target detector_node
+[24.118s] Invoked command in '/home/adhithyan/tank_ai_ws/build/detector' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/detector -- -j16 -l16
+[24.133s] Invoking command in '/home/adhithyan/tank_ai_ws/build/detector': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/detector
+[24.146s] -- Install configuration: ""
+[24.148s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/lib/detector/detector_node
+[24.164s] -- Set runtime path of "/home/adhithyan/tank_ai_ws/install/detector/lib/detector/detector_node" to ""
+[24.164s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/lib/detector/camera_node
+[24.167s] -- Set runtime path of "/home/adhithyan/tank_ai_ws/install/detector/lib/detector/camera_node" to ""
+[24.167s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/config
+[24.167s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/config/detector.yaml
+[24.168s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/launch
+[24.169s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/launch/detector.launch.py
+[24.171s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/package_run_dependencies/detector
+[24.172s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/parent_prefix_path/detector
+[24.173s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/ament_prefix_path.sh
+[24.174s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/ament_prefix_path.dsv
+[24.174s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/path.sh
+[24.175s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/path.dsv
+[24.175s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.bash
+[24.175s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.sh
+[24.176s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.zsh
+[24.177s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.dsv
+[24.177s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/package.dsv
+[24.179s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/packages/detector
+[24.180s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/cmake/detectorConfig.cmake
+[24.181s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/cmake/detectorConfig-version.cmake
+[24.181s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/package.xml
+[24.186s] Invoked command in '/home/adhithyan/tank_ai_ws/build/detector' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/detector

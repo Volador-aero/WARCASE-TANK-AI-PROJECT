@@ -1,0 +1,38 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from messages/msg/Detection.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "std_msgs/msg/Header.idl"
+
+module messages {
+  module msg {
+    struct Detection {
+      std_msgs::msg::Header header;
+
+      uint32 interface_version;
+
+      string source_id;
+
+      uint32 class_id;
+
+      string class_name;
+
+      float confidence;
+
+      float bbox_center_x;
+
+      float bbox_center_y;
+
+      float bbox_width;
+
+      float bbox_height;
+
+      geometry_msgs::msg::Point position_3d;
+
+      boolean has_position;
+
+      string frame_id;
+    };
+  };
+};

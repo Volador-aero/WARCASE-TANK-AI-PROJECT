@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/messages/rosidl_generator_c/messages/msg/detail/velocity_command__functions.h

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/adhithyan/tank_ai_ws/build/detector/detector_node" "/home/adhithyan/tank_ai_ws/build/detector/camera_node" "TARGETS" "detector_node" "camera_node" "DESTINATION" "lib/detector")

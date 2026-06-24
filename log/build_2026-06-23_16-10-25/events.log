@@ -1,0 +1,662 @@
+[0.000000] (-) TimerEvent: {}
+[0.000421] (-) JobUnselected: {'identifier': 'follow_controller'}
+[0.000496] (-) JobUnselected: {'identifier': 'messages'}
+[0.000543] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000589] (-) JobUnselected: {'identifier': 'navigation_controller'}
+[0.000977] (-) JobUnselected: {'identifier': 'operator_interface'}
+[0.001045] (-) JobUnselected: {'identifier': 'search'}
+[0.001101] (-) JobUnselected: {'identifier': 'target_database'}
+[0.001449] (px4_interface) JobQueued: {'identifier': 'px4_interface', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages')])}
+[0.001526] (px4_interface) JobStarted: {'identifier': 'px4_interface'}
+[0.099532] (-) TimerEvent: {}
+[0.117500] (px4_interface) JobProgress: {'identifier': 'px4_interface', 'progress': 'cmake'}
+[0.122942] (px4_interface) Command: {'cmd': ['/usr/bin/cmake', '/home/adhithyan/tank_ai_ws/src/px4_interface', '-DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/px4_interface'], 'cwd': '/home/adhithyan/tank_ai_ws/build/px4_interface', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/31728_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/px4_interface'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[0.199725] (-) TimerEvent: {}
+[0.300091] (-) TimerEvent: {}
+[0.313252] (px4_interface) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400363] (-) TimerEvent: {}
+[0.500812] (-) TimerEvent: {}
+[0.601296] (-) TimerEvent: {}
+[0.701645] (-) TimerEvent: {}
+[0.802104] (-) TimerEvent: {}
+[0.902475] (-) TimerEvent: {}
+[0.915768] (px4_interface) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.002644] (-) TimerEvent: {}
+[1.102996] (-) TimerEvent: {}
+[1.203374] (-) TimerEvent: {}
+[1.303744] (-) TimerEvent: {}
+[1.361526] (px4_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.404055] (-) TimerEvent: {}
+[1.504478] (-) TimerEvent: {}
+[1.573147] (px4_interface) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.579823] (px4_interface) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.580371] (px4_interface) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.580818] (px4_interface) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.584547] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.604717] (-) TimerEvent: {}
+[1.705109] (-) TimerEvent: {}
+[1.804756] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[1.805204] (-) TimerEvent: {}
+[1.812136] (px4_interface) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[1.813077] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[1.813207] (px4_interface) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[1.816973] (px4_interface) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[1.905445] (-) TimerEvent: {}
+[2.005825] (-) TimerEvent: {}
+[2.010875] (px4_interface) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.105986] (-) TimerEvent: {}
+[2.139777] (px4_interface) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.206214] (-) TimerEvent: {}
+[2.306665] (-) TimerEvent: {}
+[2.354721] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.360813] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.369958] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.383599] (px4_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.401684] (px4_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.406790] (-) TimerEvent: {}
+[2.450689] (px4_interface) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.453519] (px4_interface) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.507034] (-) TimerEvent: {}
+[2.607413] (-) TimerEvent: {}
+[2.707778] (-) TimerEvent: {}
+[2.808214] (-) TimerEvent: {}
+[2.908605] (-) TimerEvent: {}
+[3.009019] (-) TimerEvent: {}
+[3.109687] (-) TimerEvent: {}
+[3.210048] (-) TimerEvent: {}
+[3.310347] (-) TimerEvent: {}
+[3.410707] (-) TimerEvent: {}
+[3.511119] (-) TimerEvent: {}
+[3.611539] (-) TimerEvent: {}
+[3.711997] (-) TimerEvent: {}
+[3.812532] (-) TimerEvent: {}
+[3.912972] (-) TimerEvent: {}
+[4.013407] (-) TimerEvent: {}
+[4.113741] (-) TimerEvent: {}
+[4.203450] (px4_interface) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.213909] (-) TimerEvent: {}
+[4.314187] (-) TimerEvent: {}
+[4.414567] (-) TimerEvent: {}
+[4.515008] (-) TimerEvent: {}
+[4.615411] (-) TimerEvent: {}
+[4.715738] (-) TimerEvent: {}
+[4.816088] (-) TimerEvent: {}
+[4.916537] (-) TimerEvent: {}
+[5.016924] (-) TimerEvent: {}
+[5.117376] (-) TimerEvent: {}
+[5.217802] (-) TimerEvent: {}
+[5.318128] (-) TimerEvent: {}
+[5.418543] (-) TimerEvent: {}
+[5.518879] (-) TimerEvent: {}
+[5.619312] (-) TimerEvent: {}
+[5.719734] (-) TimerEvent: {}
+[5.820132] (-) TimerEvent: {}
+[5.920561] (-) TimerEvent: {}
+[6.019605] (px4_interface) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[6.020681] (-) TimerEvent: {}
+[6.121017] (-) TimerEvent: {}
+[6.221427] (-) TimerEvent: {}
+[6.321856] (-) TimerEvent: {}
+[6.422290] (-) TimerEvent: {}
+[6.522621] (-) TimerEvent: {}
+[6.622998] (-) TimerEvent: {}
+[6.723406] (-) TimerEvent: {}
+[6.823778] (-) TimerEvent: {}
+[6.924078] (-) TimerEvent: {}
+[7.024362] (-) TimerEvent: {}
+[7.124698] (-) TimerEvent: {}
+[7.225458] (-) TimerEvent: {}
+[7.325856] (-) TimerEvent: {}
+[7.426381] (-) TimerEvent: {}
+[7.527041] (-) TimerEvent: {}
+[7.627409] (-) TimerEvent: {}
+[7.727794] (-) TimerEvent: {}
+[7.828223] (-) TimerEvent: {}
+[7.928616] (-) TimerEvent: {}
+[8.028964] (-) TimerEvent: {}
+[8.129354] (-) TimerEvent: {}
+[8.229752] (-) TimerEvent: {}
+[8.330095] (-) TimerEvent: {}
+[8.430546] (-) TimerEvent: {}
+[8.530907] (-) TimerEvent: {}
+[8.631274] (-) TimerEvent: {}
+[8.731609] (-) TimerEvent: {}
+[8.831973] (-) TimerEvent: {}
+[8.932352] (-) TimerEvent: {}
+[9.032666] (-) TimerEvent: {}
+[9.133028] (-) TimerEvent: {}
+[9.233431] (-) TimerEvent: {}
+[9.333881] (-) TimerEvent: {}
+[9.377544] (px4_interface) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[9.386814] (px4_interface) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[9.434031] (-) TimerEvent: {}
+[9.534407] (-) TimerEvent: {}
+[9.605159] (px4_interface) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[9.605915] (px4_interface) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[9.634558] (-) TimerEvent: {}
+[9.734823] (-) TimerEvent: {}
+[9.821147] (px4_interface) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[9.822853] (px4_interface) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[9.835037] (-) TimerEvent: {}
+[9.874325] (px4_interface) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[9.887589] (px4_interface) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[9.905148] (px4_interface) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[9.914434] (px4_interface) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[9.935218] (-) TimerEvent: {}
+[10.001880] (px4_interface) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[10.035542] (-) TimerEvent: {}
+[10.066132] (px4_interface) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[10.067895] (px4_interface) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[10.068155] (px4_interface) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[10.070451] (px4_interface) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[10.084336] (px4_interface) StdoutLine: {'line': b'-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)\n'}
+[10.135616] (-) TimerEvent: {}
+[10.236022] (-) TimerEvent: {}
+[10.336388] (-) TimerEvent: {}
+[10.436665] (-) TimerEvent: {}
+[10.477513] (px4_interface) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[10.536829] (-) TimerEvent: {}
+[10.637178] (-) TimerEvent: {}
+[10.737641] (-) TimerEvent: {}
+[10.838040] (-) TimerEvent: {}
+[10.939099] (-) TimerEvent: {}
+[11.035162] (px4_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[11.039210] (-) TimerEvent: {}
+[11.139503] (-) TimerEvent: {}
+[11.238878] (px4_interface) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[11.239630] (-) TimerEvent: {}
+[11.339917] (-) TimerEvent: {}
+[11.421681] (px4_interface) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") \n'}
+[11.424564] (px4_interface) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[11.440237] (-) TimerEvent: {}
+[11.540794] (-) TimerEvent: {}
+[11.641167] (-) TimerEvent: {}
+[11.741544] (-) TimerEvent: {}
+[11.841859] (-) TimerEvent: {}
+[11.942228] (-) TimerEvent: {}
+[11.958458] (px4_interface) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") \n'}
+[11.958710] (px4_interface) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[11.958798] (px4_interface) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[11.958961] (px4_interface) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so\n'}
+[11.994031] (px4_interface) StdoutLine: {'line': b'-- Found PythonExtra: .so  \n'}
+[12.042386] (-) TimerEvent: {}
+[12.142736] (-) TimerEvent: {}
+[12.243128] (-) TimerEvent: {}
+[12.251802] (px4_interface) StderrLine: {'line': b'CMake Deprecation Warning at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):\n'}
+[12.252076] (px4_interface) StderrLine: {'line': b'  Use rosidl_get_typesupport_target() and target_link_libraries() instead of\n'}
+[12.252185] (px4_interface) StderrLine: {'line': b'  rosidl_target_interfaces()\n'}
+[12.252299] (px4_interface) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[12.252394] (px4_interface) StderrLine: {'line': b'  CMakeLists.txt:53 (rosidl_target_interfaces)\n'}
+[12.252449] (px4_interface) StderrLine: {'line': b'\n'}
+[12.252497] (px4_interface) StderrLine: {'line': b'\n'}
+[12.284272] (px4_interface) StdoutLine: {'line': b'-- Configuring done\n'}
+[12.343293] (-) TimerEvent: {}
+[12.413927] (px4_interface) StdoutLine: {'line': b'-- Generating done\n'}
+[12.441165] (px4_interface) StdoutLine: {'line': b'-- Build files have been written to: /home/adhithyan/tank_ai_ws/build/px4_interface\n'}
+[12.443725] (-) TimerEvent: {}
+[12.465699] (px4_interface) CommandEnded: {'returncode': 0}
+[12.466920] (px4_interface) JobProgress: {'identifier': 'px4_interface', 'progress': 'build'}
+[12.468688] (px4_interface) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/adhithyan/tank_ai_ws/build/px4_interface', '--', '-j16', '-l16'], 'cwd': '/home/adhithyan/tank_ai_ws/build/px4_interface', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/31728_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/px4_interface'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[12.535528] (px4_interface) StdoutLine: {'line': b'[  2%] Generating C code for ROS interfaces\n'}
+[12.543885] (-) TimerEvent: {}
+[12.551806] (px4_interface) StdoutLine: {'line': b'[  4%] Generating Rust code for ROS interfaces\n'}
+[12.552122] (px4_interface) StdoutLine: {'line': b'[  7%] Generating C++ code for ROS interfaces\n'}
+[12.567583] (px4_interface) StdoutLine: {'line': b'[  7%] Built target ament_cmake_python_copy_px4_interface\n'}
+[12.644109] (-) TimerEvent: {}
+[12.744501] (-) TimerEvent: {}
+[12.844875] (-) TimerEvent: {}
+[12.866903] (px4_interface) StdoutLine: {'line': b'[  7%] Built target px4_interface__rs\n'}
+[12.869646] (px4_interface) StdoutLine: {'line': b'[  7%] Built target px4_interface__cpp\n'}
+[12.882155] (px4_interface) StdoutLine: {'line': b'running egg_info\n'}
+[12.883164] (px4_interface) StdoutLine: {'line': b'creating px4_interface.egg-info\n'}
+[12.884369] (px4_interface) StdoutLine: {'line': b'writing px4_interface.egg-info/PKG-INFO\n'}
+[12.884854] (px4_interface) StdoutLine: {'line': b'[ 12%] Generating C++ type support for eProsima Fast-RTPS\n'}
+[12.885297] (px4_interface) StdoutLine: {'line': b'writing dependency_links to px4_interface.egg-info/dependency_links.txt\n'}
+[12.885450] (px4_interface) StdoutLine: {'line': b'[ 12%] Generating C++ type support dispatch for ROS interfaces\n'}
+[12.885524] (px4_interface) StdoutLine: {'line': b'[ 14%] Generating C++ introspection for ROS interfaces\n'}
+[12.886155] (px4_interface) StdoutLine: {'line': b'writing top-level names to px4_interface.egg-info/top_level.txt\n'}
+[12.886313] (px4_interface) StdoutLine: {'line': b"writing manifest file 'px4_interface.egg-info/SOURCES.txt'\n"}
+[12.890689] (px4_interface) StdoutLine: {'line': b"reading manifest file 'px4_interface.egg-info/SOURCES.txt'\n"}
+[12.891401] (px4_interface) StdoutLine: {'line': b"writing manifest file 'px4_interface.egg-info/SOURCES.txt'\n"}
+[12.897989] (px4_interface) StdoutLine: {'line': b'[ 17%] Building C object CMakeFiles/px4_interface__rosidl_generator_c.dir/rosidl_generator_c/px4_interface/msg/detail/telemetry_state__functions.c.o\n'}
+[12.940997] (px4_interface) StdoutLine: {'line': b'[ 17%] Built target ament_cmake_python_build_px4_interface_egg\n'}
+[12.945034] (-) TimerEvent: {}
+[13.002548] (px4_interface) StdoutLine: {'line': b'[ 19%] Linking C shared library libpx4_interface__rosidl_generator_c.so\n'}
+[13.045299] (-) TimerEvent: {}
+[13.145803] (-) TimerEvent: {}
+[13.162221] (px4_interface) StdoutLine: {'line': b'[ 21%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/px4_interface/msg/telemetry_state__type_support.cpp.o\n'}
+[13.162898] (px4_interface) StdoutLine: {'line': b'[ 24%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_interface/msg/detail/telemetry_state__type_support.cpp.o\n'}
+[13.163732] (px4_interface) StdoutLine: {'line': b'[ 24%] Built target px4_interface__rosidl_generator_c\n'}
+[13.176179] (px4_interface) StdoutLine: {'line': b'[ 26%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_interface/msg/detail/dds_fastrtps/telemetry_state__type_support.cpp.o\n'}
+[13.179625] (px4_interface) StdoutLine: {'line': b'[ 34%] Generating C type support dispatch for ROS interfaces\n'}
+[13.179883] (px4_interface) StdoutLine: {'line': b'[ 34%] Generating C type support for eProsima Fast-RTPS\n'}
+[13.179982] (px4_interface) StdoutLine: {'line': b'[ 34%] Generating C introspection for ROS interfaces\n'}
+[13.245901] (-) TimerEvent: {}
+[13.346194] (-) TimerEvent: {}
+[13.446491] (-) TimerEvent: {}
+[13.467119] (px4_interface) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/px4_interface/msg/telemetry_state__type_support.cpp.o\n'}
+[13.490613] (px4_interface) StdoutLine: {'line': b'[ 39%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_interface/msg/detail/telemetry_state__type_support.c.o\n'}
+[13.517677] (px4_interface) StdoutLine: {'line': b'[ 41%] Linking CXX shared library libpx4_interface__rosidl_typesupport_c.so\n'}
+[13.526269] (px4_interface) StdoutLine: {'line': b'[ 43%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/px4_interface/msg/detail/telemetry_state__type_support_c.cpp.o\n'}
+[13.546636] (-) TimerEvent: {}
+[13.554958] (px4_interface) StdoutLine: {'line': b'[ 46%] Linking C shared library libpx4_interface__rosidl_typesupport_introspection_c.so\n'}
+[13.576889] (px4_interface) StdoutLine: {'line': b'[ 48%] Linking CXX shared library libpx4_interface__rosidl_typesupport_cpp.so\n'}
+[13.646836] (-) TimerEvent: {}
+[13.699850] (px4_interface) StdoutLine: {'line': b'[ 48%] Built target px4_interface__rosidl_typesupport_c\n'}
+[13.713642] (px4_interface) StdoutLine: {'line': b'[ 51%] Linking CXX shared library libpx4_interface__rosidl_typesupport_introspection_cpp.so\n'}
+[13.733091] (px4_interface) StdoutLine: {'line': b'[ 51%] Built target px4_interface__rosidl_typesupport_introspection_c\n'}
+[13.742005] (px4_interface) StdoutLine: {'line': b'[ 53%] Linking CXX shared library libpx4_interface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[13.747001] (-) TimerEvent: {}
+[13.760074] (px4_interface) StdoutLine: {'line': b'[ 53%] Built target px4_interface__rosidl_typesupport_cpp\n'}
+[13.847177] (-) TimerEvent: {}
+[13.926765] (px4_interface) StdoutLine: {'line': b'[ 53%] Built target px4_interface__rosidl_typesupport_introspection_cpp\n'}
+[13.947382] (-) TimerEvent: {}
+[13.973928] (px4_interface) StdoutLine: {'line': b'[ 53%] Built target px4_interface__rosidl_typesupport_fastrtps_cpp\n'}
+[13.974601] (px4_interface) StdoutLine: {'line': b'[ 56%] Linking CXX shared library libpx4_interface__rosidl_typesupport_fastrtps_c.so\n'}
+[14.047545] (-) TimerEvent: {}
+[14.147961] (-) TimerEvent: {}
+[14.183188] (px4_interface) StdoutLine: {'line': b'[ 56%] Built target px4_interface__rosidl_typesupport_fastrtps_c\n'}
+[14.217971] (px4_interface) StdoutLine: {'line': b'[ 56%] Built target px4_interface\n'}
+[14.248155] (-) TimerEvent: {}
+[14.253168] (px4_interface) StdoutLine: {'line': b'[ 58%] Building CXX object CMakeFiles/px4_interface_node.dir/src/telemetry_bridge.cpp.o\n'}
+[14.253486] (px4_interface) StdoutLine: {'line': b'[ 60%] Building CXX object CMakeFiles/px4_interface_node.dir/src/connection_manager.cpp.o\n'}
+[14.255356] (px4_interface) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/px4_interface_node.dir/src/px4_interface_node.cpp.o\n'}
+[14.258366] (px4_interface) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/px4_interface_node.dir/src/mode_manager.cpp.o\n'}
+[14.258714] (px4_interface) StdoutLine: {'line': b'[ 75%] Generating Python code for ROS interfaces\n'}
+[14.258792] (px4_interface) StdoutLine: {'line': b'[ 75%] Building CXX object CMakeFiles/px4_interface_node.dir/src/health_manager.cpp.o\n'}
+[14.258854] (px4_interface) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/px4_interface_node.dir/src/log_manager.cpp.o\n'}
+[14.260490] (px4_interface) StdoutLine: {'line': b'[ 70%] Building CXX object CMakeFiles/px4_interface_node.dir/src/command_bridge.cpp.o\n'}
+[14.264073] (px4_interface) StdoutLine: {'line': b'[ 78%] Building CXX object CMakeFiles/px4_interface_node.dir/src/event_manager.cpp.o\n'}
+[14.348318] (-) TimerEvent: {}
+[14.448694] (-) TimerEvent: {}
+[14.549182] (-) TimerEvent: {}
+[14.649539] (-) TimerEvent: {}
+[14.693979] (px4_interface) StdoutLine: {'line': b'[ 78%] Built target px4_interface__py\n'}
+[14.727638] (px4_interface) StdoutLine: {'line': b'[ 80%] Building C object CMakeFiles/px4_interface__rosidl_generator_py.dir/rosidl_generator_py/px4_interface/msg/_telemetry_state_s.c.o\n'}
+[14.749701] (-) TimerEvent: {}
+[14.850042] (-) TimerEvent: {}
+[14.943035] (px4_interface) StdoutLine: {'line': b'[ 82%] Linking C shared library rosidl_generator_py/px4_interface/libpx4_interface__rosidl_generator_py.so\n'}
+[14.950216] (-) TimerEvent: {}
+[15.050612] (-) TimerEvent: {}
+[15.146179] (px4_interface) StdoutLine: {'line': b'[ 82%] Built target px4_interface__rosidl_generator_py\n'}
+[15.150854] (-) TimerEvent: {}
+[15.182795] (px4_interface) StdoutLine: {'line': b'[ 85%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_introspection_c.c.o\n'}
+[15.183412] (px4_interface) StdoutLine: {'line': b'[ 87%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_c.c.o\n'}
+[15.183857] (px4_interface) StdoutLine: {'line': b'[ 90%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o\n'}
+[15.251041] (-) TimerEvent: {}
+[15.351418] (-) TimerEvent: {}
+[15.370471] (px4_interface) StdoutLine: {'line': b'[ 92%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.371771] (px4_interface) StdoutLine: {'line': b'[ 95%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.373542] (px4_interface) StdoutLine: {'line': b'[ 97%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[15.451606] (-) TimerEvent: {}
+[15.517983] (px4_interface) StdoutLine: {'line': b'[ 97%] Built target px4_interface__rosidl_typesupport_fastrtps_c__pyext\n'}
+[15.518356] (px4_interface) StdoutLine: {'line': b'[ 97%] Built target px4_interface__rosidl_typesupport_introspection_c__pyext\n'}
+[15.518951] (px4_interface) StdoutLine: {'line': b'[ 97%] Built target px4_interface__rosidl_typesupport_c__pyext\n'}
+[15.551798] (-) TimerEvent: {}
+[15.652135] (-) TimerEvent: {}
+[15.752484] (-) TimerEvent: {}
+[15.852815] (-) TimerEvent: {}
+[15.953157] (-) TimerEvent: {}
+[16.053481] (-) TimerEvent: {}
+[16.153813] (-) TimerEvent: {}
+[16.254155] (-) TimerEvent: {}
+[16.354578] (-) TimerEvent: {}
+[16.454996] (-) TimerEvent: {}
+[16.555346] (-) TimerEvent: {}
+[16.655756] (-) TimerEvent: {}
+[16.756296] (-) TimerEvent: {}
+[16.856678] (-) TimerEvent: {}
+[16.957013] (-) TimerEvent: {}
+[17.057358] (-) TimerEvent: {}
+[17.157736] (-) TimerEvent: {}
+[17.258069] (-) TimerEvent: {}
+[17.358412] (-) TimerEvent: {}
+[17.458764] (-) TimerEvent: {}
+[17.559126] (-) TimerEvent: {}
+[17.659492] (-) TimerEvent: {}
+[17.759887] (-) TimerEvent: {}
+[17.860276] (-) TimerEvent: {}
+[17.960617] (-) TimerEvent: {}
+[18.060958] (-) TimerEvent: {}
+[18.161374] (-) TimerEvent: {}
+[18.261735] (-) TimerEvent: {}
+[18.362065] (-) TimerEvent: {}
+[18.462411] (-) TimerEvent: {}
+[18.562793] (-) TimerEvent: {}
+[18.663193] (-) TimerEvent: {}
+[18.763577] (-) TimerEvent: {}
+[18.863941] (-) TimerEvent: {}
+[18.964336] (-) TimerEvent: {}
+[19.064708] (-) TimerEvent: {}
+[19.165068] (-) TimerEvent: {}
+[19.265465] (-) TimerEvent: {}
+[19.365839] (-) TimerEvent: {}
+[19.466183] (-) TimerEvent: {}
+[19.566523] (-) TimerEvent: {}
+[19.666867] (-) TimerEvent: {}
+[19.767190] (-) TimerEvent: {}
+[19.867559] (-) TimerEvent: {}
+[19.967903] (-) TimerEvent: {}
+[20.068233] (-) TimerEvent: {}
+[20.168561] (-) TimerEvent: {}
+[20.268903] (-) TimerEvent: {}
+[20.369303] (-) TimerEvent: {}
+[20.469674] (-) TimerEvent: {}
+[20.569989] (-) TimerEvent: {}
+[20.670306] (-) TimerEvent: {}
+[20.770632] (-) TimerEvent: {}
+[20.870950] (-) TimerEvent: {}
+[20.971344] (-) TimerEvent: {}
+[21.071770] (-) TimerEvent: {}
+[21.172222] (-) TimerEvent: {}
+[21.272609] (-) TimerEvent: {}
+[21.372975] (-) TimerEvent: {}
+[21.473323] (-) TimerEvent: {}
+[21.573682] (-) TimerEvent: {}
+[21.674049] (-) TimerEvent: {}
+[21.774435] (-) TimerEvent: {}
+[21.874774] (-) TimerEvent: {}
+[21.975097] (-) TimerEvent: {}
+[22.075450] (-) TimerEvent: {}
+[22.175793] (-) TimerEvent: {}
+[22.276138] (-) TimerEvent: {}
+[22.376598] (-) TimerEvent: {}
+[22.477066] (-) TimerEvent: {}
+[22.577379] (-) TimerEvent: {}
+[22.677680] (-) TimerEvent: {}
+[22.778044] (-) TimerEvent: {}
+[22.878465] (-) TimerEvent: {}
+[22.978809] (-) TimerEvent: {}
+[23.079157] (-) TimerEvent: {}
+[23.179492] (-) TimerEvent: {}
+[23.279807] (-) TimerEvent: {}
+[23.380182] (-) TimerEvent: {}
+[23.480572] (-) TimerEvent: {}
+[23.580867] (-) TimerEvent: {}
+[23.681207] (-) TimerEvent: {}
+[23.781635] (-) TimerEvent: {}
+[23.882103] (-) TimerEvent: {}
+[23.982452] (-) TimerEvent: {}
+[24.082767] (-) TimerEvent: {}
+[24.183074] (-) TimerEvent: {}
+[24.283420] (-) TimerEvent: {}
+[24.383822] (-) TimerEvent: {}
+[24.484232] (-) TimerEvent: {}
+[24.584623] (-) TimerEvent: {}
+[24.685024] (-) TimerEvent: {}
+[24.785439] (-) TimerEvent: {}
+[24.885755] (-) TimerEvent: {}
+[24.986078] (-) TimerEvent: {}
+[25.086405] (-) TimerEvent: {}
+[25.186724] (-) TimerEvent: {}
+[25.287058] (-) TimerEvent: {}
+[25.387415] (-) TimerEvent: {}
+[25.487760] (-) TimerEvent: {}
+[25.588107] (-) TimerEvent: {}
+[25.688424] (-) TimerEvent: {}
+[25.788773] (-) TimerEvent: {}
+[25.889178] (-) TimerEvent: {}
+[25.989546] (-) TimerEvent: {}
+[26.089910] (-) TimerEvent: {}
+[26.190803] (-) TimerEvent: {}
+[26.291136] (-) TimerEvent: {}
+[26.391482] (-) TimerEvent: {}
+[26.491867] (-) TimerEvent: {}
+[26.592239] (-) TimerEvent: {}
+[26.692564] (-) TimerEvent: {}
+[26.792889] (-) TimerEvent: {}
+[26.893347] (-) TimerEvent: {}
+[26.993684] (-) TimerEvent: {}
+[27.093959] (-) TimerEvent: {}
+[27.194251] (-) TimerEvent: {}
+[27.294563] (-) TimerEvent: {}
+[27.394884] (-) TimerEvent: {}
+[27.495206] (-) TimerEvent: {}
+[27.595643] (-) TimerEvent: {}
+[27.695971] (-) TimerEvent: {}
+[27.796309] (-) TimerEvent: {}
+[27.896644] (-) TimerEvent: {}
+[27.996981] (-) TimerEvent: {}
+[28.097347] (-) TimerEvent: {}
+[28.197719] (-) TimerEvent: {}
+[28.298045] (-) TimerEvent: {}
+[28.398503] (-) TimerEvent: {}
+[28.498876] (-) TimerEvent: {}
+[28.599223] (-) TimerEvent: {}
+[28.699546] (-) TimerEvent: {}
+[28.799895] (-) TimerEvent: {}
+[28.900251] (-) TimerEvent: {}
+[29.000616] (-) TimerEvent: {}
+[29.100938] (-) TimerEvent: {}
+[29.201361] (-) TimerEvent: {}
+[29.301666] (-) TimerEvent: {}
+[29.402018] (-) TimerEvent: {}
+[29.502354] (-) TimerEvent: {}
+[29.602658] (-) TimerEvent: {}
+[29.702997] (-) TimerEvent: {}
+[29.803315] (-) TimerEvent: {}
+[29.903630] (-) TimerEvent: {}
+[30.003943] (-) TimerEvent: {}
+[30.104272] (-) TimerEvent: {}
+[30.204635] (-) TimerEvent: {}
+[30.305023] (-) TimerEvent: {}
+[30.405341] (-) TimerEvent: {}
+[30.505672] (-) TimerEvent: {}
+[30.605962] (-) TimerEvent: {}
+[30.706271] (-) TimerEvent: {}
+[30.806612] (-) TimerEvent: {}
+[30.907035] (-) TimerEvent: {}
+[31.007426] (-) TimerEvent: {}
+[31.107751] (-) TimerEvent: {}
+[31.208249] (-) TimerEvent: {}
+[31.308852] (-) TimerEvent: {}
+[31.409266] (-) TimerEvent: {}
+[31.509648] (-) TimerEvent: {}
+[31.609994] (-) TimerEvent: {}
+[31.710372] (-) TimerEvent: {}
+[31.810714] (-) TimerEvent: {}
+[31.911052] (-) TimerEvent: {}
+[32.011385] (-) TimerEvent: {}
+[32.111711] (-) TimerEvent: {}
+[32.212127] (-) TimerEvent: {}
+[32.312468] (-) TimerEvent: {}
+[32.412832] (-) TimerEvent: {}
+[32.513185] (-) TimerEvent: {}
+[32.613542] (-) TimerEvent: {}
+[32.713917] (-) TimerEvent: {}
+[32.814282] (-) TimerEvent: {}
+[32.914678] (-) TimerEvent: {}
+[33.015078] (-) TimerEvent: {}
+[33.115445] (-) TimerEvent: {}
+[33.215755] (-) TimerEvent: {}
+[33.316085] (-) TimerEvent: {}
+[33.416497] (-) TimerEvent: {}
+[33.516971] (-) TimerEvent: {}
+[33.617335] (-) TimerEvent: {}
+[33.717747] (-) TimerEvent: {}
+[33.818084] (-) TimerEvent: {}
+[33.918399] (-) TimerEvent: {}
+[34.018720] (-) TimerEvent: {}
+[34.119117] (-) TimerEvent: {}
+[34.219549] (-) TimerEvent: {}
+[34.319984] (-) TimerEvent: {}
+[34.420326] (-) TimerEvent: {}
+[34.520743] (-) TimerEvent: {}
+[34.621142] (-) TimerEvent: {}
+[34.721517] (-) TimerEvent: {}
+[34.821864] (-) TimerEvent: {}
+[34.922190] (-) TimerEvent: {}
+[34.954637] (px4_interface) StdoutLine: {'line': b'[100%] Linking CXX executable px4_interface_node\n'}
+[35.022425] (-) TimerEvent: {}
+[35.122821] (-) TimerEvent: {}
+[35.223175] (-) TimerEvent: {}
+[35.323611] (-) TimerEvent: {}
+[35.424018] (-) TimerEvent: {}
+[35.524359] (-) TimerEvent: {}
+[35.624736] (-) TimerEvent: {}
+[35.725085] (-) TimerEvent: {}
+[35.825458] (-) TimerEvent: {}
+[35.925803] (-) TimerEvent: {}
+[36.026238] (-) TimerEvent: {}
+[36.126728] (-) TimerEvent: {}
+[36.227164] (-) TimerEvent: {}
+[36.327571] (-) TimerEvent: {}
+[36.427932] (-) TimerEvent: {}
+[36.528255] (-) TimerEvent: {}
+[36.628523] (-) TimerEvent: {}
+[36.635821] (px4_interface) StdoutLine: {'line': b'[100%] Built target px4_interface_node\n'}
+[36.656236] (px4_interface) CommandEnded: {'returncode': 0}
+[36.657946] (px4_interface) JobProgress: {'identifier': 'px4_interface', 'progress': 'install'}
+[36.672751] (px4_interface) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/adhithyan/tank_ai_ws/build/px4_interface'], 'cwd': '/home/adhithyan/tank_ai_ws/build/px4_interface', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/31728_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/px4_interface'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[36.684035] (px4_interface) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[36.685981] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/rosidl_interfaces/px4_interface\n'}
+[36.686326] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface\n'}
+[36.688100] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg\n'}
+[36.688621] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_generator_c__visibility_control.h\n'}
+[36.689338] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail\n'}
+[36.690169] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__functions.c\n'}
+[36.690431] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__functions.h\n'}
+[36.690827] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__type_support.h\n'}
+[36.691128] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__struct.h\n'}
+[36.691470] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/telemetry_state.h\n'}
+[36.692305] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/library_path.sh\n'}
+[36.692663] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/library_path.dsv\n'}
+[36.697655] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_c.so\n'}
+[36.699133] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_c.so" to ""\n'}
+[36.699396] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface\n'}
+[36.699959] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg\n'}
+[36.700120] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail\n'}
+[36.700222] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_fastrtps_c.h\n'}
+[36.700360] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[36.700631] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_c.so\n'}
+[36.701283] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[36.701637] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface\n'}
+[36.701903] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg\n'}
+[36.702393] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail\n'}
+[36.702759] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__builder.hpp\n'}
+[36.702868] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__type_support.hpp\n'}
+[36.703207] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__struct.hpp\n'}
+[36.703859] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__traits.hpp\n'}
+[36.704007] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[36.704086] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/telemetry_state.hpp\n'}
+[36.704291] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface\n'}
+[36.704415] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg\n'}
+[36.705013] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail\n'}
+[36.705294] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[36.705640] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/dds_fastrtps\n'}
+[36.705729] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[36.706320] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_cpp.so\n'}
+[36.706719] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[36.706791] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface\n'}
+[36.706844] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg\n'}
+[36.707060] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[36.707531] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail\n'}
+[36.707617] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_introspection_c.h\n'}
+[36.707687] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__type_support.c\n'}
+[36.707741] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_c.so\n'}
+[36.708503] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_c.so" to ""\n'}
+[36.708696] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_c.so\n'}
+[36.709083] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_c.so" to ""\n'}
+[36.709494] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface\n'}
+[36.709595] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg\n'}
+[36.709651] (px4_interface) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail\n'}
+[36.709699] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_introspection_cpp.hpp\n'}
+[36.710008] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__type_support.cpp\n'}
+[36.710366] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_cpp.so\n'}
+[36.711131] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[36.711472] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_cpp.so\n'}
+[36.711967] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_cpp.so" to ""\n'}
+[36.712278] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/pythonpath.sh\n'}
+[36.712594] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/pythonpath.dsv\n'}
+[36.712968] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info\n'}
+[36.716158] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[36.716660] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[36.717274] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[36.717817] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[36.718174] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface\n'}
+[36.718578] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/_px4_interface_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[36.718841] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg\n'}
+[36.719517] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/_telemetry_state_s.c\n'}
+[36.720153] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/_telemetry_state.py\n'}
+[36.720561] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/__init__.py\n'}
+[36.720997] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.721704] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/_px4_interface_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[36.722152] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/libpx4_interface__rosidl_generator_py.so\n'}
+[36.722571] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/__init__.py\n'}
+[36.722914] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/_px4_interface_s.ep.rosidl_typesupport_c.c\n'}
+[36.723374] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.723984] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.728654] (-) TimerEvent: {}
+[36.766061] (px4_interface) StdoutLine: {'line': b"Listing '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface'...\n"}
+[36.766367] (px4_interface) StdoutLine: {'line': b"Compiling '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/__init__.py'...\n"}
+[36.766570] (px4_interface) StdoutLine: {'line': b"Listing '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg'...\n"}
+[36.766695] (px4_interface) StdoutLine: {'line': b"Compiling '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/__init__.py'...\n"}
+[36.766803] (px4_interface) StdoutLine: {'line': b"Compiling '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/_telemetry_state.py'...\n"}
+[36.772053] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.772949] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.773507] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.774257] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.774528] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so\n'}
+[36.775234] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""\n'}
+[36.775352] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_py.so\n'}
+[36.775921] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_py.so" to ""\n'}
+[36.776716] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/rust_packages/px4_interface\n'}
+[36.777066] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust\n'}
+[36.777690] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src\n'}
+[36.778377] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/msg\n'}
+[36.778933] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/msg/rmw.rs\n'}
+[36.779313] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/lib.rs\n'}
+[36.779593] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/msg.rs\n'}
+[36.779988] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/Cargo.toml\n'}
+[36.780330] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/build.rs\n'}
+[36.781267] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/msg/TelemetryState.idl\n'}
+[36.781650] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/msg/TelemetryState.msg\n'}
+[36.782671] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/px4_interface/px4_interface_node\n'}
+[36.802027] (px4_interface) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/px4_interface/px4_interface_node" to ""\n'}
+[36.802276] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/config\n'}
+[36.802581] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/config/px4.yaml\n'}
+[36.802937] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/launch\n'}
+[36.803654] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/launch/px4_interface.launch.py\n'}
+[36.804872] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/package_run_dependencies/px4_interface\n'}
+[36.806259] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/parent_prefix_path/px4_interface\n'}
+[36.806609] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/ament_prefix_path.sh\n'}
+[36.806987] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/ament_prefix_path.dsv\n'}
+[36.807492] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/path.sh\n'}
+[36.807752] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/path.dsv\n'}
+[36.808092] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.bash\n'}
+[36.808446] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.sh\n'}
+[36.808805] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.zsh\n'}
+[36.809148] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.dsv\n'}
+[36.809513] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/package.dsv\n'}
+[36.810574] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/packages/px4_interface\n'}
+[36.811440] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_cExport.cmake\n'}
+[36.811817] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_cExport-noconfig.cmake\n'}
+[36.812121] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[36.812487] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[36.812873] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_cppExport.cmake\n'}
+[36.813206] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[36.813576] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[36.813962] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cExport.cmake\n'}
+[36.814426] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[36.814858] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cExport.cmake\n'}
+[36.815114] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[36.815530] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[36.815898] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[36.816257] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cppExport.cmake\n'}
+[36.816646] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[36.817050] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_pyExport.cmake\n'}
+[36.817498] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_pyExport-noconfig.cmake\n'}
+[36.817837] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/rosidl_cmake-extras.cmake\n'}
+[36.818125] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[36.818425] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[36.818717] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[36.819088] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[36.819349] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[36.819728] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[36.819954] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interfaceConfig.cmake\n'}
+[36.820254] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interfaceConfig-version.cmake\n'}
+[36.820554] (px4_interface) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/package.xml\n'}
+[36.823778] (px4_interface) CommandEnded: {'returncode': 0}
+[36.828810] (-) TimerEvent: {}
+[36.851102] (px4_interface) JobEnded: {'identifier': 'px4_interface', 'rc': 0}
+[36.852471] (-) EventReactorShutdown: {}

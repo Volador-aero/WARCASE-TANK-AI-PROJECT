@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/operator_interface/ament_cmake_core/operator_interfaceConfig.cmake

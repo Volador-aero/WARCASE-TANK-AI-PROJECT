@@ -1,0 +1,91 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+-- Found FastRTPS: /opt/ros/humble/include  
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Looking for pthread.h
+-- Looking for pthread.h - found
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+-- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/adhithyan/tank_ai_ws/src/mission_manager/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/adhithyan/tank_ai_ws/build/mission_manager
+[ 10%] Building CXX object CMakeFiles/mission_manager_node.dir/src/action_manager.cpp.o
+[ 20%] Building CXX object CMakeFiles/mission_manager_node.dir/src/state_machine.cpp.o
+[ 30%] Building CXX object CMakeFiles/mission_manager_node.dir/src/mission_manager_node.cpp.o
+[ 50%] Building CXX object CMakeFiles/mission_manager_node.dir/src/event_processor.cpp.o
+[ 50%] Building CXX object CMakeFiles/mission_manager_node.dir/src/command_manager.cpp.o
+[ 60%] Building CXX object CMakeFiles/mission_manager_node.dir/src/failure_manager.cpp.o
+[ 70%] Building CXX object CMakeFiles/mission_manager_node.dir/src/health_manager.cpp.o
+[ 80%] Building CXX object CMakeFiles/mission_manager_node.dir/src/log_manager.cpp.o
+[ 90%] Building CXX object CMakeFiles/mission_manager_node.dir/src/transition_manager.cpp.o
+[100%] Linking CXX executable mission_manager_node
+[100%] Built target mission_manager_node
+-- Install configuration: ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/lib/mission_manager/mission_manager_node
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/mission_manager/lib/mission_manager/mission_manager_node" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/transition_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/event_processor.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/log_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/failure_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/event_ids.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/state_machine.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/command_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/action_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/health_manager.hpp
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/launch
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/launch/mission_manager.launch.py
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/config
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/config/mission_manager.yaml
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/docs
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/docs/mission_manager_design.md
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/package_run_dependencies/mission_manager
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/parent_prefix_path/mission_manager
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/ament_prefix_path.sh
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/ament_prefix_path.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/path.sh
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/path.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.bash
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.sh
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.zsh
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.dsv
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/packages/mission_manager
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/cmake/mission_managerConfig.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/cmake/mission_managerConfig-version.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.xml

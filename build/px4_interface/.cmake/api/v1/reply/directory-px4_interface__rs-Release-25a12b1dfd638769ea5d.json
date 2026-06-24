@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "px4_interface__rs",
+		"source" : "/home/adhithyan/tank_ai_ws/build/px4_interface/px4_interface__rs"
+	}
+}

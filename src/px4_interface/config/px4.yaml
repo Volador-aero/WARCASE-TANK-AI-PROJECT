@@ -1,0 +1,7 @@
+px4_interface_node:
+  ros__parameters:
+    connection_timeout: 5.0    # Seconds to wait for first heartbeat from MAVROS
+    heartbeat_timeout: 1.5     # Seconds before connection is marked as lost without heartbeat
+    telemetry_rate: 20.0       # Rate (Hz) of publishing telemetry state
+    command_rate: 20.0         # Rate (Hz) of publishing command setpoints to MAVROS
+    use_mock: true             # Enable mock simulation mode when true

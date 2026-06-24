@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/px4_interface/rosidl_generator_py/px4_interface/__init__.py

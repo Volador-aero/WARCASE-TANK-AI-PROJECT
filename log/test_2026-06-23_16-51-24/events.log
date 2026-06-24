@@ -1,0 +1,14 @@
+[0.000000] (-) TimerEvent: {}
+[0.000509] (simulation) JobQueued: {'identifier': 'simulation', 'dependencies': OrderedDict([('simulation', '/home/adhithyan/tank_ai_ws/install/simulation')])}
+[0.000773] (tracker) JobQueued: {'identifier': 'tracker', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages'), ('tracker', '/home/adhithyan/tank_ai_ws/install/tracker')])}
+[0.000867] (detector) JobQueued: {'identifier': 'detector', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages'), ('px4_interface', '/home/adhithyan/tank_ai_ws/install/px4_interface'), ('detector', '/home/adhithyan/tank_ai_ws/install/detector')])}
+[0.001209] (simulation) JobStarted: {'identifier': 'simulation'}
+[0.012409] (tracker) JobStarted: {'identifier': 'tracker'}
+[0.019711] (detector) JobStarted: {'identifier': 'detector'}
+[0.099528] (-) TimerEvent: {}
+[0.132455] (simulation) JobEnded: {'identifier': 'simulation', 'rc': 0}
+[0.197469] (tracker) JobEnded: {'identifier': 'tracker', 'rc': 0}
+[0.199612] (-) TimerEvent: {}
+[0.300365] (-) TimerEvent: {}
+[0.317190] (detector) JobEnded: {'identifier': 'detector', 'rc': 0}
+[0.318164] (-) EventReactorShutdown: {}

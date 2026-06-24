@@ -1,0 +1,211 @@
+-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+-- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+-- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/adhithyan/tank_ai_ws/build/px4_interface
+Consolidate compiler generated dependencies of target px4_interface__rosidl_generator_c
+[  2%] Built target px4_interface__rs
+[  4%] Building C object CMakeFiles/px4_interface__rosidl_generator_c.dir/rosidl_generator_c/px4_interface/msg/detail/telemetry_state__functions.c.o
+[  7%] Built target px4_interface__cpp
+[  7%] Built target ament_cmake_python_symlink_px4_interface
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_fastrtps_cpp
+[  9%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_interface/msg/detail/dds_fastrtps/telemetry_state__type_support.cpp.o
+[ 12%] Linking C shared library libpx4_interface__rosidl_generator_c.so
+[ 14%] Built target px4_interface__rosidl_generator_c
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_introspection_cpp
+[ 17%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_interface/msg/detail/telemetry_state__type_support.cpp.o
+[ 19%] Linking CXX shared library libpx4_interface__rosidl_typesupport_fastrtps_cpp.so
+[ 21%] Linking CXX shared library libpx4_interface__rosidl_typesupport_introspection_cpp.so
+[ 24%] Built target px4_interface__rosidl_typesupport_fastrtps_cpp
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_cpp
+[ 26%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/px4_interface/msg/telemetry_state__type_support.cpp.o
+[ 29%] Built target px4_interface__rosidl_typesupport_introspection_cpp
+[ 31%] Linking CXX shared library libpx4_interface__rosidl_typesupport_cpp.so
+running egg_info
+writing px4_interface.egg-info/PKG-INFO
+writing dependency_links to px4_interface.egg-info/dependency_links.txt
+writing top-level names to px4_interface.egg-info/top_level.txt
+reading manifest file 'px4_interface.egg-info/SOURCES.txt'
+writing manifest file 'px4_interface.egg-info/SOURCES.txt'
+[ 31%] Built target ament_cmake_python_build_px4_interface_egg
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_fastrtps_c
+[ 34%] Built target px4_interface__rosidl_typesupport_cpp
+[ 36%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/px4_interface/msg/detail/telemetry_state__type_support_c.cpp.o
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_introspection_c
+[ 39%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_interface/msg/detail/telemetry_state__type_support.c.o
+[ 41%] Linking C shared library libpx4_interface__rosidl_typesupport_introspection_c.so
+[ 43%] Built target px4_interface__rosidl_typesupport_introspection_c
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_c
+[ 46%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/px4_interface/msg/telemetry_state__type_support.cpp.o
+[ 48%] Linking CXX shared library libpx4_interface__rosidl_typesupport_c.so
+[ 51%] Linking CXX shared library libpx4_interface__rosidl_typesupport_fastrtps_c.so
+[ 53%] Built target px4_interface__rosidl_typesupport_c
+[ 56%] Built target px4_interface__rosidl_typesupport_fastrtps_c
+[ 56%] Built target px4_interface
+[ 58%] Built target px4_interface__py
+Consolidate compiler generated dependencies of target px4_interface_node
+Consolidate compiler generated dependencies of target px4_interface__rosidl_generator_py
+[ 60%] Building CXX object CMakeFiles/px4_interface_node.dir/src/px4_interface_node.cpp.o
+[ 63%] Building C object CMakeFiles/px4_interface__rosidl_generator_py.dir/rosidl_generator_py/px4_interface/msg/_telemetry_state_s.c.o
+[ 65%] Linking C shared library rosidl_generator_py/px4_interface/libpx4_interface__rosidl_generator_py.so
+[ 65%] Built target px4_interface__rosidl_generator_py
+[ 68%] Building CXX object CMakeFiles/px4_interface_node.dir/src/command_bridge.cpp.o
+[ 70%] Building CXX object CMakeFiles/px4_interface_node.dir/src/telemetry_bridge.cpp.o
+[ 73%] Building CXX object CMakeFiles/px4_interface_node.dir/src/mode_manager.cpp.o
+[ 75%] Building CXX object CMakeFiles/px4_interface_node.dir/src/connection_manager.cpp.o
+[ 78%] Building CXX object CMakeFiles/px4_interface_node.dir/src/event_manager.cpp.o
+[ 80%] Building CXX object CMakeFiles/px4_interface_node.dir/src/log_manager.cpp.o
+[ 82%] Building CXX object CMakeFiles/px4_interface_node.dir/src/health_manager.cpp.o
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_fastrtps_c__pyext
+[ 85%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[ 87%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[ 87%] Built target px4_interface__rosidl_typesupport_fastrtps_c__pyext
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_introspection_c__pyext
+[ 90%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_introspection_c.c.o
+[ 92%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[ 92%] Built target px4_interface__rosidl_typesupport_introspection_c__pyext
+Consolidate compiler generated dependencies of target px4_interface__rosidl_typesupport_c__pyext
+[ 95%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_c.c.o
+[ 97%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[ 97%] Built target px4_interface__rosidl_typesupport_c__pyext
+[100%] Linking CXX executable px4_interface_node
+[100%] Built target px4_interface_node
+-- Install configuration: "Release"
+-- Execute custom install script
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/rosidl_interfaces/px4_interface
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__functions.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__struct.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__type_support.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_generator_c__visibility_control.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/telemetry_state.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/library_path.sh
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/library_path.dsv
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_fastrtps_c.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__builder.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__struct.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__traits.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__type_support.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/telemetry_state.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_fastrtps_cpp.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_introspection_c.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/include/px4_interface/px4_interface/msg/detail/telemetry_state__rosidl_typesupport_introspection_cpp.hpp
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/pythonpath.sh
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/pythonpath.dsv
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/PKG-INFO
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/SOURCES.txt
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/dependency_links.txt
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface-0.0.0-py3.10.egg-info/top_level.txt
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/__init__.py
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/_px4_interface_s.ep.rosidl_typesupport_c.c
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/_px4_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/_px4_interface_s.ep.rosidl_typesupport_introspection_c.c
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/libpx4_interface__rosidl_generator_py.so
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/__init__.py
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/_telemetry_state.py
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/_telemetry_state_s.c
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+-- Up-to-date symlink: /home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/rust_packages/px4_interface
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/Cargo.toml
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/build.rs
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/lib.rs
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/msg.rs
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/rust/src/msg/rmw.rs
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/msg/TelemetryState.idl
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/msg/TelemetryState.msg
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/px4_interface/px4_interface_node
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/config/px4.yaml
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/launch/px4_interface.launch.py
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/package_run_dependencies/px4_interface
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/parent_prefix_path/px4_interface
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/ament_prefix_path.sh
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/ament_prefix_path.dsv
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/path.sh
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/environment/path.dsv
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.bash
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.sh
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.zsh
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/local_setup.dsv
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/package.dsv
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/ament_index/resource_index/packages/px4_interface
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/rosidl_cmake-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_libraries-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/ament_cmake_export_targets-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interfaceConfig.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interfaceConfig-version.cmake
+-- Symlinking: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/package.xml
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_c.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_c.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_c.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_c.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_cpp.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_fastrtps_cpp.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_c.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_c.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_c.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_c.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_cpp.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_introspection_cpp.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_cpp.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_typesupport_cpp.so" to ""
+Listing '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface'...
+Compiling '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/__init__.py'...
+Listing '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg'...
+Compiling '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/__init__.py'...
+Compiling '/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages/px4_interface/msg/_telemetry_state.py'...
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_py.so
+-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/px4_interface/lib/libpx4_interface__rosidl_generator_py.so" to ""
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_cExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_cExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_cppExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_typesupport_fastrtps_cppExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cppExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_introspection_cppExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cppExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/px4_interface__rosidl_typesupport_cppExport-release.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_pyExport.cmake
+-- Installing: /home/adhithyan/tank_ai_ws/install/px4_interface/share/px4_interface/cmake/export_px4_interface__rosidl_generator_pyExport-release.cmake

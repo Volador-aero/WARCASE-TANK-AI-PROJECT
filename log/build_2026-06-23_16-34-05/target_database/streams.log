@@ -1,0 +1,38 @@
+[0.143s] Invoking command in '/home/adhithyan/tank_ai_ws/build/target_database': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/target_database -- -j16 -l16
+[0.355s] [ 12%] Building CXX object CMakeFiles/target_database_node.dir/src/target_database_node.cpp.o
+[13.651s] [ 25%] Linking CXX executable target_database_node
+[14.332s] [100%] Built target target_database_node
+[14.350s] Invoked command in '/home/adhithyan/tank_ai_ws/build/target_database' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/target_database -- -j16 -l16
+[14.353s] Invoking command in '/home/adhithyan/tank_ai_ws/build/target_database': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/target_database
+[14.362s] -- Install configuration: ""
+[14.363s] -- Installing: /home/adhithyan/tank_ai_ws/install/target_database/lib/target_database/target_database_node
+[14.374s] -- Set runtime path of "/home/adhithyan/tank_ai_ws/install/target_database/lib/target_database/target_database_node" to ""
+[14.374s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/age_manager.hpp
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/target_store.hpp
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/target_record.hpp
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/event_manager.hpp
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/track_manager.hpp
+[14.375s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/history_manager.hpp
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/include/target_database/health_manager.hpp
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/launch
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/launch/target_database.launch.py
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/config
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/config/target_database.yaml
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/ament_index/resource_index/package_run_dependencies/target_database
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/ament_index/resource_index/parent_prefix_path/target_database
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/ament_prefix_path.sh
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/ament_prefix_path.dsv
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/path.sh
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/environment/path.dsv
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.bash
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.sh
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.zsh
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/local_setup.dsv
+[14.376s] -- Installing: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/package.dsv
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/ament_index/resource_index/packages/target_database
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/cmake/target_databaseConfig.cmake
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/cmake/target_databaseConfig-version.cmake
+[14.376s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/target_database/share/target_database/package.xml
+[14.379s] Invoked command in '/home/adhithyan/tank_ai_ws/build/target_database' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/target_database

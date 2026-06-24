@@ -1,0 +1,6 @@
+{
+  "package_name": "px4_interface",
+  "non_idl_tuples": [
+    "/home/adhithyan/tank_ai_ws/src/px4_interface:msg/TelemetryState.msg"
+  ]
+}

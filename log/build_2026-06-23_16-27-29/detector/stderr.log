@@ -1,0 +1,4 @@
+/home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp: In member function ‘void detector::DetectorNode::imageCallback(sensor_msgs::msg::Image_<std::allocator<void> >::ConstSharedPtr)’:
+/home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp:74:80: warning: unused parameter ‘msg’ [-Wunused-parameter]
+   74 | void DetectorNode::imageCallback(const sensor_msgs::msg::Image::ConstSharedPtr msg)
+      |                                  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~

@@ -1,0 +1,26 @@
+{
+  "package_name": "messages",
+  "non_idl_tuples": [
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/Detection.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/DetectionArray.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/TrackedTarget.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/TrackedTargetArray.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/TargetHistory.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/SelectedTarget.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/MissionState.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/SearchCommand.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/VelocityCommand.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/HealthStatus.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/Heartbeat.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/NodeStatus.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/ParameterChange.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/SystemLog.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:msg/SystemEvent.msg",
+    "/home/adhithyan/tank_ai_ws/src/messages:srv/SelectTarget.srv",
+    "/home/adhithyan/tank_ai_ws/src/messages:srv/ResetTracker.srv",
+    "/home/adhithyan/tank_ai_ws/src/messages:srv/ResumePatrol.srv",
+    "/home/adhithyan/tank_ai_ws/src/messages:srv/CancelSearch.srv",
+    "/home/adhithyan/tank_ai_ws/src/messages:action/FollowTarget.action",
+    "/home/adhithyan/tank_ai_ws/src/messages:action/SearchTarget.action"
+  ]
+}

@@ -1,0 +1,9 @@
+c++: fatal error: Killed signal terminated program cc1plus
+compilation terminated.
+gmake[2]: *** [CMakeFiles/search_node.dir/build.make:146: CMakeFiles/search_node.dir/src/event_manager.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+c++: fatal error: Killed signal terminated program cc1plus
+compilation terminated.
+gmake[2]: *** [CMakeFiles/search_node.dir/build.make:174: CMakeFiles/search_node.dir/src/health_manager.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/search_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

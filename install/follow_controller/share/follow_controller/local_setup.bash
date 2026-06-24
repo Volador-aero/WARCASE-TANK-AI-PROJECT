@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/follow_controller/ament_cmake_environment_hooks/local_setup.bash

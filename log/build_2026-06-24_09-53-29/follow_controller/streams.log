@@ -1,0 +1,59 @@
+[0.199s] Invoking command in '/home/adhithyan/tank_ai_ws/build/follow_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/follow_controller -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/follow_controller
+[0.220s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.392s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.404s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.695s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.700s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.708s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.723s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.741s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.788s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.790s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[13.296s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[13.359s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[13.398s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[13.415s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[13.422s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[13.505s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[13.510s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[13.512s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[13.515s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[13.684s] -- Configuring done
+[13.717s] -- Generating done
+[13.728s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/follow_controller
+[13.745s] Invoked command in '/home/adhithyan/tank_ai_ws/build/follow_controller' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/follow_controller -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/follow_controller
+[13.748s] Invoking command in '/home/adhithyan/tank_ai_ws/build/follow_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/follow_controller
+[13.857s] Consolidate compiler generated dependencies of target follow_controller_node
+[13.892s] [ 11%] Building CXX object CMakeFiles/follow_controller_node.dir/src/follow_controller_node.cpp.o
+[13.895s] [ 22%] Building CXX object CMakeFiles/follow_controller_node.dir/src/geometry_manager.cpp.o
+[20.737s] [ 33%] Building CXX object CMakeFiles/follow_controller_node.dir/src/target_centering_manager.cpp.o
+[22.055s] [ 44%] Building CXX object CMakeFiles/follow_controller_node.dir/src/velocity_controller.cpp.o
+[22.129s] [ 55%] Building CXX object CMakeFiles/follow_controller_node.dir/src/yaw_controller.cpp.o
+[22.195s] [ 66%] Building CXX object CMakeFiles/follow_controller_node.dir/src/event_manager.cpp.o
+[30.875s] [ 77%] Building CXX object CMakeFiles/follow_controller_node.dir/src/log_manager.cpp.o
+[39.177s] [ 88%] Building CXX object CMakeFiles/follow_controller_node.dir/src/health_manager.cpp.o
+[48.135s] [100%] Linking CXX executable follow_controller_node
+[48.780s] [100%] Built target follow_controller_node
+[48.801s] Invoked command in '/home/adhithyan/tank_ai_ws/build/follow_controller' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/follow_controller
+[48.804s] Invoking command in '/home/adhithyan/tank_ai_ws/build/follow_controller': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/follow_controller
+[48.818s] -- Install configuration: "Release"
+[48.818s] -- Execute custom install script
+[48.822s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/lib/follow_controller/follow_controller_node
+[48.849s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/config/follow_controller.yaml
+[48.870s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/launch/follow_controller.launch.py
+[48.891s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/ament_index/resource_index/package_run_dependencies/follow_controller
+[48.909s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/ament_index/resource_index/parent_prefix_path/follow_controller
+[48.928s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/ament_prefix_path.sh
+[48.944s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/ament_prefix_path.dsv
+[48.961s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/path.sh
+[48.978s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/path.dsv
+[48.995s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.bash
+[49.011s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.sh
+[49.029s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.zsh
+[49.046s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.dsv
+[49.063s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/package.dsv
+[49.080s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/ament_index/resource_index/packages/follow_controller
+[49.099s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/cmake/follow_controllerConfig.cmake
+[49.115s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/cmake/follow_controllerConfig-version.cmake
+[49.134s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/package.xml
+[49.154s] Invoked command in '/home/adhithyan/tank_ai_ws/build/follow_controller' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/follow_controller

@@ -1,0 +1,16 @@
+In file included from /home/adhithyan/tank_ai_ws/src/detector/src/inference_manager.cpp:1:
+/home/adhithyan/tank_ai_ws/src/detector/include/detector/inference_manager.hpp:9:10: fatal error: px4_interface/msg/telemetry_state.hpp: No such file or directory
+    9 | #include "px4_interface/msg/telemetry_state.hpp"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/detector_node.dir/build.make:118: CMakeFiles/detector_node.dir/src/inference_manager.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+In file included from /home/adhithyan/tank_ai_ws/src/detector/include/detector/detector_node.hpp:11,
+                 from /home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp:1:
+/home/adhithyan/tank_ai_ws/src/detector/include/detector/inference_manager.hpp:9:10: fatal error: px4_interface/msg/telemetry_state.hpp: No such file or directory
+    9 | #include "px4_interface/msg/telemetry_state.hpp"
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [CMakeFiles/detector_node.dir/build.make:76: CMakeFiles/detector_node.dir/src/detector_node.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detector_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

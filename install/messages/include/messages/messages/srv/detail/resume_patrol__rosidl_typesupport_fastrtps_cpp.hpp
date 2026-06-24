@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/messages/rosidl_typesupport_fastrtps_cpp/messages/srv/detail/resume_patrol__rosidl_typesupport_fastrtps_cpp.hpp

@@ -1,0 +1,11 @@
+mission_manager:
+
+  ros__parameters:
+
+    target_lost_timeout: 3.0
+
+    reacquire_timeout: 10.0
+
+    search_timeout: 20.0
+
+    event_queue_size: 100

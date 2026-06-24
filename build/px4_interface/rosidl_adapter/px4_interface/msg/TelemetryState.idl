@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from px4_interface/msg/TelemetryState.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+#include "geometry_msgs/msg/Vector3.idl"
+#include "std_msgs/msg/Header.idl"
+
+module px4_interface {
+  module msg {
+    struct TelemetryState {
+      std_msgs::msg::Header header;
+
+      uint32 interface_version;
+
+      geometry_msgs::msg::Point position;
+
+      geometry_msgs::msg::Vector3 velocity;
+
+      float altitude;
+
+      float heading;
+
+      float battery_percentage;
+
+      string vehicle_mode;
+    };
+  };
+};

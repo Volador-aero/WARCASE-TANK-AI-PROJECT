@@ -1,0 +1,11 @@
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/uninstall.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/detector_uninstall.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/detector_node.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/camera_node.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/test.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/edit_cache.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/rebuild_cache.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/list_install_components.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/install.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/install/local.dir
+/home/adhithyan/tank_ai_ws/build/detector/CMakeFiles/install/strip.dir

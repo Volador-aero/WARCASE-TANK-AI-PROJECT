@@ -1,0 +1,32 @@
+[0.235s] Invoking command in '/home/adhithyan/tank_ai_ws/build/detector': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/detector -- -j16 -l16
+[0.321s] [ 18%] Built target camera_node
+[0.333s] Consolidate compiler generated dependencies of target detector_node
+[0.361s] [ 27%] Building CXX object CMakeFiles/detector_node.dir/src/inference_manager.cpp.o
+[12.643s] [ 36%] Linking CXX executable detector_node
+[14.285s] [100%] Built target detector_node
+[14.303s] Invoked command in '/home/adhithyan/tank_ai_ws/build/detector' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/detector -- -j16 -l16
+[14.320s] Invoking command in '/home/adhithyan/tank_ai_ws/build/detector': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/detector
+[14.330s] -- Install configuration: ""
+[14.330s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/lib/detector/detector_node
+[14.346s] -- Set runtime path of "/home/adhithyan/tank_ai_ws/install/detector/lib/detector/detector_node" to ""
+[14.347s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/lib/detector/camera_node
+[14.348s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/config
+[14.348s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/config/detector.yaml
+[14.348s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/launch
+[14.348s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/launch/detector.launch.py
+[14.348s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/package_run_dependencies/detector
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/parent_prefix_path/detector
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/ament_prefix_path.sh
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/ament_prefix_path.dsv
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/path.sh
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/environment/path.dsv
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.bash
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.sh
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.zsh
+[14.349s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/local_setup.dsv
+[14.349s] -- Installing: /home/adhithyan/tank_ai_ws/install/detector/share/detector/package.dsv
+[14.350s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/ament_index/resource_index/packages/detector
+[14.350s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/cmake/detectorConfig.cmake
+[14.350s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/cmake/detectorConfig-version.cmake
+[14.350s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/detector/share/detector/package.xml
+[14.354s] Invoked command in '/home/adhithyan/tank_ai_ws/build/detector' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface:/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/px4_interface/lib:/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/px4_interface/local/lib/python3.10/dist-packages:/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/detector

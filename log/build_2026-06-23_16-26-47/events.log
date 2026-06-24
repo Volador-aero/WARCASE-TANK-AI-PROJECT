@@ -1,0 +1,328 @@
+[0.000000] (-) TimerEvent: {}
+[0.000409] (-) JobUnselected: {'identifier': 'follow_controller'}
+[0.000466] (-) JobUnselected: {'identifier': 'messages'}
+[0.000514] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000560] (-) JobUnselected: {'identifier': 'navigation_controller'}
+[0.000607] (-) JobUnselected: {'identifier': 'operator_interface'}
+[0.000653] (-) JobUnselected: {'identifier': 'px4_interface'}
+[0.000699] (-) JobUnselected: {'identifier': 'search'}
+[0.000745] (-) JobUnselected: {'identifier': 'target_database'}
+[0.000792] (-) JobUnselected: {'identifier': 'tracker'}
+[0.001386] (detector) JobQueued: {'identifier': 'detector', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages')])}
+[0.001467] (detector) JobStarted: {'identifier': 'detector'}
+[0.099404] (-) TimerEvent: {}
+[0.117148] (detector) JobProgress: {'identifier': 'detector', 'progress': 'cmake'}
+[0.121547] (detector) Command: {'cmd': ['/usr/bin/cmake', '/home/adhithyan/tank_ai_ws/src/detector', '-DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/detector'], 'cwd': '/home/adhithyan/tank_ai_ws/build/detector', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/43340_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/detector'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[0.199581] (-) TimerEvent: {}
+[0.299955] (-) TimerEvent: {}
+[0.338462] (detector) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.400128] (-) TimerEvent: {}
+[0.501079] (-) TimerEvent: {}
+[0.601405] (-) TimerEvent: {}
+[0.701854] (-) TimerEvent: {}
+[0.802171] (-) TimerEvent: {}
+[0.902476] (-) TimerEvent: {}
+[0.962996] (detector) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.002652] (-) TimerEvent: {}
+[1.102977] (-) TimerEvent: {}
+[1.203341] (-) TimerEvent: {}
+[1.303751] (-) TimerEvent: {}
+[1.404060] (-) TimerEvent: {}
+[1.504375] (-) TimerEvent: {}
+[1.522429] (detector) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.604549] (-) TimerEvent: {}
+[1.704950] (-) TimerEvent: {}
+[1.759944] (detector) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.770789] (detector) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.771331] (detector) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.771923] (detector) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.776828] (detector) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.805150] (-) TimerEvent: {}
+[1.905490] (-) TimerEvent: {}
+[2.005814] (-) TimerEvent: {}
+[2.037384] (detector) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.044089] (detector) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.044913] (detector) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.045076] (detector) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.048291] (detector) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.105973] (-) TimerEvent: {}
+[2.206256] (-) TimerEvent: {}
+[2.255890] (detector) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[2.306437] (-) TimerEvent: {}
+[2.380283] (detector) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[2.406648] (-) TimerEvent: {}
+[2.506974] (-) TimerEvent: {}
+[2.607423] (-) TimerEvent: {}
+[2.626384] (detector) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[2.631936] (detector) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[2.641706] (detector) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[2.654616] (detector) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[2.674093] (detector) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[2.707615] (-) TimerEvent: {}
+[2.721554] (detector) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[2.724275] (detector) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[2.807845] (-) TimerEvent: {}
+[2.908243] (-) TimerEvent: {}
+[3.008710] (-) TimerEvent: {}
+[3.109055] (-) TimerEvent: {}
+[3.209404] (-) TimerEvent: {}
+[3.309715] (-) TimerEvent: {}
+[3.409999] (-) TimerEvent: {}
+[3.510299] (-) TimerEvent: {}
+[3.610653] (-) TimerEvent: {}
+[3.710993] (-) TimerEvent: {}
+[3.811362] (-) TimerEvent: {}
+[3.911799] (-) TimerEvent: {}
+[4.012262] (-) TimerEvent: {}
+[4.112605] (-) TimerEvent: {}
+[4.212939] (-) TimerEvent: {}
+[4.313263] (-) TimerEvent: {}
+[4.413594] (-) TimerEvent: {}
+[4.507306] (detector) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[4.513751] (-) TimerEvent: {}
+[4.614150] (-) TimerEvent: {}
+[4.714511] (-) TimerEvent: {}
+[4.815097] (-) TimerEvent: {}
+[4.915797] (-) TimerEvent: {}
+[5.016092] (-) TimerEvent: {}
+[5.116508] (-) TimerEvent: {}
+[5.216968] (-) TimerEvent: {}
+[5.317289] (-) TimerEvent: {}
+[5.417613] (-) TimerEvent: {}
+[5.517975] (-) TimerEvent: {}
+[5.618338] (-) TimerEvent: {}
+[5.718714] (-) TimerEvent: {}
+[5.819130] (-) TimerEvent: {}
+[5.919480] (-) TimerEvent: {}
+[6.019869] (-) TimerEvent: {}
+[6.120148] (-) TimerEvent: {}
+[6.220504] (-) TimerEvent: {}
+[6.320930] (-) TimerEvent: {}
+[6.421263] (-) TimerEvent: {}
+[6.448468] (detector) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[6.521484] (-) TimerEvent: {}
+[6.621839] (-) TimerEvent: {}
+[6.722191] (-) TimerEvent: {}
+[6.822522] (-) TimerEvent: {}
+[6.922915] (-) TimerEvent: {}
+[7.023334] (-) TimerEvent: {}
+[7.123943] (-) TimerEvent: {}
+[7.224362] (-) TimerEvent: {}
+[7.324797] (-) TimerEvent: {}
+[7.425202] (-) TimerEvent: {}
+[7.525572] (-) TimerEvent: {}
+[7.625963] (-) TimerEvent: {}
+[7.726389] (-) TimerEvent: {}
+[7.826801] (-) TimerEvent: {}
+[7.927344] (-) TimerEvent: {}
+[8.027818] (-) TimerEvent: {}
+[8.128181] (-) TimerEvent: {}
+[8.228506] (-) TimerEvent: {}
+[8.328885] (-) TimerEvent: {}
+[8.429281] (-) TimerEvent: {}
+[8.529615] (-) TimerEvent: {}
+[8.630106] (-) TimerEvent: {}
+[8.730815] (-) TimerEvent: {}
+[8.831265] (-) TimerEvent: {}
+[8.931681] (-) TimerEvent: {}
+[9.032087] (-) TimerEvent: {}
+[9.132541] (-) TimerEvent: {}
+[9.232878] (-) TimerEvent: {}
+[9.333200] (-) TimerEvent: {}
+[9.433510] (-) TimerEvent: {}
+[9.533901] (-) TimerEvent: {}
+[9.634356] (-) TimerEvent: {}
+[9.734721] (-) TimerEvent: {}
+[9.835118] (-) TimerEvent: {}
+[9.935544] (-) TimerEvent: {}
+[9.963386] (detector) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[9.974829] (detector) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[10.035786] (-) TimerEvent: {}
+[10.136100] (-) TimerEvent: {}
+[10.196077] (detector) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[10.196722] (detector) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[10.236269] (-) TimerEvent: {}
+[10.336598] (-) TimerEvent: {}
+[10.417825] (detector) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[10.419443] (detector) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[10.436761] (-) TimerEvent: {}
+[10.476518] (detector) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[10.519102] (detector) StdoutLine: {'line': b'-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)\n'}
+[10.536957] (-) TimerEvent: {}
+[10.564581] (detector) StdoutLine: {'line': b'-- Found cv_bridge: 3.2.1 (/opt/ros/humble/share/cv_bridge/cmake)\n'}
+[10.588283] (detector) StdoutLine: {'line': b'-- Found OpenCV: /usr (found version "4.5.4") \n'}
+[10.637150] (-) TimerEvent: {}
+[10.672135] (detector) StdoutLine: {'line': b'-- Configuring done\n'}
+[10.714619] (detector) StdoutLine: {'line': b'-- Generating done\n'}
+[10.725420] (detector) StdoutLine: {'line': b'-- Build files have been written to: /home/adhithyan/tank_ai_ws/build/detector\n'}
+[10.737343] (-) TimerEvent: {}
+[10.743092] (detector) CommandEnded: {'returncode': 0}
+[10.745829] (detector) JobProgress: {'identifier': 'detector', 'progress': 'build'}
+[10.746200] (detector) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/adhithyan/tank_ai_ws/build/detector', '--', '-j16', '-l16'], 'cwd': '/home/adhithyan/tank_ai_ws/build/detector', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/43340_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/detector'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[10.827518] (detector) StdoutLine: {'line': b'[  9%] Building CXX object CMakeFiles/detector_node.dir/src/detector_node.cpp.o\n'}
+[10.828740] (detector) StdoutLine: {'line': b'[ 18%] Building CXX object CMakeFiles/detector_node.dir/src/preprocessing_manager.cpp.o\n'}
+[10.830532] (detector) StdoutLine: {'line': b'[ 27%] Building CXX object CMakeFiles/detector_node.dir/src/log_manager.cpp.o\n'}
+[10.833654] (detector) StdoutLine: {'line': b'[ 36%] Building CXX object CMakeFiles/detector_node.dir/src/image_manager.cpp.o\n'}
+[10.837976] (-) TimerEvent: {}
+[10.839269] (detector) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/detector_node.dir/src/post_processing_manager.cpp.o\n'}
+[10.839480] (detector) StdoutLine: {'line': b'[ 54%] Building CXX object CMakeFiles/detector_node.dir/src/inference_manager.cpp.o\n'}
+[10.839655] (detector) StdoutLine: {'line': b'[ 63%] Building CXX object CMakeFiles/camera_node.dir/src/camera_node.cpp.o\n'}
+[10.839783] (detector) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/detector_node.dir/src/event_manager.cpp.o\n'}
+[10.839864] (detector) StdoutLine: {'line': b'[ 81%] Building CXX object CMakeFiles/detector_node.dir/src/health_manager.cpp.o\n'}
+[10.938187] (-) TimerEvent: {}
+[11.038530] (-) TimerEvent: {}
+[11.138852] (-) TimerEvent: {}
+[11.239185] (-) TimerEvent: {}
+[11.339514] (-) TimerEvent: {}
+[11.439843] (-) TimerEvent: {}
+[11.540193] (-) TimerEvent: {}
+[11.563497] (detector) StderrLine: {'line': b'In file included from /home/adhithyan/tank_ai_ws/src/detector/src/inference_manager.cpp:1:\n'}
+[11.563907] (detector) StderrLine: {'line': b'/home/adhithyan/tank_ai_ws/src/detector/include/detector/inference_manager.hpp:9:10: fatal error: px4_interface/msg/telemetry_state.hpp: No such file or directory\n'}
+[11.564121] (detector) StderrLine: {'line': b'    9 | #include "px4_interface/msg/telemetry_state.hpp"\n'}
+[11.564264] (detector) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[11.564349] (detector) StderrLine: {'line': b'compilation terminated.\n'}
+[11.574594] (detector) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/detector_node.dir/build.make:118: CMakeFiles/detector_node.dir/src/inference_manager.cpp.o] Error 1\n'}
+[11.575011] (detector) StderrLine: {'line': b'gmake[2]: *** Waiting for unfinished jobs....\n'}
+[11.578394] (detector) StderrLine: {'line': b'In file included from /home/adhithyan/tank_ai_ws/src/detector/include/detector/detector_node.hpp:11,\n'}
+[11.578679] (detector) StderrLine: {'line': b'                 from /home/adhithyan/tank_ai_ws/src/detector/src/detector_node.cpp:1:\n'}
+[11.578850] (detector) StderrLine: {'line': b'/home/adhithyan/tank_ai_ws/src/detector/include/detector/inference_manager.hpp:9:10: fatal error: px4_interface/msg/telemetry_state.hpp: No such file or directory\n'}
+[11.578958] (detector) StderrLine: {'line': b'    9 | #include "px4_interface/msg/telemetry_state.hpp"\n'}
+[11.579018] (detector) StderrLine: {'line': b'      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n'}
+[11.579071] (detector) StderrLine: {'line': b'compilation terminated.\n'}
+[11.588840] (detector) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/detector_node.dir/build.make:76: CMakeFiles/detector_node.dir/src/detector_node.cpp.o] Error 1\n'}
+[11.640364] (-) TimerEvent: {}
+[11.740758] (-) TimerEvent: {}
+[11.841114] (-) TimerEvent: {}
+[11.941540] (-) TimerEvent: {}
+[12.041888] (-) TimerEvent: {}
+[12.142241] (-) TimerEvent: {}
+[12.242632] (-) TimerEvent: {}
+[12.342992] (-) TimerEvent: {}
+[12.443342] (-) TimerEvent: {}
+[12.543720] (-) TimerEvent: {}
+[12.644120] (-) TimerEvent: {}
+[12.744510] (-) TimerEvent: {}
+[12.844869] (-) TimerEvent: {}
+[12.945209] (-) TimerEvent: {}
+[13.045548] (-) TimerEvent: {}
+[13.145912] (-) TimerEvent: {}
+[13.246263] (-) TimerEvent: {}
+[13.346614] (-) TimerEvent: {}
+[13.447345] (-) TimerEvent: {}
+[13.547803] (-) TimerEvent: {}
+[13.648177] (-) TimerEvent: {}
+[13.748591] (-) TimerEvent: {}
+[13.848959] (-) TimerEvent: {}
+[13.949366] (-) TimerEvent: {}
+[14.049786] (-) TimerEvent: {}
+[14.150224] (-) TimerEvent: {}
+[14.250596] (-) TimerEvent: {}
+[14.350975] (-) TimerEvent: {}
+[14.451393] (-) TimerEvent: {}
+[14.551884] (-) TimerEvent: {}
+[14.652310] (-) TimerEvent: {}
+[14.752700] (-) TimerEvent: {}
+[14.853109] (-) TimerEvent: {}
+[14.953612] (-) TimerEvent: {}
+[15.054162] (-) TimerEvent: {}
+[15.154556] (-) TimerEvent: {}
+[15.255038] (-) TimerEvent: {}
+[15.355485] (-) TimerEvent: {}
+[15.455900] (-) TimerEvent: {}
+[15.556346] (-) TimerEvent: {}
+[15.656965] (-) TimerEvent: {}
+[15.757432] (-) TimerEvent: {}
+[15.857837] (-) TimerEvent: {}
+[15.958231] (-) TimerEvent: {}
+[16.058660] (-) TimerEvent: {}
+[16.159063] (-) TimerEvent: {}
+[16.259442] (-) TimerEvent: {}
+[16.359835] (-) TimerEvent: {}
+[16.460210] (-) TimerEvent: {}
+[16.560644] (-) TimerEvent: {}
+[16.661053] (-) TimerEvent: {}
+[16.761479] (-) TimerEvent: {}
+[16.861901] (-) TimerEvent: {}
+[16.962272] (-) TimerEvent: {}
+[17.062733] (-) TimerEvent: {}
+[17.163108] (-) TimerEvent: {}
+[17.263562] (-) TimerEvent: {}
+[17.363919] (-) TimerEvent: {}
+[17.464310] (-) TimerEvent: {}
+[17.564654] (-) TimerEvent: {}
+[17.665030] (-) TimerEvent: {}
+[17.765484] (-) TimerEvent: {}
+[17.865918] (-) TimerEvent: {}
+[17.966388] (-) TimerEvent: {}
+[18.066868] (-) TimerEvent: {}
+[18.167277] (-) TimerEvent: {}
+[18.267817] (-) TimerEvent: {}
+[18.368191] (-) TimerEvent: {}
+[18.468965] (-) TimerEvent: {}
+[18.569456] (-) TimerEvent: {}
+[18.669804] (-) TimerEvent: {}
+[18.770307] (-) TimerEvent: {}
+[18.870635] (-) TimerEvent: {}
+[18.971009] (-) TimerEvent: {}
+[19.071367] (-) TimerEvent: {}
+[19.171716] (-) TimerEvent: {}
+[19.272047] (-) TimerEvent: {}
+[19.372379] (-) TimerEvent: {}
+[19.472712] (-) TimerEvent: {}
+[19.573067] (-) TimerEvent: {}
+[19.673407] (-) TimerEvent: {}
+[19.773813] (-) TimerEvent: {}
+[19.874223] (-) TimerEvent: {}
+[19.974549] (-) TimerEvent: {}
+[20.074878] (-) TimerEvent: {}
+[20.175211] (-) TimerEvent: {}
+[20.275550] (-) TimerEvent: {}
+[20.375949] (-) TimerEvent: {}
+[20.395645] (detector) StdoutLine: {'line': b'[ 90%] Linking CXX executable camera_node\n'}
+[20.476118] (-) TimerEvent: {}
+[20.576482] (-) TimerEvent: {}
+[20.676855] (-) TimerEvent: {}
+[20.777240] (-) TimerEvent: {}
+[20.877615] (-) TimerEvent: {}
+[20.977895] (-) TimerEvent: {}
+[21.078230] (-) TimerEvent: {}
+[21.178544] (-) TimerEvent: {}
+[21.278904] (-) TimerEvent: {}
+[21.379262] (-) TimerEvent: {}
+[21.480013] (-) TimerEvent: {}
+[21.580745] (-) TimerEvent: {}
+[21.598190] (detector) StdoutLine: {'line': b'[ 90%] Built target camera_node\n'}
+[21.680978] (-) TimerEvent: {}
+[21.781459] (-) TimerEvent: {}
+[21.881792] (-) TimerEvent: {}
+[21.982293] (-) TimerEvent: {}
+[22.082683] (-) TimerEvent: {}
+[22.183018] (-) TimerEvent: {}
+[22.283360] (-) TimerEvent: {}
+[22.383680] (-) TimerEvent: {}
+[22.484125] (-) TimerEvent: {}
+[22.584578] (-) TimerEvent: {}
+[22.685003] (-) TimerEvent: {}
+[22.785416] (-) TimerEvent: {}
+[22.885843] (-) TimerEvent: {}
+[22.986258] (-) TimerEvent: {}
+[23.086599] (-) TimerEvent: {}
+[23.186984] (-) TimerEvent: {}
+[23.287332] (-) TimerEvent: {}
+[23.387632] (-) TimerEvent: {}
+[23.488054] (-) TimerEvent: {}
+[23.588494] (-) TimerEvent: {}
+[23.688985] (-) TimerEvent: {}
+[23.789436] (-) TimerEvent: {}
+[23.889759] (-) TimerEvent: {}
+[23.990057] (-) TimerEvent: {}
+[24.090451] (-) TimerEvent: {}
+[24.190845] (-) TimerEvent: {}
+[24.291198] (-) TimerEvent: {}
+[24.391522] (-) TimerEvent: {}
+[24.491911] (-) TimerEvent: {}
+[24.550472] (detector) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/detector_node.dir/all] Error 2\n'}
+[24.551151] (detector) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[24.558483] (detector) CommandEnded: {'returncode': 2}
+[24.580308] (detector) JobEnded: {'identifier': 'detector', 'rc': 2}
+[24.591641] (-) EventReactorShutdown: {}

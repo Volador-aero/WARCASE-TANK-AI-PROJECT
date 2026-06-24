@@ -1,0 +1,22 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from messages/msg/MissionState.msg
+// generated code does not contain a copyright notice
+
+#include "builtin_interfaces/msg/Time.idl"
+#include "std_msgs/msg/Header.idl"
+
+module messages {
+  module msg {
+    struct MissionState {
+      std_msgs::msg::Header header;
+
+      uint32 interface_version;
+
+      uint32 current_state;
+
+      uint32 previous_state;
+
+      builtin_interfaces::msg::Time state_entry_time;
+    };
+  };
+};

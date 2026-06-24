@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from messages/srv/ResumePatrol.srv
+// generated code does not contain a copyright notice
+
+
+module messages {
+  module srv {
+    struct ResumePatrol_Request {
+      uint8 structure_needs_at_least_one_member;
+    };
+    struct ResumePatrol_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

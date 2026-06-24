@@ -1,0 +1,6 @@
+navigation_controller_node:
+  ros__parameters:
+    max_velocity: 8.0          # Max linear velocity magnitude in m/s
+    max_acceleration: 2.5      # Max linear acceleration magnitude in m/s^2
+    max_yaw_rate: 1.5          # Max yaw rate in rad/s
+    priority_timeout: 1.5      # Seconds before an active command source is considered timed out

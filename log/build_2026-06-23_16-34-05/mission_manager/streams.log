@@ -1,0 +1,39 @@
+[0.129s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[0.320s] [100%] Built target mission_manager_node
+[0.380s] Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[0.382s] Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/mission_manager
+[0.437s] -- Install configuration: ""
+[0.439s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/lib/mission_manager/mission_manager_node
+[0.440s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include
+[0.440s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager
+[0.441s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/transition_manager.hpp
+[0.441s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/event_processor.hpp
+[0.442s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/log_manager.hpp
+[0.442s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/failure_manager.hpp
+[0.442s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/event_ids.hpp
+[0.443s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/state_machine.hpp
+[0.444s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/command_manager.hpp
+[0.444s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/action_manager.hpp
+[0.444s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/include/mission_manager/health_manager.hpp
+[0.445s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/launch
+[0.445s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/launch/mission_manager.launch.py
+[0.445s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/config
+[0.445s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/config/mission_manager.yaml
+[0.445s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/docs
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/docs/mission_manager_design.md
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/package_run_dependencies/mission_manager
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/parent_prefix_path/mission_manager
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/ament_prefix_path.sh
+[0.446s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/ament_prefix_path.dsv
+[0.447s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/path.sh
+[0.447s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/environment/path.dsv
+[0.447s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.bash
+[0.448s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.sh
+[0.448s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.zsh
+[0.449s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/local_setup.dsv
+[0.449s] -- Installing: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.dsv
+[0.449s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/ament_index/resource_index/packages/mission_manager
+[0.450s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/cmake/mission_managerConfig.cmake
+[0.450s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/cmake/mission_managerConfig-version.cmake
+[0.450s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.xml
+[0.478s] Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/mission_manager

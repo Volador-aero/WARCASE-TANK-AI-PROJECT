@@ -1,0 +1,248 @@
+[0.000000] (-) TimerEvent: {}
+[0.000292] (-) JobUnselected: {'identifier': 'messages'}
+[0.000397] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000460] (-) JobUnselected: {'identifier': 'operator_interface'}
+[0.000951] (-) JobUnselected: {'identifier': 'target_database'}
+[0.001225] (search) JobQueued: {'identifier': 'search', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages')])}
+[0.001426] (search) JobStarted: {'identifier': 'search'}
+[0.098844] (-) TimerEvent: {}
+[0.199116] (-) TimerEvent: {}
+[0.275599] (search) JobProgress: {'identifier': 'search', 'progress': 'cmake'}
+[0.278279] (search) JobProgress: {'identifier': 'search', 'progress': 'build'}
+[0.279233] (search) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/adhithyan/tank_ai_ws/build/search', '--', '-j16', '-l16'], 'cwd': '/home/adhithyan/tank_ai_ws/build/search', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/19857_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/search'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[0.299277] (-) TimerEvent: {}
+[0.399533] (-) TimerEvent: {}
+[0.499818] (-) TimerEvent: {}
+[0.503295] (search) StdoutLine: {'line': b'Consolidate compiler generated dependencies of target search_node\n'}
+[0.542259] (search) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/search_node.dir/src/search_node.cpp.o\n'}
+[0.544537] (search) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/search_node.dir/src/search_pattern_manager.cpp.o\n'}
+[0.545003] (search) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/search_node.dir/src/event_manager.cpp.o\n'}
+[0.545202] (search) StdoutLine: {'line': b'[ 44%] Building CXX object CMakeFiles/search_node.dir/src/prediction_manager.cpp.o\n'}
+[0.546207] (search) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/search_node.dir/src/reacquisition_manager.cpp.o\n'}
+[0.546565] (search) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/search_node.dir/src/log_manager.cpp.o\n'}
+[0.547868] (search) StdoutLine: {'line': b'[ 77%] Building CXX object CMakeFiles/search_node.dir/src/health_manager.cpp.o\n'}
+[0.600040] (-) TimerEvent: {}
+[0.700394] (-) TimerEvent: {}
+[0.800705] (-) TimerEvent: {}
+[0.901081] (-) TimerEvent: {}
+[1.001379] (-) TimerEvent: {}
+[1.101682] (-) TimerEvent: {}
+[1.201983] (-) TimerEvent: {}
+[1.302267] (-) TimerEvent: {}
+[1.402591] (-) TimerEvent: {}
+[1.502941] (-) TimerEvent: {}
+[1.603292] (-) TimerEvent: {}
+[1.703650] (-) TimerEvent: {}
+[1.804001] (-) TimerEvent: {}
+[1.904310] (-) TimerEvent: {}
+[2.004644] (-) TimerEvent: {}
+[2.104970] (-) TimerEvent: {}
+[2.205293] (-) TimerEvent: {}
+[2.305571] (-) TimerEvent: {}
+[2.405957] (-) TimerEvent: {}
+[2.506284] (-) TimerEvent: {}
+[2.606646] (-) TimerEvent: {}
+[2.707066] (-) TimerEvent: {}
+[2.807482] (-) TimerEvent: {}
+[2.907984] (-) TimerEvent: {}
+[3.008285] (-) TimerEvent: {}
+[3.108638] (-) TimerEvent: {}
+[3.208961] (-) TimerEvent: {}
+[3.309278] (-) TimerEvent: {}
+[3.409579] (-) TimerEvent: {}
+[3.509885] (-) TimerEvent: {}
+[3.610225] (-) TimerEvent: {}
+[3.710591] (-) TimerEvent: {}
+[3.810954] (-) TimerEvent: {}
+[3.911255] (-) TimerEvent: {}
+[4.011581] (-) TimerEvent: {}
+[4.111881] (-) TimerEvent: {}
+[4.212183] (-) TimerEvent: {}
+[4.312482] (-) TimerEvent: {}
+[4.412833] (-) TimerEvent: {}
+[4.513345] (-) TimerEvent: {}
+[4.613746] (-) TimerEvent: {}
+[4.714096] (-) TimerEvent: {}
+[4.814446] (-) TimerEvent: {}
+[4.914843] (-) TimerEvent: {}
+[5.015241] (-) TimerEvent: {}
+[5.115532] (-) TimerEvent: {}
+[5.215904] (-) TimerEvent: {}
+[5.316269] (-) TimerEvent: {}
+[5.416694] (-) TimerEvent: {}
+[5.517006] (-) TimerEvent: {}
+[5.617323] (-) TimerEvent: {}
+[5.717629] (-) TimerEvent: {}
+[5.817891] (-) TimerEvent: {}
+[5.918162] (-) TimerEvent: {}
+[6.018436] (-) TimerEvent: {}
+[6.118744] (-) TimerEvent: {}
+[6.219052] (-) TimerEvent: {}
+[6.319528] (-) TimerEvent: {}
+[6.419778] (-) TimerEvent: {}
+[6.520053] (-) TimerEvent: {}
+[6.620321] (-) TimerEvent: {}
+[6.720606] (-) TimerEvent: {}
+[6.820835] (-) TimerEvent: {}
+[6.921229] (-) TimerEvent: {}
+[7.021456] (-) TimerEvent: {}
+[7.121661] (-) TimerEvent: {}
+[7.221922] (-) TimerEvent: {}
+[7.322146] (-) TimerEvent: {}
+[7.422439] (-) TimerEvent: {}
+[7.522658] (-) TimerEvent: {}
+[7.622873] (-) TimerEvent: {}
+[7.723148] (-) TimerEvent: {}
+[7.823410] (-) TimerEvent: {}
+[7.923649] (-) TimerEvent: {}
+[8.023925] (-) TimerEvent: {}
+[8.124209] (-) TimerEvent: {}
+[8.224466] (-) TimerEvent: {}
+[8.324756] (-) TimerEvent: {}
+[8.425104] (-) TimerEvent: {}
+[8.525357] (-) TimerEvent: {}
+[8.625678] (-) TimerEvent: {}
+[8.725975] (-) TimerEvent: {}
+[8.826221] (-) TimerEvent: {}
+[8.926440] (-) TimerEvent: {}
+[9.026673] (-) TimerEvent: {}
+[9.126910] (-) TimerEvent: {}
+[9.227172] (-) TimerEvent: {}
+[9.327451] (-) TimerEvent: {}
+[9.427769] (-) TimerEvent: {}
+[9.528050] (-) TimerEvent: {}
+[9.628345] (-) TimerEvent: {}
+[9.728656] (-) TimerEvent: {}
+[9.829050] (-) TimerEvent: {}
+[9.929391] (-) TimerEvent: {}
+[10.029624] (-) TimerEvent: {}
+[10.129910] (-) TimerEvent: {}
+[10.230218] (-) TimerEvent: {}
+[10.330589] (-) TimerEvent: {}
+[10.430971] (-) TimerEvent: {}
+[10.531269] (-) TimerEvent: {}
+[10.631495] (-) TimerEvent: {}
+[10.731795] (-) TimerEvent: {}
+[10.832064] (-) TimerEvent: {}
+[10.932412] (-) TimerEvent: {}
+[11.032764] (-) TimerEvent: {}
+[11.133233] (-) TimerEvent: {}
+[11.233602] (-) TimerEvent: {}
+[11.333892] (-) TimerEvent: {}
+[11.434161] (-) TimerEvent: {}
+[11.534447] (-) TimerEvent: {}
+[11.634708] (-) TimerEvent: {}
+[11.735007] (-) TimerEvent: {}
+[11.835248] (-) TimerEvent: {}
+[11.935503] (-) TimerEvent: {}
+[12.035779] (-) TimerEvent: {}
+[12.136064] (-) TimerEvent: {}
+[12.236339] (-) TimerEvent: {}
+[12.336589] (-) TimerEvent: {}
+[12.436938] (-) TimerEvent: {}
+[12.537188] (-) TimerEvent: {}
+[12.637512] (-) TimerEvent: {}
+[12.737758] (-) TimerEvent: {}
+[12.838051] (-) TimerEvent: {}
+[12.938280] (-) TimerEvent: {}
+[13.038545] (-) TimerEvent: {}
+[13.138857] (-) TimerEvent: {}
+[13.239136] (-) TimerEvent: {}
+[13.339516] (-) TimerEvent: {}
+[13.439912] (-) TimerEvent: {}
+[13.540199] (-) TimerEvent: {}
+[13.640463] (-) TimerEvent: {}
+[13.740798] (-) TimerEvent: {}
+[13.841165] (-) TimerEvent: {}
+[13.941427] (-) TimerEvent: {}
+[14.041678] (-) TimerEvent: {}
+[14.141946] (-) TimerEvent: {}
+[14.242214] (-) TimerEvent: {}
+[14.342456] (-) TimerEvent: {}
+[14.442734] (-) TimerEvent: {}
+[14.543018] (-) TimerEvent: {}
+[14.643336] (-) TimerEvent: {}
+[14.743687] (-) TimerEvent: {}
+[14.843919] (-) TimerEvent: {}
+[14.944195] (-) TimerEvent: {}
+[15.044457] (-) TimerEvent: {}
+[15.144740] (-) TimerEvent: {}
+[15.245046] (-) TimerEvent: {}
+[15.345349] (-) TimerEvent: {}
+[15.445673] (-) TimerEvent: {}
+[15.545922] (-) TimerEvent: {}
+[15.646255] (-) TimerEvent: {}
+[15.746514] (-) TimerEvent: {}
+[15.846773] (-) TimerEvent: {}
+[15.947035] (-) TimerEvent: {}
+[16.047286] (-) TimerEvent: {}
+[16.147544] (-) TimerEvent: {}
+[16.247820] (-) TimerEvent: {}
+[16.348118] (-) TimerEvent: {}
+[16.448363] (-) TimerEvent: {}
+[16.548669] (-) TimerEvent: {}
+[16.649008] (-) TimerEvent: {}
+[16.749342] (-) TimerEvent: {}
+[16.849683] (-) TimerEvent: {}
+[16.949960] (-) TimerEvent: {}
+[17.050319] (-) TimerEvent: {}
+[17.150636] (-) TimerEvent: {}
+[17.251059] (-) TimerEvent: {}
+[17.351426] (-) TimerEvent: {}
+[17.451758] (-) TimerEvent: {}
+[17.552152] (-) TimerEvent: {}
+[17.652467] (-) TimerEvent: {}
+[17.752781] (-) TimerEvent: {}
+[17.853253] (-) TimerEvent: {}
+[17.953610] (-) TimerEvent: {}
+[18.053942] (-) TimerEvent: {}
+[18.154231] (-) TimerEvent: {}
+[18.254517] (-) TimerEvent: {}
+[18.354832] (-) TimerEvent: {}
+[18.455133] (-) TimerEvent: {}
+[18.555423] (-) TimerEvent: {}
+[18.655689] (-) TimerEvent: {}
+[18.707325] (search) StdoutLine: {'line': b'[ 88%] Linking CXX executable search_node\n'}
+[18.755866] (-) TimerEvent: {}
+[18.856152] (-) TimerEvent: {}
+[18.956422] (-) TimerEvent: {}
+[19.056727] (-) TimerEvent: {}
+[19.157084] (-) TimerEvent: {}
+[19.257285] (-) TimerEvent: {}
+[19.357553] (-) TimerEvent: {}
+[19.457802] (-) TimerEvent: {}
+[19.558116] (-) TimerEvent: {}
+[19.658417] (-) TimerEvent: {}
+[19.758653] (-) TimerEvent: {}
+[19.858959] (-) TimerEvent: {}
+[19.959229] (-) TimerEvent: {}
+[20.004422] (search) StdoutLine: {'line': b'[100%] Built target search_node\n'}
+[20.024080] (search) CommandEnded: {'returncode': 0}
+[20.026277] (search) JobProgress: {'identifier': 'search', 'progress': 'install'}
+[20.041003] (search) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/adhithyan/tank_ai_ws/build/search'], 'cwd': '/home/adhithyan/tank_ai_ws/build/search', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/19857_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/search'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[20.057439] (search) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[20.059343] (-) TimerEvent: {}
+[20.060727] (search) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/search/lib/search/search_node\n'}
+[20.079014] (search) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/search/lib/search/search_node" to ""\n'}
+[20.079377] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/config\n'}
+[20.079762] (search) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/search/share/search/config/search.yaml\n'}
+[20.081255] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/launch\n'}
+[20.081770] (search) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/search/share/search/launch/search.launch.py\n'}
+[20.083141] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/ament_index/resource_index/package_run_dependencies/search\n'}
+[20.083469] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/ament_index/resource_index/parent_prefix_path/search\n'}
+[20.083880] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/ament_prefix_path.sh\n'}
+[20.084520] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/ament_prefix_path.dsv\n'}
+[20.084637] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/path.sh\n'}
+[20.084712] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/path.dsv\n'}
+[20.085007] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.bash\n'}
+[20.085147] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.sh\n'}
+[20.085223] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.zsh\n'}
+[20.085284] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.dsv\n'}
+[20.085664] (search) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/search/share/search/package.dsv\n'}
+[20.086052] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/ament_index/resource_index/packages/search\n'}
+[20.086210] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/cmake/searchConfig.cmake\n'}
+[20.086302] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/cmake/searchConfig-version.cmake\n'}
+[20.086367] (search) StdoutLine: {'line': b'-- Up-to-date: /home/adhithyan/tank_ai_ws/install/search/share/search/package.xml\n'}
+[20.089087] (search) CommandEnded: {'returncode': 0}
+[20.129901] (search) JobEnded: {'identifier': 'search', 'rc': 0}
+[20.131461] (-) EventReactorShutdown: {}

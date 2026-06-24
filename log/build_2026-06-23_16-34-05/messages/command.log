@@ -1,0 +1,4 @@
+Invoking command in '/home/adhithyan/tank_ai_ws/build/messages': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/messages -- -j16 -l16
+Invoked command in '/home/adhithyan/tank_ai_ws/build/messages' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/messages -- -j16 -l16
+Invoking command in '/home/adhithyan/tank_ai_ws/build/messages': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/messages
+Invoked command in '/home/adhithyan/tank_ai_ws/build/messages' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/messages

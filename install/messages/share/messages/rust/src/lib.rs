@@ -1,0 +1,1 @@
+/home/adhithyan/tank_ai_ws/build/messages/rosidl_generator_rs/messages/rust/src/lib.rs

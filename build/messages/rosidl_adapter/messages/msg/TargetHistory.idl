@@ -1,0 +1,24 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from messages/msg/TargetHistory.msg
+// generated code does not contain a copyright notice
+
+#include "messages/msg/TrackedTarget.idl"
+#include "std_msgs/msg/Header.idl"
+
+module messages {
+  module msg {
+    struct TargetHistory {
+      std_msgs::msg::Header header;
+
+      uint32 interface_version;
+
+      uint32 target_id;
+
+      sequence<messages::msg::TrackedTarget> history;
+
+      float total_lifetime;
+
+      boolean terminated;
+    };
+  };
+};

@@ -1,0 +1,28 @@
+[0.154s] Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/operator_interface -- -j16 -l16
+[0.300s] [100%] Built target operator_interface_node
+[0.333s] Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/operator_interface -- -j16 -l16
+[0.336s] Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/operator_interface
+[0.408s] -- Install configuration: ""
+[0.408s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/lib/operator_interface/operator_interface_node
+[0.408s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/config
+[0.408s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/config/operator_interface.yaml
+[0.409s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/launch
+[0.409s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/launch/operator_interface.launch.py
+[0.409s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/docs
+[0.409s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/docs/operator_interface_design.md
+[0.410s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/ament_index/resource_index/package_run_dependencies/operator_interface
+[0.410s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/ament_index/resource_index/parent_prefix_path/operator_interface
+[0.410s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/ament_prefix_path.sh
+[0.410s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/ament_prefix_path.dsv
+[0.410s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/path.sh
+[0.411s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/environment/path.dsv
+[0.411s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.bash
+[0.411s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.sh
+[0.411s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.zsh
+[0.412s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/local_setup.dsv
+[0.412s] -- Installing: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.dsv
+[0.412s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/ament_index/resource_index/packages/operator_interface
+[0.412s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/cmake/operator_interfaceConfig.cmake
+[0.412s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/cmake/operator_interfaceConfig-version.cmake
+[0.413s] -- Up-to-date: /home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.xml
+[0.459s] Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/operator_interface

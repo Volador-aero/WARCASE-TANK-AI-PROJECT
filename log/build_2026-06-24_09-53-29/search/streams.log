@@ -1,0 +1,53 @@
+[0.210s] Invoking command in '/home/adhithyan/tank_ai_ws/build/search': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/search -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/search
+[0.231s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.412s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.423s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.707s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.710s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.718s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.730s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.745s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.786s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.788s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[12.337s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[12.406s] -- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)
+[12.443s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[12.591s] -- Configuring done
+[12.616s] -- Generating done
+[12.625s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/search
+[12.640s] Invoked command in '/home/adhithyan/tank_ai_ws/build/search' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/search -DCMAKE_BUILD_TYPE=Release -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/search
+[12.642s] Invoking command in '/home/adhithyan/tank_ai_ws/build/search': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/search
+[12.737s] Consolidate compiler generated dependencies of target search_node
+[12.769s] [ 11%] Building CXX object CMakeFiles/search_node.dir/src/search_node.cpp.o
+[12.769s] [ 22%] Building CXX object CMakeFiles/search_node.dir/src/prediction_manager.cpp.o
+[13.956s] [ 33%] Building CXX object CMakeFiles/search_node.dir/src/search_pattern_manager.cpp.o
+[15.236s] [ 44%] Building CXX object CMakeFiles/search_node.dir/src/reacquisition_manager.cpp.o
+[16.317s] [ 55%] Building CXX object CMakeFiles/search_node.dir/src/timeout_manager.cpp.o
+[16.539s] [ 66%] Building CXX object CMakeFiles/search_node.dir/src/event_manager.cpp.o
+[24.453s] [ 77%] Building CXX object CMakeFiles/search_node.dir/src/log_manager.cpp.o
+[31.999s] [ 88%] Building CXX object CMakeFiles/search_node.dir/src/health_manager.cpp.o
+[40.272s] [100%] Linking CXX executable search_node
+[40.822s] [100%] Built target search_node
+[40.844s] Invoked command in '/home/adhithyan/tank_ai_ws/build/search' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/search
+[40.847s] Invoking command in '/home/adhithyan/tank_ai_ws/build/search': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/search
+[40.862s] -- Install configuration: "Release"
+[40.862s] -- Execute custom install script
+[40.865s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/lib/search/search_node
+[40.888s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/config/search.yaml
+[40.906s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/launch/search.launch.py
+[40.923s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/ament_index/resource_index/package_run_dependencies/search
+[40.939s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/ament_index/resource_index/parent_prefix_path/search
+[40.955s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/ament_prefix_path.sh
+[40.971s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/ament_prefix_path.dsv
+[40.986s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/path.sh
+[41.001s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/environment/path.dsv
+[41.019s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.bash
+[41.035s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.sh
+[41.051s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.zsh
+[41.066s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/local_setup.dsv
+[41.081s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/package.dsv
+[41.097s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/ament_index/resource_index/packages/search
+[41.112s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/cmake/searchConfig.cmake
+[41.126s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/cmake/searchConfig-version.cmake
+[41.141s] -- Symlinking: /home/adhithyan/tank_ai_ws/install/search/share/search/package.xml
+[41.159s] Invoked command in '/home/adhithyan/tank_ai_ws/build/search' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/search

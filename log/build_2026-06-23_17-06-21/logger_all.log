@@ -1,0 +1,461 @@
+[0.464s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install', '--packages-select', 'tracker', 'operator_interface', 'mission_manager', 'search']
+[0.465s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['tracker', 'operator_interface', 'mission_manager', 'search'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x7f1e8d81f340>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7f1e8d81ee30>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7f1e8d81ee30>>)
+[0.967s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.967s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.967s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.967s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.967s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.967s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.968s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/adhithyan/tank_ai_ws'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.968s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.992s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.993s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.993s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.993s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.993s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[0.994s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.995s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.996s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.996s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ignore', 'ignore_ament_install']
+[0.996s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore'
+[0.996s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ignore_ament_install'
+[0.996s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_pkg']
+[0.996s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_pkg'
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['colcon_meta']
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'colcon_meta'
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['ros']
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'ros'
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['cmake', 'python']
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'cmake'
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python'
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extensions ['python_setup_py']
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch) by extension 'python_setup_py'
+[0.997s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ignore'
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ignore_ament_install'
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['colcon_pkg']
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'colcon_pkg'
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['colcon_meta']
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'colcon_meta'
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['ros']
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'ros'
+[0.998s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['cmake', 'python']
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'cmake'
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'python'
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extensions ['python_setup_py']
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(launch/__pycache__) by extension 'python_setup_py'
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.999s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extensions ['ignore', 'ignore_ament_install']
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extension 'ignore'
+[1.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extension 'ignore_ament_install'
+[1.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extensions ['colcon_pkg']
+[1.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extension 'colcon_pkg'
+[1.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extensions ['colcon_meta']
+[1.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extension 'colcon_meta'
+[1.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extensions ['ros']
+[1.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/detector) by extension 'ros'
+[1.007s] DEBUG:colcon.colcon_core.package_identification:Package 'src/detector' with type 'ros.ament_cmake' and name 'detector'
+[1.007s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extensions ['ignore', 'ignore_ament_install']
+[1.007s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extension 'ignore'
+[1.007s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extension 'ignore_ament_install'
+[1.008s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extensions ['colcon_pkg']
+[1.008s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extension 'colcon_pkg'
+[1.008s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extensions ['colcon_meta']
+[1.008s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extension 'colcon_meta'
+[1.008s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extensions ['ros']
+[1.008s] Level 1:colcon.colcon_core.package_identification:_identify(src/follow_controller) by extension 'ros'
+[1.009s] DEBUG:colcon.colcon_core.package_identification:Package 'src/follow_controller' with type 'ros.ament_cmake' and name 'follow_controller'
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extensions ['ignore', 'ignore_ament_install']
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extension 'ignore'
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extension 'ignore_ament_install'
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extensions ['colcon_pkg']
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extension 'colcon_pkg'
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extensions ['colcon_meta']
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extension 'colcon_meta'
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extensions ['ros']
+[1.009s] Level 1:colcon.colcon_core.package_identification:_identify(src/messages) by extension 'ros'
+[1.010s] DEBUG:colcon.colcon_core.package_identification:Package 'src/messages' with type 'ros.ament_cmake' and name 'messages'
+[1.010s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extensions ['ignore', 'ignore_ament_install']
+[1.010s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extension 'ignore'
+[1.010s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extension 'ignore_ament_install'
+[1.011s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extensions ['colcon_pkg']
+[1.011s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extension 'colcon_pkg'
+[1.011s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extensions ['colcon_meta']
+[1.011s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extension 'colcon_meta'
+[1.011s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extensions ['ros']
+[1.011s] Level 1:colcon.colcon_core.package_identification:_identify(src/mission_manager) by extension 'ros'
+[1.012s] DEBUG:colcon.colcon_core.package_identification:Package 'src/mission_manager' with type 'ros.ament_cmake' and name 'mission_manager'
+[1.012s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extensions ['ignore', 'ignore_ament_install']
+[1.012s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extension 'ignore'
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extension 'ignore_ament_install'
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extensions ['colcon_pkg']
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extension 'colcon_pkg'
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extensions ['colcon_meta']
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extension 'colcon_meta'
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extensions ['ros']
+[1.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/navigation_controller) by extension 'ros'
+[1.014s] DEBUG:colcon.colcon_core.package_identification:Package 'src/navigation_controller' with type 'ros.ament_cmake' and name 'navigation_controller'
+[1.014s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extensions ['ignore', 'ignore_ament_install']
+[1.014s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extension 'ignore'
+[1.014s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extension 'ignore_ament_install'
+[1.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extensions ['colcon_pkg']
+[1.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extension 'colcon_pkg'
+[1.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extensions ['colcon_meta']
+[1.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extension 'colcon_meta'
+[1.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extensions ['ros']
+[1.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/operator_interface) by extension 'ros'
+[1.016s] DEBUG:colcon.colcon_core.package_identification:Package 'src/operator_interface' with type 'ros.ament_cmake' and name 'operator_interface'
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extensions ['ignore', 'ignore_ament_install']
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extension 'ignore'
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extension 'ignore_ament_install'
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extensions ['colcon_pkg']
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extension 'colcon_pkg'
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extensions ['colcon_meta']
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extension 'colcon_meta'
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extensions ['ros']
+[1.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/px4_interface) by extension 'ros'
+[1.017s] DEBUG:colcon.colcon_core.package_identification:Package 'src/px4_interface' with type 'ros.ament_cmake' and name 'px4_interface'
+[1.017s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extensions ['ignore', 'ignore_ament_install']
+[1.017s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extension 'ignore'
+[1.017s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extension 'ignore_ament_install'
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extensions ['colcon_pkg']
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extension 'colcon_pkg'
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extensions ['colcon_meta']
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extension 'colcon_meta'
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extensions ['ros']
+[1.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/search) by extension 'ros'
+[1.019s] DEBUG:colcon.colcon_core.package_identification:Package 'src/search' with type 'ros.ament_cmake' and name 'search'
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extensions ['ignore', 'ignore_ament_install']
+[1.019s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extension 'ignore'
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extension 'ignore_ament_install'
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extensions ['colcon_pkg']
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extension 'colcon_pkg'
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extensions ['colcon_meta']
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extension 'colcon_meta'
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extensions ['ros']
+[1.020s] Level 1:colcon.colcon_core.package_identification:_identify(src/simulation) by extension 'ros'
+[1.021s] DEBUG:colcon.colcon_core.package_identification:Package 'src/simulation' with type 'ros.ament_cmake' and name 'simulation'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extensions ['ignore', 'ignore_ament_install']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extension 'ignore'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extension 'ignore_ament_install'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extensions ['colcon_pkg']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extension 'colcon_pkg'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extensions ['colcon_meta']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extension 'colcon_meta'
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extensions ['ros']
+[1.021s] Level 1:colcon.colcon_core.package_identification:_identify(src/target_database) by extension 'ros'
+[1.022s] DEBUG:colcon.colcon_core.package_identification:Package 'src/target_database' with type 'ros.ament_cmake' and name 'target_database'
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extensions ['ignore', 'ignore_ament_install']
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extension 'ignore'
+[1.022s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extension 'ignore_ament_install'
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extensions ['colcon_pkg']
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extension 'colcon_pkg'
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extensions ['colcon_meta']
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extension 'colcon_meta'
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extensions ['ros']
+[1.023s] Level 1:colcon.colcon_core.package_identification:_identify(src/tracker) by extension 'ros'
+[1.024s] DEBUG:colcon.colcon_core.package_identification:Package 'src/tracker' with type 'ros.ament_cmake' and name 'tracker'
+[1.024s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[1.024s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[1.024s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[1.024s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[1.024s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[1.078s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'messages' in 'src/messages'
+[1.078s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'simulation' in 'src/simulation'
+[1.078s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'follow_controller' in 'src/follow_controller'
+[1.079s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'navigation_controller' in 'src/navigation_controller'
+[1.079s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'px4_interface' in 'src/px4_interface'
+[1.079s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'target_database' in 'src/target_database'
+[1.079s] INFO:colcon.colcon_core.package_selection:Skipping not selected package 'detector' in 'src/detector'
+[1.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[1.080s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[1.102s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 273 installed packages in /opt/ros/humble
+[1.104s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[1.146s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'cmake_target' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'cmake_clean_cache' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'cmake_clean_first' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'cmake_force_configure' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'ament_cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'catkin_cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'mission_manager' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.147s] DEBUG:colcon.colcon_core.verb:Building package 'mission_manager' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/adhithyan/tank_ai_ws/build/mission_manager', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/adhithyan/tank_ai_ws/install/mission_manager', 'merge_install': False, 'path': '/home/adhithyan/tank_ai_ws/src/mission_manager', 'symlink_install': True, 'test_result_base': None}
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'cmake_target' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'cmake_clean_first' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'cmake_force_configure' from command line to 'False'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'ament_cmake_args' from command line to 'None'
+[1.147s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'operator_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.148s] DEBUG:colcon.colcon_core.verb:Building package 'operator_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/adhithyan/tank_ai_ws/build/operator_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/adhithyan/tank_ai_ws/install/operator_interface', 'merge_install': False, 'path': '/home/adhithyan/tank_ai_ws/src/operator_interface', 'symlink_install': True, 'test_result_base': None}
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_target' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_clean_cache' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_clean_first' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'cmake_force_configure' from command line to 'False'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'ament_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'catkin_cmake_args' from command line to 'None'
+[1.148s] Level 5:colcon.colcon_core.verb:set package 'search' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.148s] DEBUG:colcon.colcon_core.verb:Building package 'search' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/adhithyan/tank_ai_ws/build/search', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/adhithyan/tank_ai_ws/install/search', 'merge_install': False, 'path': '/home/adhithyan/tank_ai_ws/src/search', 'symlink_install': True, 'test_result_base': None}
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_args' from command line to 'None'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_target' from command line to 'None'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_clean_cache' from command line to 'False'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_clean_first' from command line to 'False'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'cmake_force_configure' from command line to 'False'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'ament_cmake_args' from command line to 'None'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'catkin_cmake_args' from command line to 'None'
+[1.149s] Level 5:colcon.colcon_core.verb:set package 'tracker' build argument 'catkin_skip_building_tests' from command line to 'False'
+[1.149s] DEBUG:colcon.colcon_core.verb:Building package 'tracker' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/adhithyan/tank_ai_ws/build/tracker', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/adhithyan/tank_ai_ws/install/tracker', 'merge_install': False, 'path': '/home/adhithyan/tank_ai_ws/src/tracker', 'symlink_install': True, 'test_result_base': None}
+[1.149s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[1.152s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[1.152s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/adhithyan/tank_ai_ws/src/mission_manager' with build type 'ament_cmake'
+[1.152s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/adhithyan/tank_ai_ws/src/mission_manager'
+[1.161s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[1.161s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.161s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.167s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/adhithyan/tank_ai_ws/src/operator_interface' with build type 'ament_cmake'
+[1.168s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/adhithyan/tank_ai_ws/src/operator_interface'
+[1.168s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.168s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.174s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/adhithyan/tank_ai_ws/src/search' with build type 'ament_cmake'
+[1.174s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/adhithyan/tank_ai_ws/src/search'
+[1.174s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.175s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.179s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/adhithyan/tank_ai_ws/src/tracker' with build type 'ament_cmake'
+[1.180s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/adhithyan/tank_ai_ws/src/tracker'
+[1.180s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.181s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[1.282s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/operator_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/operator_interface
+[1.288s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/mission_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/mission_manager
+[1.294s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/search': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/search -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/search
+[1.299s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/tracker': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/tracker -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/tracker
+[6.821s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/mission_manager -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/mission_manager
+[6.825s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[7.388s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/operator_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/operator_interface
+[7.390s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/operator_interface -- -j16 -l16
+[7.393s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/search' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/search -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/search
+[7.394s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/search': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/search -- -j16 -l16
+[7.520s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/tracker' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/tracker -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/tracker
+[7.523s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/tracker': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/tracker -- -j16 -l16
+[14.483s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/tracker' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/tracker -- -j16 -l16
+[14.497s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/tracker': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/tracker
+[14.768s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tracker)
+[14.769s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/tracker' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/tracker
+[14.779s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker' for CMake module files
+[14.779s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker' for CMake config files
+[14.782s] Level 1:colcon.colcon_core.shell:create_environment_hook('tracker', 'cmake_prefix_path')
+[14.782s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/hook/cmake_prefix_path.ps1'
+[14.784s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/hook/cmake_prefix_path.dsv'
+[14.785s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/hook/cmake_prefix_path.sh'
+[14.786s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/lib'
+[14.787s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/bin'
+[14.787s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/lib/pkgconfig/tracker.pc'
+[14.787s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/lib/python3.10/site-packages'
+[14.788s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/bin'
+[14.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.ps1'
+[14.790s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.dsv'
+[14.792s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.sh'
+[14.793s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.bash'
+[14.795s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.zsh'
+[14.796s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/tracker/share/colcon-core/packages/tracker)
+[14.797s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(tracker)
+[14.797s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker' for CMake module files
+[14.798s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker' for CMake config files
+[14.799s] Level 1:colcon.colcon_core.shell:create_environment_hook('tracker', 'cmake_prefix_path')
+[14.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/hook/cmake_prefix_path.ps1'
+[14.800s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/hook/cmake_prefix_path.dsv'
+[14.801s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/hook/cmake_prefix_path.sh'
+[14.801s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/lib'
+[14.802s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/bin'
+[14.802s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/lib/pkgconfig/tracker.pc'
+[14.802s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/lib/python3.10/site-packages'
+[14.803s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/tracker/bin'
+[14.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.ps1'
+[14.804s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.dsv'
+[14.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.sh'
+[14.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.bash'
+[14.805s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.zsh'
+[14.806s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/tracker/share/colcon-core/packages/tracker)
+[16.289s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/operator_interface -- -j16 -l16
+[16.291s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/operator_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/operator_interface
+[16.585s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(operator_interface)
+[16.586s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface' for CMake module files
+[16.586s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/operator_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/operator_interface
+[16.587s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface' for CMake config files
+[16.589s] Level 1:colcon.colcon_core.shell:create_environment_hook('operator_interface', 'cmake_prefix_path')
+[16.590s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/hook/cmake_prefix_path.ps1'
+[16.590s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/hook/cmake_prefix_path.dsv'
+[16.591s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/hook/cmake_prefix_path.sh'
+[16.592s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/lib'
+[16.592s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/bin'
+[16.592s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/lib/pkgconfig/operator_interface.pc'
+[16.592s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/lib/python3.10/site-packages'
+[16.593s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/bin'
+[16.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.ps1'
+[16.594s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.dsv'
+[16.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.sh'
+[16.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.bash'
+[16.595s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.zsh'
+[16.596s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/operator_interface/share/colcon-core/packages/operator_interface)
+[16.596s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(operator_interface)
+[16.597s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface' for CMake module files
+[16.597s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface' for CMake config files
+[16.598s] Level 1:colcon.colcon_core.shell:create_environment_hook('operator_interface', 'cmake_prefix_path')
+[16.599s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/hook/cmake_prefix_path.ps1'
+[16.600s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/hook/cmake_prefix_path.dsv'
+[16.600s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/hook/cmake_prefix_path.sh'
+[16.601s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/lib'
+[16.601s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/bin'
+[16.601s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/lib/pkgconfig/operator_interface.pc'
+[16.602s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/lib/python3.10/site-packages'
+[16.602s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/operator_interface/bin'
+[16.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.ps1'
+[16.603s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.dsv'
+[16.604s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.sh'
+[16.605s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.bash'
+[16.605s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/operator_interface/share/operator_interface/package.zsh'
+[16.606s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/operator_interface/share/colcon-core/packages/operator_interface)
+[22.919s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/mission_manager -- -j16 -l16
+[22.922s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/mission_manager': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/mission_manager
+[23.355s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mission_manager)
+[23.355s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager' for CMake module files
+[23.356s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/mission_manager' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/mission_manager
+[23.356s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager' for CMake config files
+[23.360s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_manager', 'cmake_prefix_path')
+[23.360s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/hook/cmake_prefix_path.ps1'
+[23.361s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/hook/cmake_prefix_path.dsv'
+[23.361s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/hook/cmake_prefix_path.sh'
+[23.362s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/lib'
+[23.362s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/bin'
+[23.362s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/lib/pkgconfig/mission_manager.pc'
+[23.363s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/lib/python3.10/site-packages'
+[23.364s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/bin'
+[23.364s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.ps1'
+[23.365s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.dsv'
+[23.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.sh'
+[23.366s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.bash'
+[23.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.zsh'
+[23.367s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/mission_manager/share/colcon-core/packages/mission_manager)
+[23.368s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(mission_manager)
+[23.369s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager' for CMake module files
+[23.369s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager' for CMake config files
+[23.371s] Level 1:colcon.colcon_core.shell:create_environment_hook('mission_manager', 'cmake_prefix_path')
+[23.371s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/hook/cmake_prefix_path.ps1'
+[23.372s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/hook/cmake_prefix_path.dsv'
+[23.373s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/hook/cmake_prefix_path.sh'
+[23.374s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/lib'
+[23.374s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/bin'
+[23.374s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/lib/pkgconfig/mission_manager.pc'
+[23.374s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/lib/python3.10/site-packages'
+[23.375s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/mission_manager/bin'
+[23.375s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.ps1'
+[23.376s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.dsv'
+[23.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.sh'
+[23.377s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.bash'
+[23.378s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/mission_manager/share/mission_manager/package.zsh'
+[23.379s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/mission_manager/share/colcon-core/packages/mission_manager)
+[27.209s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/search' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/search -- -j16 -l16
+[27.211s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/adhithyan/tank_ai_ws/build/search': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/search
+[27.501s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(search)
+[27.501s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search' for CMake module files
+[27.502s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/adhithyan/tank_ai_ws/build/search' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/search
+[27.502s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search' for CMake config files
+[27.504s] Level 1:colcon.colcon_core.shell:create_environment_hook('search', 'cmake_prefix_path')
+[27.505s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/search/share/search/hook/cmake_prefix_path.ps1'
+[27.506s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/search/share/search/hook/cmake_prefix_path.dsv'
+[27.506s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/search/share/search/hook/cmake_prefix_path.sh'
+[27.507s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/lib'
+[27.508s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/bin'
+[27.508s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/lib/pkgconfig/search.pc'
+[27.508s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/lib/python3.10/site-packages'
+[27.509s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/bin'
+[27.509s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.ps1'
+[27.510s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/search/share/search/package.dsv'
+[27.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.sh'
+[27.511s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.bash'
+[27.513s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.zsh'
+[27.514s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/search/share/colcon-core/packages/search)
+[27.515s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(search)
+[27.515s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search' for CMake module files
+[27.516s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search' for CMake config files
+[27.517s] Level 1:colcon.colcon_core.shell:create_environment_hook('search', 'cmake_prefix_path')
+[27.517s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/search/share/search/hook/cmake_prefix_path.ps1'
+[27.517s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/adhithyan/tank_ai_ws/install/search/share/search/hook/cmake_prefix_path.dsv'
+[27.518s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/adhithyan/tank_ai_ws/install/search/share/search/hook/cmake_prefix_path.sh'
+[27.519s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/lib'
+[27.519s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/bin'
+[27.519s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/lib/pkgconfig/search.pc'
+[27.519s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/lib/python3.10/site-packages'
+[27.520s] Level 1:colcon.colcon_core.environment:checking '/home/adhithyan/tank_ai_ws/install/search/bin'
+[27.520s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.ps1'
+[27.521s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/adhithyan/tank_ai_ws/install/search/share/search/package.dsv'
+[27.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.sh'
+[27.522s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.bash'
+[27.523s] INFO:colcon.colcon_core.shell:Creating package script '/home/adhithyan/tank_ai_ws/install/search/share/search/package.zsh'
+[27.524s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/adhithyan/tank_ai_ws/install/search/share/colcon-core/packages/search)
+[27.524s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[27.525s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[27.525s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[27.525s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[27.605s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[27.605s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[27.605s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[27.606s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[27.606s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.FileNotFound: Failed to connect to socket /run/user/1000/bus: No such file or directory
+[27.607s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[27.607s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adhithyan/tank_ai_ws/install/local_setup.ps1'
+[27.609s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/adhithyan/tank_ai_ws/install/_local_setup_util_ps1.py'
+[27.612s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adhithyan/tank_ai_ws/install/setup.ps1'
+[27.613s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adhithyan/tank_ai_ws/install/local_setup.sh'
+[27.614s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/adhithyan/tank_ai_ws/install/_local_setup_util_sh.py'
+[27.615s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adhithyan/tank_ai_ws/install/setup.sh'
+[27.617s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adhithyan/tank_ai_ws/install/local_setup.bash'
+[27.618s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adhithyan/tank_ai_ws/install/setup.bash'
+[27.620s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/adhithyan/tank_ai_ws/install/local_setup.zsh'
+[27.621s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/adhithyan/tank_ai_ws/install/setup.zsh'

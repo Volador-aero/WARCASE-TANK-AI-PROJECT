@@ -1,0 +1,80 @@
+[0.134s] Invoking command in '/home/adhithyan/tank_ai_ws/build/tracker': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/tracker -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/tracker
+[0.543s] -- The C compiler identification is GNU 11.4.0
+[1.261s] -- The CXX compiler identification is GNU 11.4.0
+[1.723s] -- Detecting C compiler ABI info
+[1.965s] -- Detecting C compiler ABI info - done
+[1.972s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.973s] -- Detecting C compile features
+[1.974s] -- Detecting C compile features - done
+[1.980s] -- Detecting CXX compiler ABI info
+[2.214s] -- Detecting CXX compiler ABI info - done
+[2.222s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.223s] -- Detecting CXX compile features
+[2.223s] -- Detecting CXX compile features - done
+[2.242s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[2.449s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[2.612s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[2.882s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[2.893s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[2.914s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[2.940s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.974s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.065s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[3.072s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[4.971s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[6.850s] -- Found FastRTPS: /opt/ros/humble/include  
+[10.309s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[10.330s] -- Looking for pthread.h
+[10.562s] -- Looking for pthread.h - found
+[10.563s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[10.782s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[10.783s] -- Found Threads: TRUE  
+[10.889s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[10.923s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[10.942s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[11.123s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[11.198s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[11.200s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[11.200s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[11.203s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[11.341s] -- Configuring done
+[11.374s] -- Generating done
+[11.382s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/tracker
+[11.401s] Invoked command in '/home/adhithyan/tank_ai_ws/build/tracker' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/tracker -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/tracker
+[11.404s] Invoking command in '/home/adhithyan/tank_ai_ws/build/tracker': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/tracker -- -j16 -l16
+[11.491s] [ 50%] Building CXX object CMakeFiles/tracker_node.dir/src/event_manager.cpp.o
+[11.491s] [ 50%] Building CXX object CMakeFiles/tracker_node.dir/src/detection_manager.cpp.o
+[11.491s] [ 50%] Building CXX object CMakeFiles/tracker_node.dir/src/velocity_estimator.cpp.o
+[11.491s] [ 50%] Building CXX object CMakeFiles/tracker_node.dir/src/association_manager.cpp.o
+[11.495s] [ 50%] Building CXX object CMakeFiles/tracker_node.dir/src/track_manager.cpp.o
+[11.496s] [ 60%] Building CXX object CMakeFiles/tracker_node.dir/src/health_manager.cpp.o
+[11.496s] [ 70%] Building CXX object CMakeFiles/tracker_node.dir/src/log_manager.cpp.o
+[11.497s] [ 80%] Building CXX object CMakeFiles/tracker_node.dir/src/tracker.cpp.o
+[11.498s] [ 90%] Building CXX object CMakeFiles/tracker_node.dir/src/tracker_node.cpp.o
+[25.521s] [100%] Linking CXX executable tracker_node
+[26.618s] [100%] Built target tracker_node
+[26.640s] Invoked command in '/home/adhithyan/tank_ai_ws/build/tracker' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/tracker -- -j16 -l16
+[26.658s] Invoking command in '/home/adhithyan/tank_ai_ws/build/tracker': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/tracker
+[26.671s] -- Install configuration: ""
+[26.674s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/lib/tracker/tracker_node
+[26.686s] -- Set runtime path of "/home/adhithyan/tank_ai_ws/install/tracker/lib/tracker/tracker_node" to ""
+[26.686s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/config
+[26.687s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/config/tracker.yaml
+[26.688s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/launch
+[26.689s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/launch/tracker.launch.py
+[26.691s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/ament_index/resource_index/package_run_dependencies/tracker
+[26.692s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/ament_index/resource_index/parent_prefix_path/tracker
+[26.693s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/environment/ament_prefix_path.sh
+[26.694s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/environment/ament_prefix_path.dsv
+[26.695s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/environment/path.sh
+[26.695s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/environment/path.dsv
+[26.696s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/local_setup.bash
+[26.696s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/local_setup.sh
+[26.697s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/local_setup.zsh
+[26.697s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/local_setup.dsv
+[26.697s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.dsv
+[26.699s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/ament_index/resource_index/packages/tracker
+[26.700s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/cmake/trackerConfig.cmake
+[26.701s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/cmake/trackerConfig-version.cmake
+[26.701s] -- Installing: /home/adhithyan/tank_ai_ws/install/tracker/share/tracker/package.xml
+[26.709s] Invoked command in '/home/adhithyan/tank_ai_ws/build/tracker' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --install /home/adhithyan/tank_ai_ws/build/tracker

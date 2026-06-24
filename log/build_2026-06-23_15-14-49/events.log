@@ -1,0 +1,504 @@
+[0.000000] (-) TimerEvent: {}
+[0.000276] (-) JobUnselected: {'identifier': 'messages'}
+[0.000353] (-) JobUnselected: {'identifier': 'mission_manager'}
+[0.000975] (-) JobUnselected: {'identifier': 'operator_interface'}
+[0.001325] (-) JobUnselected: {'identifier': 'search'}
+[0.001395] (-) JobUnselected: {'identifier': 'target_database'}
+[0.001425] (follow_controller) JobQueued: {'identifier': 'follow_controller', 'dependencies': OrderedDict([('messages', '/home/adhithyan/tank_ai_ws/install/messages')])}
+[0.001451] (follow_controller) JobStarted: {'identifier': 'follow_controller'}
+[0.098886] (-) TimerEvent: {}
+[0.199224] (-) TimerEvent: {}
+[0.221502] (follow_controller) JobProgress: {'identifier': 'follow_controller', 'progress': 'cmake'}
+[0.228824] (follow_controller) Command: {'cmd': ['/usr/bin/cmake', '/home/adhithyan/tank_ai_ws/src/follow_controller', '-DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/follow_controller'], 'cwd': '/home/adhithyan/tank_ai_ws/build/follow_controller', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/21507_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/follow_controller'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[0.299322] (-) TimerEvent: {}
+[0.399632] (-) TimerEvent: {}
+[0.499919] (-) TimerEvent: {}
+[0.600184] (-) TimerEvent: {}
+[0.700542] (-) TimerEvent: {}
+[0.723237] (follow_controller) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.800715] (-) TimerEvent: {}
+[0.900998] (-) TimerEvent: {}
+[1.001353] (-) TimerEvent: {}
+[1.101665] (-) TimerEvent: {}
+[1.201964] (-) TimerEvent: {}
+[1.302330] (-) TimerEvent: {}
+[1.402646] (-) TimerEvent: {}
+[1.503031] (-) TimerEvent: {}
+[1.603299] (-) TimerEvent: {}
+[1.703680] (-) TimerEvent: {}
+[1.784111] (follow_controller) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.803818] (-) TimerEvent: {}
+[1.904088] (-) TimerEvent: {}
+[2.004411] (-) TimerEvent: {}
+[2.104755] (-) TimerEvent: {}
+[2.205031] (-) TimerEvent: {}
+[2.305306] (-) TimerEvent: {}
+[2.405602] (-) TimerEvent: {}
+[2.476104] (follow_controller) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[2.505779] (-) TimerEvent: {}
+[2.606186] (-) TimerEvent: {}
+[2.706498] (-) TimerEvent: {}
+[2.765785] (follow_controller) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[2.775083] (follow_controller) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[2.806753] (-) TimerEvent: {}
+[2.821002] (follow_controller) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[2.822323] (follow_controller) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[2.828729] (follow_controller) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[2.906917] (-) TimerEvent: {}
+[3.007219] (-) TimerEvent: {}
+[3.107528] (-) TimerEvent: {}
+[3.127574] (follow_controller) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[3.137726] (follow_controller) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[3.138377] (follow_controller) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[3.139011] (follow_controller) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[3.178550] (follow_controller) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[3.207683] (-) TimerEvent: {}
+[3.307966] (-) TimerEvent: {}
+[3.408278] (-) TimerEvent: {}
+[3.428781] (follow_controller) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.508425] (-) TimerEvent: {}
+[3.608732] (-) TimerEvent: {}
+[3.709017] (-) TimerEvent: {}
+[3.711995] (follow_controller) StdoutLine: {'line': b'-- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.809127] (-) TimerEvent: {}
+[3.909506] (-) TimerEvent: {}
+[4.009885] (-) TimerEvent: {}
+[4.110190] (-) TimerEvent: {}
+[4.194879] (follow_controller) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.205724] (follow_controller) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.210275] (-) TimerEvent: {}
+[4.228461] (follow_controller) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.261165] (follow_controller) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.300696] (follow_controller) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.310462] (-) TimerEvent: {}
+[4.410831] (-) TimerEvent: {}
+[4.412186] (follow_controller) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.419920] (follow_controller) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.510954] (-) TimerEvent: {}
+[4.611224] (-) TimerEvent: {}
+[4.711521] (-) TimerEvent: {}
+[4.811802] (-) TimerEvent: {}
+[4.912089] (-) TimerEvent: {}
+[5.012400] (-) TimerEvent: {}
+[5.112693] (-) TimerEvent: {}
+[5.212996] (-) TimerEvent: {}
+[5.313288] (-) TimerEvent: {}
+[5.413678] (-) TimerEvent: {}
+[5.513974] (-) TimerEvent: {}
+[5.614322] (-) TimerEvent: {}
+[5.714653] (-) TimerEvent: {}
+[5.814975] (-) TimerEvent: {}
+[5.915281] (-) TimerEvent: {}
+[6.015558] (-) TimerEvent: {}
+[6.115899] (-) TimerEvent: {}
+[6.216276] (-) TimerEvent: {}
+[6.316691] (-) TimerEvent: {}
+[6.417113] (-) TimerEvent: {}
+[6.517543] (-) TimerEvent: {}
+[6.617927] (-) TimerEvent: {}
+[6.718266] (-) TimerEvent: {}
+[6.818578] (-) TimerEvent: {}
+[6.918921] (-) TimerEvent: {}
+[7.019233] (-) TimerEvent: {}
+[7.119491] (-) TimerEvent: {}
+[7.219802] (-) TimerEvent: {}
+[7.310715] (follow_controller) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[7.319955] (-) TimerEvent: {}
+[7.420268] (-) TimerEvent: {}
+[7.520515] (-) TimerEvent: {}
+[7.620808] (-) TimerEvent: {}
+[7.721049] (-) TimerEvent: {}
+[7.821362] (-) TimerEvent: {}
+[7.921680] (-) TimerEvent: {}
+[8.021993] (-) TimerEvent: {}
+[8.122449] (-) TimerEvent: {}
+[8.222774] (-) TimerEvent: {}
+[8.323014] (-) TimerEvent: {}
+[8.423302] (-) TimerEvent: {}
+[8.523651] (-) TimerEvent: {}
+[8.623974] (-) TimerEvent: {}
+[8.724416] (-) TimerEvent: {}
+[8.824747] (-) TimerEvent: {}
+[8.925088] (-) TimerEvent: {}
+[9.025324] (-) TimerEvent: {}
+[9.125630] (-) TimerEvent: {}
+[9.225953] (-) TimerEvent: {}
+[9.326306] (-) TimerEvent: {}
+[9.426591] (-) TimerEvent: {}
+[9.526886] (-) TimerEvent: {}
+[9.627171] (-) TimerEvent: {}
+[9.728432] (-) TimerEvent: {}
+[9.828699] (-) TimerEvent: {}
+[9.929002] (-) TimerEvent: {}
+[9.994146] (follow_controller) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[10.029254] (-) TimerEvent: {}
+[10.129601] (-) TimerEvent: {}
+[10.229948] (-) TimerEvent: {}
+[10.330345] (-) TimerEvent: {}
+[10.430677] (-) TimerEvent: {}
+[10.530946] (-) TimerEvent: {}
+[10.631361] (-) TimerEvent: {}
+[10.731773] (-) TimerEvent: {}
+[10.832079] (-) TimerEvent: {}
+[10.932450] (-) TimerEvent: {}
+[11.032767] (-) TimerEvent: {}
+[11.133087] (-) TimerEvent: {}
+[11.233392] (-) TimerEvent: {}
+[11.333716] (-) TimerEvent: {}
+[11.434031] (-) TimerEvent: {}
+[11.534447] (-) TimerEvent: {}
+[11.634781] (-) TimerEvent: {}
+[11.735114] (-) TimerEvent: {}
+[11.835412] (-) TimerEvent: {}
+[11.935704] (-) TimerEvent: {}
+[12.036017] (-) TimerEvent: {}
+[12.136298] (-) TimerEvent: {}
+[12.236652] (-) TimerEvent: {}
+[12.337003] (-) TimerEvent: {}
+[12.437398] (-) TimerEvent: {}
+[12.537739] (-) TimerEvent: {}
+[12.638151] (-) TimerEvent: {}
+[12.738541] (-) TimerEvent: {}
+[12.838824] (-) TimerEvent: {}
+[12.939103] (-) TimerEvent: {}
+[13.039375] (-) TimerEvent: {}
+[13.139701] (-) TimerEvent: {}
+[13.239980] (-) TimerEvent: {}
+[13.340217] (-) TimerEvent: {}
+[13.440600] (-) TimerEvent: {}
+[13.540908] (-) TimerEvent: {}
+[13.641224] (-) TimerEvent: {}
+[13.741475] (-) TimerEvent: {}
+[13.841805] (-) TimerEvent: {}
+[13.942179] (-) TimerEvent: {}
+[14.042857] (-) TimerEvent: {}
+[14.143165] (-) TimerEvent: {}
+[14.243491] (-) TimerEvent: {}
+[14.343800] (-) TimerEvent: {}
+[14.444184] (-) TimerEvent: {}
+[14.544593] (-) TimerEvent: {}
+[14.644911] (-) TimerEvent: {}
+[14.741608] (follow_controller) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[14.744986] (-) TimerEvent: {}
+[14.807705] (follow_controller) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[14.845160] (-) TimerEvent: {}
+[14.945444] (-) TimerEvent: {}
+[15.045687] (-) TimerEvent: {}
+[15.146158] (-) TimerEvent: {}
+[15.149463] (follow_controller) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[15.150643] (follow_controller) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[15.246339] (-) TimerEvent: {}
+[15.346653] (-) TimerEvent: {}
+[15.420702] (follow_controller) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[15.422312] (follow_controller) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[15.446785] (-) TimerEvent: {}
+[15.547024] (-) TimerEvent: {}
+[15.583108] (follow_controller) StdoutLine: {'line': b'-- Found rclcpp_action: 16.0.19 (/opt/ros/humble/share/rclcpp_action/cmake)\n'}
+[15.647136] (-) TimerEvent: {}
+[15.666374] (follow_controller) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[15.711155] (follow_controller) StdoutLine: {'line': b'-- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)\n'}
+[15.735521] (follow_controller) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[15.747304] (-) TimerEvent: {}
+[15.847602] (-) TimerEvent: {}
+[15.870385] (follow_controller) StdoutLine: {'line': b'-- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)\n'}
+[15.947786] (-) TimerEvent: {}
+[15.983031] (follow_controller) StdoutLine: {'line': b'-- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)\n'}
+[15.986433] (follow_controller) StdoutLine: {'line': b'-- Found Eigen3: TRUE (found version "3.4.0") \n'}
+[15.986897] (follow_controller) StdoutLine: {'line': b'-- Ensuring Eigen3 include directory is part of orocos-kdl CMake target\n'}
+[15.989735] (follow_controller) StdoutLine: {'line': b'-- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)\n'}
+[16.047944] (-) TimerEvent: {}
+[16.148194] (-) TimerEvent: {}
+[16.186351] (follow_controller) StdoutLine: {'line': b'-- Configuring done\n'}
+[16.226226] (follow_controller) StdoutLine: {'line': b'-- Generating done\n'}
+[16.236434] (follow_controller) StdoutLine: {'line': b'-- Build files have been written to: /home/adhithyan/tank_ai_ws/build/follow_controller\n'}
+[16.248356] (-) TimerEvent: {}
+[16.253704] (follow_controller) CommandEnded: {'returncode': 0}
+[16.254823] (follow_controller) JobProgress: {'identifier': 'follow_controller', 'progress': 'build'}
+[16.256480] (follow_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/adhithyan/tank_ai_ws/build/follow_controller', '--', '-j16', '-l16'], 'cwd': '/home/adhithyan/tank_ai_ws/build/follow_controller', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/21507_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/follow_controller'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[16.348518] (-) TimerEvent: {}
+[16.351897] (follow_controller) StdoutLine: {'line': b'[ 11%] Building CXX object CMakeFiles/follow_controller_node.dir/src/geometry_manager.cpp.o\n'}
+[16.352704] (follow_controller) StdoutLine: {'line': b'[ 22%] Building CXX object CMakeFiles/follow_controller_node.dir/src/target_centering_manager.cpp.o\n'}
+[16.353268] (follow_controller) StdoutLine: {'line': b'[ 33%] Building CXX object CMakeFiles/follow_controller_node.dir/src/follow_controller_node.cpp.o\n'}
+[16.354683] (follow_controller) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/follow_controller_node.dir/src/yaw_controller.cpp.o\n'}
+[16.354903] (follow_controller) StdoutLine: {'line': b'[ 55%] Building CXX object CMakeFiles/follow_controller_node.dir/src/velocity_controller.cpp.o\n'}
+[16.355409] (follow_controller) StdoutLine: {'line': b'[ 66%] Building CXX object CMakeFiles/follow_controller_node.dir/src/event_manager.cpp.o\n'}
+[16.356568] (follow_controller) StdoutLine: {'line': b'[ 88%] Building CXX object CMakeFiles/follow_controller_node.dir/src/log_manager.cpp.o\n'}
+[16.356776] (follow_controller) StdoutLine: {'line': b'[ 88%] Building CXX object CMakeFiles/follow_controller_node.dir/src/health_manager.cpp.o\n'}
+[16.448709] (-) TimerEvent: {}
+[16.548991] (-) TimerEvent: {}
+[16.649329] (-) TimerEvent: {}
+[16.749675] (-) TimerEvent: {}
+[16.850028] (-) TimerEvent: {}
+[16.950387] (-) TimerEvent: {}
+[17.050719] (-) TimerEvent: {}
+[17.151062] (-) TimerEvent: {}
+[17.251425] (-) TimerEvent: {}
+[17.351833] (-) TimerEvent: {}
+[17.452144] (-) TimerEvent: {}
+[17.552564] (-) TimerEvent: {}
+[17.652873] (-) TimerEvent: {}
+[17.753248] (-) TimerEvent: {}
+[17.853608] (-) TimerEvent: {}
+[17.953922] (-) TimerEvent: {}
+[18.054386] (-) TimerEvent: {}
+[18.154705] (-) TimerEvent: {}
+[18.255063] (-) TimerEvent: {}
+[18.355398] (-) TimerEvent: {}
+[18.455906] (-) TimerEvent: {}
+[18.556406] (-) TimerEvent: {}
+[18.656815] (-) TimerEvent: {}
+[18.757365] (-) TimerEvent: {}
+[18.857779] (-) TimerEvent: {}
+[18.958205] (-) TimerEvent: {}
+[19.058589] (-) TimerEvent: {}
+[19.159052] (-) TimerEvent: {}
+[19.259450] (-) TimerEvent: {}
+[19.359830] (-) TimerEvent: {}
+[19.460089] (-) TimerEvent: {}
+[19.560366] (-) TimerEvent: {}
+[19.660705] (-) TimerEvent: {}
+[19.761053] (-) TimerEvent: {}
+[19.861408] (-) TimerEvent: {}
+[19.961777] (-) TimerEvent: {}
+[20.062169] (-) TimerEvent: {}
+[20.162529] (-) TimerEvent: {}
+[20.262961] (-) TimerEvent: {}
+[20.363236] (-) TimerEvent: {}
+[20.463556] (-) TimerEvent: {}
+[20.563840] (-) TimerEvent: {}
+[20.664163] (-) TimerEvent: {}
+[20.764435] (-) TimerEvent: {}
+[20.864750] (-) TimerEvent: {}
+[20.965177] (-) TimerEvent: {}
+[21.074979] (-) TimerEvent: {}
+[21.175237] (-) TimerEvent: {}
+[21.275551] (-) TimerEvent: {}
+[21.375854] (-) TimerEvent: {}
+[21.476171] (-) TimerEvent: {}
+[21.576509] (-) TimerEvent: {}
+[21.676842] (-) TimerEvent: {}
+[21.777214] (-) TimerEvent: {}
+[21.877498] (-) TimerEvent: {}
+[21.977825] (-) TimerEvent: {}
+[22.078182] (-) TimerEvent: {}
+[22.178514] (-) TimerEvent: {}
+[22.278809] (-) TimerEvent: {}
+[22.379112] (-) TimerEvent: {}
+[22.479494] (-) TimerEvent: {}
+[22.579837] (-) TimerEvent: {}
+[22.680173] (-) TimerEvent: {}
+[22.780434] (-) TimerEvent: {}
+[22.880760] (-) TimerEvent: {}
+[22.981073] (-) TimerEvent: {}
+[23.081381] (-) TimerEvent: {}
+[23.181670] (-) TimerEvent: {}
+[23.281941] (-) TimerEvent: {}
+[23.382263] (-) TimerEvent: {}
+[23.482542] (-) TimerEvent: {}
+[23.582774] (-) TimerEvent: {}
+[23.683070] (-) TimerEvent: {}
+[23.783333] (-) TimerEvent: {}
+[23.883725] (-) TimerEvent: {}
+[23.984075] (-) TimerEvent: {}
+[24.084334] (-) TimerEvent: {}
+[24.184664] (-) TimerEvent: {}
+[24.285045] (-) TimerEvent: {}
+[24.385345] (-) TimerEvent: {}
+[24.485634] (-) TimerEvent: {}
+[24.585953] (-) TimerEvent: {}
+[24.686357] (-) TimerEvent: {}
+[24.786759] (-) TimerEvent: {}
+[24.887054] (-) TimerEvent: {}
+[24.987432] (-) TimerEvent: {}
+[25.087813] (-) TimerEvent: {}
+[25.188156] (-) TimerEvent: {}
+[25.288482] (-) TimerEvent: {}
+[25.388748] (-) TimerEvent: {}
+[25.489056] (-) TimerEvent: {}
+[25.589371] (-) TimerEvent: {}
+[25.689704] (-) TimerEvent: {}
+[25.789999] (-) TimerEvent: {}
+[25.890303] (-) TimerEvent: {}
+[25.990647] (-) TimerEvent: {}
+[26.090968] (-) TimerEvent: {}
+[26.191323] (-) TimerEvent: {}
+[26.291667] (-) TimerEvent: {}
+[26.392020] (-) TimerEvent: {}
+[26.492312] (-) TimerEvent: {}
+[26.592667] (-) TimerEvent: {}
+[26.692992] (-) TimerEvent: {}
+[26.793346] (-) TimerEvent: {}
+[26.893736] (-) TimerEvent: {}
+[26.994205] (-) TimerEvent: {}
+[27.094575] (-) TimerEvent: {}
+[27.195237] (-) TimerEvent: {}
+[27.295796] (-) TimerEvent: {}
+[27.396127] (-) TimerEvent: {}
+[27.496473] (-) TimerEvent: {}
+[27.596821] (-) TimerEvent: {}
+[27.697204] (-) TimerEvent: {}
+[27.797667] (-) TimerEvent: {}
+[27.898106] (-) TimerEvent: {}
+[27.998447] (-) TimerEvent: {}
+[28.098843] (-) TimerEvent: {}
+[28.199174] (-) TimerEvent: {}
+[28.299573] (-) TimerEvent: {}
+[28.399995] (-) TimerEvent: {}
+[28.500354] (-) TimerEvent: {}
+[28.600701] (-) TimerEvent: {}
+[28.701137] (-) TimerEvent: {}
+[28.801502] (-) TimerEvent: {}
+[28.901843] (-) TimerEvent: {}
+[29.002230] (-) TimerEvent: {}
+[29.102599] (-) TimerEvent: {}
+[29.202998] (-) TimerEvent: {}
+[29.303291] (-) TimerEvent: {}
+[29.403647] (-) TimerEvent: {}
+[29.503999] (-) TimerEvent: {}
+[29.604340] (-) TimerEvent: {}
+[29.704844] (-) TimerEvent: {}
+[29.805253] (-) TimerEvent: {}
+[29.905687] (-) TimerEvent: {}
+[30.006170] (-) TimerEvent: {}
+[30.107132] (-) TimerEvent: {}
+[30.207554] (-) TimerEvent: {}
+[30.307911] (-) TimerEvent: {}
+[30.408221] (-) TimerEvent: {}
+[30.508570] (-) TimerEvent: {}
+[30.608874] (-) TimerEvent: {}
+[30.709205] (-) TimerEvent: {}
+[30.809586] (-) TimerEvent: {}
+[30.909959] (-) TimerEvent: {}
+[31.010434] (-) TimerEvent: {}
+[31.110893] (-) TimerEvent: {}
+[31.211365] (-) TimerEvent: {}
+[31.311850] (-) TimerEvent: {}
+[31.412287] (-) TimerEvent: {}
+[31.512729] (-) TimerEvent: {}
+[31.613121] (-) TimerEvent: {}
+[31.713484] (-) TimerEvent: {}
+[31.813767] (-) TimerEvent: {}
+[31.914113] (-) TimerEvent: {}
+[32.014504] (-) TimerEvent: {}
+[32.114922] (-) TimerEvent: {}
+[32.215359] (-) TimerEvent: {}
+[32.315810] (-) TimerEvent: {}
+[32.416252] (-) TimerEvent: {}
+[32.516635] (-) TimerEvent: {}
+[32.617018] (-) TimerEvent: {}
+[32.717430] (-) TimerEvent: {}
+[32.817890] (-) TimerEvent: {}
+[32.918436] (-) TimerEvent: {}
+[33.018935] (-) TimerEvent: {}
+[33.119503] (-) TimerEvent: {}
+[33.219827] (-) TimerEvent: {}
+[33.320191] (-) TimerEvent: {}
+[33.420539] (-) TimerEvent: {}
+[33.520904] (-) TimerEvent: {}
+[33.621217] (-) TimerEvent: {}
+[33.721456] (-) TimerEvent: {}
+[33.821783] (-) TimerEvent: {}
+[33.922152] (-) TimerEvent: {}
+[34.022520] (-) TimerEvent: {}
+[34.122795] (-) TimerEvent: {}
+[34.223107] (-) TimerEvent: {}
+[34.323434] (-) TimerEvent: {}
+[34.423744] (-) TimerEvent: {}
+[34.524064] (-) TimerEvent: {}
+[34.624417] (-) TimerEvent: {}
+[34.724799] (-) TimerEvent: {}
+[34.825096] (-) TimerEvent: {}
+[34.925441] (-) TimerEvent: {}
+[35.025742] (-) TimerEvent: {}
+[35.126004] (-) TimerEvent: {}
+[35.226318] (-) TimerEvent: {}
+[35.326712] (-) TimerEvent: {}
+[35.427065] (-) TimerEvent: {}
+[35.527426] (-) TimerEvent: {}
+[35.627676] (-) TimerEvent: {}
+[35.727906] (-) TimerEvent: {}
+[35.828234] (-) TimerEvent: {}
+[35.928637] (-) TimerEvent: {}
+[36.028995] (-) TimerEvent: {}
+[36.129351] (-) TimerEvent: {}
+[36.229653] (-) TimerEvent: {}
+[36.329963] (-) TimerEvent: {}
+[36.430470] (-) TimerEvent: {}
+[36.530893] (-) TimerEvent: {}
+[36.631263] (-) TimerEvent: {}
+[36.731795] (-) TimerEvent: {}
+[36.832202] (-) TimerEvent: {}
+[36.932553] (-) TimerEvent: {}
+[37.033048] (-) TimerEvent: {}
+[37.133447] (-) TimerEvent: {}
+[37.233855] (-) TimerEvent: {}
+[37.334202] (-) TimerEvent: {}
+[37.434619] (-) TimerEvent: {}
+[37.534946] (-) TimerEvent: {}
+[37.635304] (-) TimerEvent: {}
+[37.735667] (-) TimerEvent: {}
+[37.835936] (-) TimerEvent: {}
+[37.936189] (-) TimerEvent: {}
+[38.036566] (-) TimerEvent: {}
+[38.136962] (-) TimerEvent: {}
+[38.237313] (-) TimerEvent: {}
+[38.337662] (-) TimerEvent: {}
+[38.438116] (-) TimerEvent: {}
+[38.538502] (-) TimerEvent: {}
+[38.638989] (-) TimerEvent: {}
+[38.739305] (-) TimerEvent: {}
+[38.839754] (-) TimerEvent: {}
+[38.940120] (-) TimerEvent: {}
+[39.040465] (-) TimerEvent: {}
+[39.140813] (-) TimerEvent: {}
+[39.241164] (-) TimerEvent: {}
+[39.341369] (-) TimerEvent: {}
+[39.422697] (follow_controller) StdoutLine: {'line': b'[100%] Linking CXX executable follow_controller_node\n'}
+[39.441542] (-) TimerEvent: {}
+[39.541870] (-) TimerEvent: {}
+[39.642339] (-) TimerEvent: {}
+[39.742704] (-) TimerEvent: {}
+[39.842985] (-) TimerEvent: {}
+[39.943453] (-) TimerEvent: {}
+[40.043877] (-) TimerEvent: {}
+[40.144195] (-) TimerEvent: {}
+[40.244492] (-) TimerEvent: {}
+[40.344828] (-) TimerEvent: {}
+[40.445258] (-) TimerEvent: {}
+[40.545584] (-) TimerEvent: {}
+[40.645897] (-) TimerEvent: {}
+[40.746178] (-) TimerEvent: {}
+[40.846521] (-) TimerEvent: {}
+[40.946911] (-) TimerEvent: {}
+[41.047243] (-) TimerEvent: {}
+[41.147468] (-) TimerEvent: {}
+[41.209268] (follow_controller) StdoutLine: {'line': b'[100%] Built target follow_controller_node\n'}
+[41.231204] (follow_controller) CommandEnded: {'returncode': 0}
+[41.233294] (follow_controller) JobProgress: {'identifier': 'follow_controller', 'progress': 'install'}
+[41.247405] (follow_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/adhithyan/tank_ai_ws/build/follow_controller'], 'cwd': '/home/adhithyan/tank_ai_ws/build/follow_controller', 'env': OrderedDict([('USER', 'adhithyan'), ('SHLVL', '0'), ('LD_LIBRARY_PATH', '/home/adhithyan/tank_ai_ws/install/messages/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/adhithyan'), ('ROS_PYTHON_VERSION', '3'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('WSL_DISTRO_NAME', 'Ubuntu-22.04'), ('WAYLAND_DISPLAY', 'wayland-0'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'adhithyan'), ('NAME', 'LAPTOP-M2TSQDB0'), ('WSL_INTEROP', '/run/WSL/21507_interop'), ('PULSE_SERVER', 'unix:/mnt/wslg/PulseServer'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('TERM', 'xterm-256color'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/usr/lib/wsl/lib:/mnt/c/Users/HP/.gemini/antigravity-ide/bin:/mnt/c/Python314/Scripts/:/mnt/c/Python314/:/mnt/c/windows/system32:/mnt/c/windows:/mnt/c/windows/System32/Wbem:/mnt/c/windows/System32/WindowsPowerShell/v1.0/:/mnt/c/windows/System32/OpenSSH/:/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common:/mnt/c/Users/Administrator/AppData/Local/Microsoft/WindowsApps:/mnt/c/Program Files/HP/OMEN-Broadcast/Common:/mnt/c/Program Files/NVIDIA Corporation/NVIDIA App/NvDLISR:/mnt/c/Program Files/Git/cmd:/mnt/c/flutter/bin:/mnt/c/Program Files/Docker/Docker/resources/bin:/mnt/c/Program Files/nodejs/:/mnt/c/ProgramData/chocolatey/bin:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/Scripts/:/mnt/c/Users/HP/AppData/Local/Programs/Python/Python310/:/mnt/c/Users/HP/AppData/Local/Microsoft/WindowsApps:/mnt/c/Users/HP/AppData/Local/Programs/Microsoft VS Code/bin:/mnt/c/Users/HP/AppData/Local/GitHubDesktop/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity/bin:/mnt/c/Users/HP/AppData/Roaming/npm:/mnt/c/Users/HP/AppData/Local/Programs/Ollama:/mnt/c/Users/HP/AppData/Local/Programs/cursor/resources/app/bin:/mnt/c/Users/HP/AppData/Local/Programs/Antigravity IDE/bin'), ('XDG_RUNTIME_DIR', '/run/user/1000/'), ('DISPLAY', ':0'), ('LANG', 'C.UTF-8'), ('AMENT_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('PWD', '/home/adhithyan/tank_ai_ws/build/follow_controller'), ('PYTHONPATH', '/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('COLCON', '1'), ('WSL2_GUI_APPS_ENABLED', '1'), ('HOSTTYPE', 'x86_64'), ('WSLENV', ''), ('CMAKE_PREFIX_PATH', '/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble')]), 'shell': False}
+[41.250204] (-) TimerEvent: {}
+[41.261890] (follow_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[41.264533] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/lib/follow_controller/follow_controller_node\n'}
+[41.284818] (follow_controller) StdoutLine: {'line': b'-- Set runtime path of "/home/adhithyan/tank_ai_ws/install/follow_controller/lib/follow_controller/follow_controller_node" to ""\n'}
+[41.285040] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/config\n'}
+[41.286808] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/config/follow_controller.yaml\n'}
+[41.287353] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/launch\n'}
+[41.287993] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/launch/follow_controller.launch.py\n'}
+[41.290977] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/ament_index/resource_index/package_run_dependencies/follow_controller\n'}
+[41.292643] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/ament_index/resource_index/parent_prefix_path/follow_controller\n'}
+[41.293686] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/ament_prefix_path.sh\n'}
+[41.294206] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/ament_prefix_path.dsv\n'}
+[41.294625] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/path.sh\n'}
+[41.295243] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/environment/path.dsv\n'}
+[41.295747] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.bash\n'}
+[41.296094] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.sh\n'}
+[41.296513] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.zsh\n'}
+[41.296871] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/local_setup.dsv\n'}
+[41.297306] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/package.dsv\n'}
+[41.298573] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/ament_index/resource_index/packages/follow_controller\n'}
+[41.299613] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/cmake/follow_controllerConfig.cmake\n'}
+[41.300003] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/cmake/follow_controllerConfig-version.cmake\n'}
+[41.300343] (follow_controller) StdoutLine: {'line': b'-- Installing: /home/adhithyan/tank_ai_ws/install/follow_controller/share/follow_controller/package.xml\n'}
+[41.304639] (follow_controller) CommandEnded: {'returncode': 0}
+[41.348792] (follow_controller) JobEnded: {'identifier': 'follow_controller', 'rc': 0}
+[41.350125] (-) EventReactorShutdown: {}

@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/adhithyan/tank_ai_ws/build/px4_interface/rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" "TARGETS" "px4_interface__rosidl_typesupport_c__pyext" "DESTINATION" "local/lib/python3.10/dist-packages/px4_interface")

@@ -1,0 +1,17 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from messages/srv/SelectTarget.srv
+// generated code does not contain a copyright notice
+
+
+module messages {
+  module srv {
+    struct SelectTarget_Request {
+      uint32 target_id;
+    };
+    struct SelectTarget_Response {
+      boolean success;
+
+      string message;
+    };
+  };
+};

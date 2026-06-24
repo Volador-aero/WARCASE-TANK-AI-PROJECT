@@ -1,0 +1,131 @@
+[0.300s] Invoking command in '/home/adhithyan/tank_ai_ws/build/px4_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/px4_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/px4_interface
+[1.031s] -- The C compiler identification is GNU 11.4.0
+[2.741s] -- The CXX compiler identification is GNU 11.4.0
+[3.859s] -- Detecting C compiler ABI info
+[4.355s] -- Detecting C compiler ABI info - done
+[4.369s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.370s] -- Detecting C compile features
+[4.370s] -- Detecting C compile features - done
+[4.378s] -- Detecting CXX compiler ABI info
+[4.772s] -- Detecting CXX compiler ABI info - done
+[4.789s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.789s] -- Detecting CXX compile features
+[4.790s] -- Detecting CXX compile features - done
+[4.797s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[5.113s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.242s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[5.299s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[5.610s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[5.619s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[5.633s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[5.655s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[5.684s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[5.771s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[5.777s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[7.258s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[9.945s] -- Found FastRTPS: /opt/ros/humble/include  
+[12.673s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[12.688s] -- Looking for pthread.h
+[13.008s] -- Looking for pthread.h - found
+[13.009s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[13.353s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[13.355s] -- Found Threads: TRUE  
+[13.463s] -- Found geometry_msgs: 4.9.1 (/opt/ros/humble/share/geometry_msgs/cmake)
+[13.490s] -- Found sensor_msgs: 4.9.1 (/opt/ros/humble/share/sensor_msgs/cmake)
+[13.539s] -- Found tf2: 0.25.20 (/opt/ros/humble/share/tf2/cmake)
+[13.556s] -- Found tf2_ros: 0.25.20 (/opt/ros/humble/share/tf2_ros/cmake)
+[13.783s] -- Found tf2_geometry_msgs: 0.25.20 (/opt/ros/humble/share/tf2_geometry_msgs/cmake)
+[13.889s] -- Found eigen3_cmake_module: 0.1.1 (/opt/ros/humble/share/eigen3_cmake_module/cmake)
+[13.891s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[13.891s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[13.896s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[13.917s] -- Found messages: 0.0.1 (/home/adhithyan/tank_ai_ws/install/messages/share/messages/cmake)
+[14.934s] -- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[17.796s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[19.644s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[24.739s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[24.739s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[30.928s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[30.930s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[30.930s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[30.930s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[31.491s] -- Found PythonExtra: .so  
+[37.639s] CMake Deprecation Warning at /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_target_interfaces.cmake:32 (message):
+[37.645s]   Use rosidl_get_typesupport_target() and target_link_libraries() instead of
+[37.645s]   rosidl_target_interfaces()
+[37.645s] Call Stack (most recent call first):
+[37.645s]   CMakeLists.txt:53 (rosidl_target_interfaces)
+[37.645s] 
+[37.686s] 
+[38.174s] -- Configuring done
+[38.856s] -- Generating done
+[39.174s] -- Build files have been written to: /home/adhithyan/tank_ai_ws/build/px4_interface
+[39.786s] Invoked command in '/home/adhithyan/tank_ai_ws/build/px4_interface' returned '0': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake /home/adhithyan/tank_ai_ws/src/px4_interface -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/adhithyan/tank_ai_ws/install/px4_interface
+[41.041s] Invoking command in '/home/adhithyan/tank_ai_ws/build/px4_interface': AMENT_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/adhithyan/tank_ai_ws/install/messages:/opt/ros/humble LD_LIBRARY_PATH=/home/adhithyan/tank_ai_ws/install/messages/lib:${LD_LIBRARY_PATH} PYTHONPATH=/home/adhithyan/tank_ai_ws/install/messages/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/cmake --build /home/adhithyan/tank_ai_ws/build/px4_interface -- -j16 -l16
+[42.397s] [  2%] Generating C code for ROS interfaces
+[43.698s] [  7%] Generating C++ code for ROS interfaces
+[43.699s] [  7%] Generating Rust code for ROS interfaces
+[44.891s] [  7%] Built target ament_cmake_python_symlink_px4_interface
+[57.761s] [  7%] Built target px4_interface__cpp
+[57.880s] [  7%] Built target px4_interface__rs
+[58.315s] [  9%] Building C object CMakeFiles/px4_interface__rosidl_generator_c.dir/rosidl_generator_c/px4_interface/msg/detail/telemetry_state__functions.c.o
+[60.475s] [ 12%] Linking C shared library libpx4_interface__rosidl_generator_c.so
+[61.574s] [ 12%] Built target px4_interface__rosidl_generator_c
+[61.811s] running egg_info
+[61.942s] creating px4_interface.egg-info
+[61.942s] writing px4_interface.egg-info/PKG-INFO
+[61.943s] writing dependency_links to px4_interface.egg-info/dependency_links.txt
+[61.944s] writing top-level names to px4_interface.egg-info/top_level.txt
+[61.944s] writing manifest file 'px4_interface.egg-info/SOURCES.txt'
+[61.944s] reading manifest file 'px4_interface.egg-info/SOURCES.txt'
+[61.944s] writing manifest file 'px4_interface.egg-info/SOURCES.txt'
+[62.156s] [ 12%] Built target ament_cmake_python_build_px4_interface_egg
+[62.406s] [ 14%] Generating C type support dispatch for ROS interfaces
+[85.518s] [ 17%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_c.dir/rosidl_typesupport_c/px4_interface/msg/telemetry_state__type_support.cpp.o
+[86.176s] [ 19%] Linking CXX shared library libpx4_interface__rosidl_typesupport_c.so
+[88.508s] [ 19%] Built target px4_interface__rosidl_typesupport_c
+[88.656s] [ 21%] Generating C introspection for ROS interfaces
+[99.684s] [ 24%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/px4_interface/msg/detail/telemetry_state__type_support.c.o
+[100.704s] [ 26%] Linking C shared library libpx4_interface__rosidl_typesupport_introspection_c.so
+[101.920s] [ 26%] Built target px4_interface__rosidl_typesupport_introspection_c
+[102.051s] [ 29%] Generating C type support for eProsima Fast-RTPS
+[181.958s] [ 31%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/px4_interface/msg/detail/telemetry_state__type_support_c.cpp.o
+[187.597s] [ 34%] Linking CXX shared library libpx4_interface__rosidl_typesupport_fastrtps_c.so
+[190.792s] [ 34%] Built target px4_interface__rosidl_typesupport_fastrtps_c
+[190.907s] [ 36%] Generating C++ type support dispatch for ROS interfaces
+[193.347s] [ 39%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/px4_interface/msg/telemetry_state__type_support.cpp.o
+[195.794s] [ 41%] Linking CXX shared library libpx4_interface__rosidl_typesupport_cpp.so
+[197.623s] [ 41%] Built target px4_interface__rosidl_typesupport_cpp
+[198.152s] [ 43%] Generating C++ introspection for ROS interfaces
+[201.175s] [ 46%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/px4_interface/msg/detail/telemetry_state__type_support.cpp.o
+[205.683s] [ 48%] Linking CXX shared library libpx4_interface__rosidl_typesupport_introspection_cpp.so
+[208.000s] [ 48%] Built target px4_interface__rosidl_typesupport_introspection_cpp
+[208.070s] [ 51%] Generating C++ type support for eProsima Fast-RTPS
+[209.646s] [ 53%] Building CXX object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/px4_interface/msg/detail/dds_fastrtps/telemetry_state__type_support.cpp.o
+[215.179s] [ 56%] Linking CXX shared library libpx4_interface__rosidl_typesupport_fastrtps_cpp.so
+[217.365s] [ 56%] Built target px4_interface__rosidl_typesupport_fastrtps_cpp
+[217.548s] [ 56%] Built target px4_interface
+[217.730s] [ 58%] Generating Python code for ROS interfaces
+[219.860s] [ 58%] Built target px4_interface__py
+[220.007s] [ 60%] Building CXX object CMakeFiles/px4_interface_node.dir/src/px4_interface_node.cpp.o
+[336.920s] [ 63%] Building CXX object CMakeFiles/px4_interface_node.dir/src/health_manager.cpp.o
+[350.535s] [ 65%] Building CXX object CMakeFiles/px4_interface_node.dir/src/connection_manager.cpp.o
+[350.537s] [ 68%] Building CXX object CMakeFiles/px4_interface_node.dir/src/telemetry_bridge.cpp.o
+[350.545s] [ 73%] Building CXX object CMakeFiles/px4_interface_node.dir/src/event_manager.cpp.o
+[350.545s] [ 73%] Building CXX object CMakeFiles/px4_interface_node.dir/src/log_manager.cpp.o
+[350.549s] [ 75%] Building CXX object CMakeFiles/px4_interface_node.dir/src/mode_manager.cpp.o
+[351.474s] [ 78%] Building CXX object CMakeFiles/px4_interface_node.dir/src/command_bridge.cpp.o
+[365.777s] [ 80%] Linking CXX executable px4_interface_node
+[370.136s] [ 80%] Built target px4_interface_node
+[370.199s] [ 82%] Building C object CMakeFiles/px4_interface__rosidl_generator_py.dir/rosidl_generator_py/px4_interface/msg/_telemetry_state_s.c.o
+[370.635s] [ 85%] Linking C shared library rosidl_generator_py/px4_interface/libpx4_interface__rosidl_generator_py.so
+[370.949s] [ 85%] Built target px4_interface__rosidl_generator_py
+[371.003s] [ 87%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_c.c.o
+[371.007s] [ 92%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_introspection_c.c.o
+[371.008s] [ 92%] Building C object CMakeFiles/px4_interface__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/px4_interface/_px4_interface_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[371.308s] [ 95%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[371.308s] [ 97%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[371.310s] [100%] Linking C shared library rosidl_generator_py/px4_interface/px4_interface_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[371.556s] [100%] Built target px4_interface__rosidl_typesupport_c__pyext
+[371.557s] [100%] Built target px4_interface__rosidl_typesupport_fastrtps_c__pyext
+[371.560s] [100%] Built target px4_interface__rosidl_typesupport_introspection_c__pyext

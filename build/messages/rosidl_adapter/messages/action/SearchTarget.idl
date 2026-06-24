@@ -1,0 +1,29 @@
+// generated from rosidl_adapter/resource/action.idl.em
+// with input from messages/action/SearchTarget.action
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Point.idl"
+
+module messages {
+  module action {
+    struct SearchTarget_Goal {
+      uint32 target_id;
+
+      geometry_msgs::msg::Point last_known_position;
+
+      float radius;
+    };
+    struct SearchTarget_Result {
+      boolean success;
+
+      boolean target_reacquired;
+    };
+    struct SearchTarget_Feedback {
+      float elapsed_time;
+
+      float area_covered;
+
+      boolean target_found;
+    };
+  };
+};

@@ -1,0 +1,6 @@
+c++: fatal error: Killed signal terminated program cc1plus
+compilation terminated.
+gmake[2]: *** [CMakeFiles/follow_controller_node.dir/build.make:76: CMakeFiles/follow_controller_node.dir/src/follow_controller_node.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/follow_controller_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
