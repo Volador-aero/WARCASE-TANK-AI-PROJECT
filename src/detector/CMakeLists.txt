@@ -67,4 +67,13 @@ install(
   DESTINATION share/${PROJECT_NAME}
 )
 
+install(
+  PROGRAMS scripts/yolo_detector.py
+  DESTINATION lib/${PROJECT_NAME}
+  RENAME yolo_detector
+)
+install(
+  DIRECTORY config launch models
+  DESTINATION share/${PROJECT_NAME}
+)
 ament_package()
