@@ -1,0 +1,26 @@
+# ROS 2 / colcon build output
+/build/
+/install/
+/log/
+
+# Runtime outputs
+/runs/
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# CMake output
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Local editor and operating system files
+.DS_Store
+Thumbs.db
