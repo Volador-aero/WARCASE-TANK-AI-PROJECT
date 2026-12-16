@@ -6,11 +6,10 @@
 class EventProcessor
 {
 public:
+  EventProcessor();
 
-    EventProcessor();
-
-    messages::msg::SystemEvent processEvent(
-        const messages::msg::SystemEvent & event);
+  messages::msg::SystemEvent processEvent(
+    const messages::msg::SystemEvent & event);
 };
 
 #endif

@@ -12,63 +12,63 @@
 class ActionManager
 {
 public:
+  using FollowTarget = messages::action::FollowTarget;
+  using SearchTarget = messages::action::SearchTarget;
 
-    using FollowTarget = messages::action::FollowTarget;
-    using SearchTarget = messages::action::SearchTarget;
+  using FollowGoalHandle =
+    rclcpp_action::ClientGoalHandle<FollowTarget>;
 
-    using FollowGoalHandle =
-        rclcpp_action::ClientGoalHandle<FollowTarget>;
+  using SearchGoalHandle =
+    rclcpp_action::ClientGoalHandle<SearchTarget>;
 
-    using SearchGoalHandle =
-        rclcpp_action::ClientGoalHandle<SearchTarget>;
+  explicit ActionManager(
+    rclcpp::Node::SharedPtr node);
 
-    explicit ActionManager(
-        rclcpp::Node::SharedPtr node);
+  void sendFollowGoal(
+    uint32_t target_id,
+    float desired_distance);
 
-    void sendFollowGoal(
-        uint32_t target_id,
-        float desired_distance);
+  void sendSearchGoal(
+    uint32_t target_id,
+    double x,
+    double y,
+    double z,
+    float radius);
 
-    void sendSearchGoal(
-        uint32_t target_id,
-        double x,
-        double y,
-        double z,
-        float radius);
+  void cancelFollowGoal();
 
-    void cancelFollowGoal();
+  void cancelSearchGoal();
 
-    void cancelSearchGoal();
+  bool isSearchGoalActive() const;
 
 private:
+  rclcpp::Node::SharedPtr node_;
 
-    rclcpp::Node::SharedPtr node_;
+  rclcpp_action::Client<FollowTarget>::SharedPtr
+    follow_client_;
 
-    rclcpp_action::Client<FollowTarget>::SharedPtr
-        follow_client_;
+  rclcpp_action::Client<SearchTarget>::SharedPtr
+    search_client_;
 
-    rclcpp_action::Client<SearchTarget>::SharedPtr
-        search_client_;
+  FollowGoalHandle::SharedPtr follow_goal_handle_;
 
-    FollowGoalHandle::SharedPtr follow_goal_handle_;
+  SearchGoalHandle::SharedPtr search_goal_handle_;
 
-    SearchGoalHandle::SharedPtr search_goal_handle_;
+  void followFeedbackCallback(
+    FollowGoalHandle::SharedPtr,
+    const std::shared_ptr<
+      const FollowTarget::Feedback> feedback);
 
-    void followFeedbackCallback(
-        FollowGoalHandle::SharedPtr,
-        const std::shared_ptr<
-            const FollowTarget::Feedback> feedback);
+  void searchFeedbackCallback(
+    SearchGoalHandle::SharedPtr,
+    const std::shared_ptr<
+      const SearchTarget::Feedback> feedback);
 
-    void searchFeedbackCallback(
-        SearchGoalHandle::SharedPtr,
-        const std::shared_ptr<
-            const SearchTarget::Feedback> feedback);
+  void followResultCallback(
+    const FollowGoalHandle::WrappedResult & result);
 
-    void followResultCallback(
-        const FollowGoalHandle::WrappedResult & result);
-
-    void searchResultCallback(
-        const SearchGoalHandle::WrappedResult & result);
+  void searchResultCallback(
+    const SearchGoalHandle::WrappedResult & result);
 };
 
 #endif

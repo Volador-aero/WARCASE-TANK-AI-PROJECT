@@ -22,8 +22,10 @@ include_directories(
 
 add_executable(follow_controller_node
   src/follow_controller_node.cpp
+  src/target_state_estimator.cpp
+  src/observation_planner.cpp
+  src/trajectory_generator.cpp
   src/geometry_manager.cpp
-  src/target_centering_manager.cpp
   src/velocity_controller.cpp
   src/yaw_controller.cpp
   src/event_manager.cpp

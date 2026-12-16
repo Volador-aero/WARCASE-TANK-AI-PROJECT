@@ -1,5 +1,4 @@
-#ifndef MISSION_MANAGER_LOG_MANAGER_HPP_
-#define MISSION_MANAGER_LOG_MANAGER_HPP_
+#pragma once
 
 #include <string>
 
@@ -8,22 +7,12 @@
 class LogManager
 {
 public:
+  explicit LogManager(rclcpp::Node * node);
 
-    explicit LogManager(
-        rclcpp::Node::SharedPtr node);
-
-    void logInfo(
-        const std::string & message);
-
-    void logWarning(
-        const std::string & message);
-
-    void logError(
-        const std::string & message);
+  void logInfo(const std::string & message);
+  void logWarning(const std::string & message);
+  void logError(const std::string & message);
 
 private:
-
-    rclcpp::Node::SharedPtr node_;
+  rclcpp::Node * node_;
 };
-
-#endif

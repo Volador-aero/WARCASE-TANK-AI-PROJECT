@@ -21,8 +21,7 @@ include_directories(
 
 add_executable(navigation_controller_node
   src/navigation_controller_node.cpp
-  src/arbitration_manager.cpp
-  src/priority_manager.cpp
+  src/search_controller.cpp
   src/safety_manager.cpp
   src/command_limiter.cpp
   src/event_manager.cpp

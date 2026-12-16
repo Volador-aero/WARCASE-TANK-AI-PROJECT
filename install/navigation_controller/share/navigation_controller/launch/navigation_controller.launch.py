@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/src/navigation_controller/launch/navigation_controller.launch.py

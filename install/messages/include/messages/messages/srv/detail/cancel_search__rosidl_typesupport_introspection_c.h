@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/build/messages/rosidl_typesupport_introspection_c/messages/srv/detail/cancel_search__rosidl_typesupport_introspection_c.h

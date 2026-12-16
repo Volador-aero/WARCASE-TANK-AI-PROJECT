@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/build/navigation_controller/ament_cmake_environment_hooks/local_setup.sh

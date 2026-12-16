@@ -5,13 +5,8 @@ SelectionManager::SelectionManager(rclcpp::Node * node)
   active_target_id_(0),
   has_selection_(false)
 {
-    selected_target_pub_ =
-        node_->create_publisher<messages::msg::SelectedTarget>(
-            "/operator/selected_target",
-            10);
-
     select_target_client_ =
-        node_->create_client<messages::srv::SelectTarget>("select_target");
+        node_->create_client<messages::srv::SelectTarget>("/mission/select_target");
 
     RCLCPP_INFO(
         node_->get_logger(),
@@ -20,15 +15,6 @@ SelectionManager::SelectionManager(rclcpp::Node * node)
 
 void SelectionManager::select_target(uint32_t target_id)
 {
-    messages::msg::SelectedTarget msg;
-    msg.header.stamp = node_->now();
-    msg.interface_version = 1;
-    msg.target_id = target_id;
-    msg.valid = true;
-    msg.selected_by = "operator";
-
-    selected_target_pub_->publish(msg);
-
     active_target_id_ = target_id;
 
     has_selection_ = true;

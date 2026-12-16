@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/src/mission_manager/docs/mission_manager_design.md

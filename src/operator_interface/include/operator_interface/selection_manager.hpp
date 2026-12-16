@@ -15,9 +15,6 @@ public:
 private:
     rclcpp::Node * node_;
 
-    rclcpp::Publisher<messages::msg::SelectedTarget>::SharedPtr
-        selected_target_pub_;
-
     rclcpp::Client<messages::srv::SelectTarget>::SharedPtr
         select_target_client_;
 

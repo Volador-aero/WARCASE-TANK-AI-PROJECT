@@ -5,6 +5,7 @@
 #include "tf2_ros/transform_listener.h"
 #include "tf2_ros/buffer.h"
 #include "geometry_msgs/msg/point.hpp"
+#include "std_msgs/msg/header.hpp"
 
 namespace follow_controller
 {
@@ -18,6 +19,16 @@ public:
     bool transformPointToBody(
         const geometry_msgs::msg::Point& world_point,
         geometry_msgs::msg::Point& body_point);
+
+    bool getDronePose(
+        geometry_msgs::msg::Point& position,
+        double& yaw);
+
+    bool projectWorldPointToImage(
+        const geometry_msgs::msg::Point& world_point,
+        double& pixel_x,
+        double& pixel_y,
+        const std_msgs::msg::Header& header);
 
 private:
 

@@ -1,0 +1,22 @@
+# ROS 2 build artifacts
+build/
+install/
+log/
+
+# Legacy large model weights
+models/*.pt
+models/*.onnx
+
+# model_v2 heavy artifacts (venv, raw datasets, base checkpoints)
+model_v2/.venv/
+model_v2/dataset/
+model_v2/yolo11n.pt
+model_v2/runs/train/*/weights/
+
+# Python & IDE
+__pycache__/
+*.pyc
+.vscode/
+
+# Windows WSL metadata sidecars
+*:Zone.Identifier

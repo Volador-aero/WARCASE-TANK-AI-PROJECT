@@ -5,16 +5,14 @@
 class TimeoutManager
 {
 public:
+  TimeoutManager();
 
-    TimeoutManager();
+  void startSearch();
 
-    void startSearch();
-
-    bool searchExpired(
-        double timeout_seconds);
+  bool searchExpired(
+    double timeout_seconds);
 
 private:
-
-    std::chrono::steady_clock::time_point
-        search_start_time_;
+  std::chrono::steady_clock::time_point
+    search_start_time_;
 };

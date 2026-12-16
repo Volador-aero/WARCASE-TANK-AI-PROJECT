@@ -4,19 +4,18 @@
 
 struct PredictedPosition
 {
-    double x;
-    double y;
-    double z;
+  double x;
+  double y;
+  double z;
 };
 
 class PredictionManager
 {
 public:
+  PredictionManager();
 
-    PredictionManager();
-
-    PredictedPosition predict(
-        const messages::msg::TargetHistory& history,
-        double prediction_horizon);
+  PredictedPosition predict(
+    const messages::msg::TargetHistory & history,
+    double prediction_horizon);
 
 };

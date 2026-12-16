@@ -1,0 +1,11 @@
+# YOLO Dataset Configuration for model_v2
+# Class 0 MUST remain "tank" to match src/detector/src/postprocessor.cpp
+
+path: /home/nidhin/WARCASE-TANK-AI-PROJECT/model_v2/dataset
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: tank
+

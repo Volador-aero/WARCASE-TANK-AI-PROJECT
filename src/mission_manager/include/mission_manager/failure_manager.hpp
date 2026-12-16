@@ -4,22 +4,20 @@
 class FailureManager
 {
 public:
+  FailureManager();
 
-    FailureManager();
+  void setSearchTimeout();
 
-    void setSearchTimeout();
+  void setReacquireFailure();
 
-    void setReacquireFailure();
+  bool searchTimedOut() const;
 
-    bool searchTimedOut() const;
-
-    bool reacquireFailed() const;
+  bool reacquireFailed() const;
 
 private:
+  bool search_timeout_;
 
-    bool search_timeout_;
-
-    bool reacquire_failure_;
+  bool reacquire_failure_;
 };
 
 #endif

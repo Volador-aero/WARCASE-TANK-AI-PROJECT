@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/build/messages/rosidl_typesupport_fastrtps_c/messages/msg/detail/velocity_command__rosidl_typesupport_fastrtps_c.h
