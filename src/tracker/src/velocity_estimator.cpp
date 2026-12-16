@@ -1,39 +1,41 @@
 #include "tracker/velocity_estimator.hpp"
-#include <cmath>
+
+#include <algorithm>
 
 namespace tracker
 {
 
 VelocityEstimator::VelocityEstimator(rclcpp::Node* node)
-: node_(node),
-  velocity_window_(5)
+: node_(node)
 {
 }
 
 void VelocityEstimator::init(int velocity_window)
 {
-    velocity_window_ = velocity_window;
+    velocity_window_ = velocity_window > 1 ? static_cast<size_t>(velocity_window) : 2U;
 }
 
 geometry_msgs::msg::Vector3 VelocityEstimator::estimateVelocity(
-    const std::vector<geometry_msgs::msg::Point>& positions,
-    const std::vector<rclcpp::Time>& timestamps,
-    const geometry_msgs::msg::Vector3& instant_velocity)
+    const std::deque<geometry_msgs::msg::Point>& positions,
+    const std::deque<rclcpp::Time>& timestamps,
+    const geometry_msgs::msg::Vector3& fallback_velocity) const
 {
-    geometry_msgs::msg::Vector3 vel = instant_velocity;
-
-    if (positions.size() >= 2 && timestamps.size() >= 2)
-    {
-        double total_dt = (timestamps.back() - timestamps.front()).seconds();
-        if (total_dt > 0.001)
-        {
-            vel.x = (positions.back().x - positions.front().x) / total_dt;
-            vel.y = (positions.back().y - positions.front().y) / total_dt;
-            vel.z = (positions.back().z - positions.front().z) / total_dt;
-        }
+    geometry_msgs::msg::Vector3 velocity = fallback_velocity;
+    if (positions.size() < 2U || timestamps.size() < 2U) {
+        return velocity;
     }
-    
-    return vel;
+
+    const size_t sample_count = std::min({positions.size(), timestamps.size(), velocity_window_});
+    const size_t first_index = positions.size() - sample_count;
+    const double dt = (timestamps.back() - timestamps[first_index]).seconds();
+    if (dt <= 1.0e-6) {
+        return velocity;
+    }
+
+    velocity.x = (positions.back().x - positions[first_index].x) / dt;
+    velocity.y = (positions.back().y - positions[first_index].y) / dt;
+    velocity.z = (positions.back().z - positions[first_index].z) / dt;
+    return velocity;
 }
 
-} // namespace tracker
+}  // namespace tracker

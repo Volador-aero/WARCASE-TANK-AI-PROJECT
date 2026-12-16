@@ -1,0 +1,78 @@
+{
+  "frame_id": "camera_color_optical_frame",
+  "count": 8,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.7125,
+      "bbox_center_x": 0.7058,
+      "bbox_center_y": 0.8587,
+      "bbox_width": 0.2702,
+      "bbox_height": 0.2681
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.7062,
+      "bbox_center_x": 0.9343,
+      "bbox_center_y": 0.5738,
+      "bbox_width": 0.1313,
+      "bbox_height": 0.5293
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.6293,
+      "bbox_center_x": 0.5305,
+      "bbox_center_y": 0.4068,
+      "bbox_width": 0.1792,
+      "bbox_height": 0.211
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.5997,
+      "bbox_center_x": 0.2138,
+      "bbox_center_y": 0.1754,
+      "bbox_width": 0.1904,
+      "bbox_height": 0.187
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.499,
+      "bbox_center_x": 0.2835,
+      "bbox_center_y": 0.7687,
+      "bbox_width": 0.2205,
+      "bbox_height": 0.1957
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.4158,
+      "bbox_center_x": 0.6123,
+      "bbox_center_y": 0.5251,
+      "bbox_width": 0.1761,
+      "bbox_height": 0.2031
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.3304,
+      "bbox_center_x": 0.1158,
+      "bbox_center_y": 0.4286,
+      "bbox_width": 0.1774,
+      "bbox_height": 0.2084
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.2849,
+      "bbox_center_x": 0.3196,
+      "bbox_center_y": 0.5825,
+      "bbox_width": 0.1835,
+      "bbox_height": 0.1926
+    }
+  ]
+}

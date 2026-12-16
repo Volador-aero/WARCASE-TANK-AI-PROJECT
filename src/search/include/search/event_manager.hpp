@@ -7,15 +7,13 @@
 class EventManager
 {
 public:
+  explicit EventManager(rclcpp::Node * node);
 
-    explicit EventManager(rclcpp::Node* node);
-
-    void publishEvent(uint32_t event_type, uint32_t target_id, const std::string& description);
+  void publishEvent(uint32_t event_type, uint32_t target_id, const std::string & description);
 
 private:
+  rclcpp::Node * node_;
 
-    rclcpp::Node* node_;
-
-    rclcpp::Publisher<messages::msg::SystemEvent>::SharedPtr
-        event_publisher_;
+  rclcpp::Publisher<messages::msg::SystemEvent>::SharedPtr
+    event_publisher_;
 };

@@ -17,6 +17,10 @@ rosidl_generate_interfaces(${PROJECT_NAME}
 
 "msg/TrackedTarget.msg"
 "msg/TrackedTargetArray.msg"
+"msg/TargetState.msg"
+"msg/TargetStateArray.msg"
+"msg/ObservationPoint.msg"
+"msg/TrackerDiagnostics.msg"
 
 "msg/TargetHistory.msg"
 "msg/SelectedTarget.msg"

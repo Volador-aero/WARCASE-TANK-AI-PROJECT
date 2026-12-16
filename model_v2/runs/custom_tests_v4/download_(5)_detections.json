@@ -1,0 +1,42 @@
+{
+  "frame_id": "camera_color_optical_frame",
+  "count": 4,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.6731,
+      "bbox_center_x": 0.4798,
+      "bbox_center_y": 0.556,
+      "bbox_width": 0.2152,
+      "bbox_height": 0.3449
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.6638,
+      "bbox_center_x": 0.345,
+      "bbox_center_y": 0.5256,
+      "bbox_width": 0.1749,
+      "bbox_height": 0.209
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.5763,
+      "bbox_center_x": 0.8969,
+      "bbox_center_y": 0.851,
+      "bbox_width": 0.1973,
+      "bbox_height": 0.2933
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.3607,
+      "bbox_center_x": 0.15,
+      "bbox_center_y": 0.5024,
+      "bbox_width": 0.2997,
+      "bbox_height": 0.8823
+    }
+  ]
+}

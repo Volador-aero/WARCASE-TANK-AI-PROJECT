@@ -4,22 +4,20 @@
 class CommandManager
 {
 public:
+  CommandManager();
 
-    CommandManager();
+  void cancelSearch();
 
-    void cancelSearch();
+  void resumePatrol();
 
-    void resumePatrol();
+  bool searchCancelled() const;
 
-    bool searchCancelled() const;
-
-    bool patrolResumed() const;
+  bool patrolResumed() const;
 
 private:
+  bool search_cancelled_;
 
-    bool search_cancelled_;
-
-    bool patrol_resumed_;
+  bool patrol_resumed_;
 };
 
 #endif

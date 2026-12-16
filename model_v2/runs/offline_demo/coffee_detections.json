@@ -1,0 +1,24 @@
+{
+  "frame_id": "camera_color_optical_frame",
+  "count": 2,
+  "detections": [
+    {
+      "class_id": 41,
+      "class_name": "target_41",
+      "confidence": 0.7301,
+      "bbox_center_x": 0.5534,
+      "bbox_center_y": 0.573,
+      "bbox_width": 0.5372,
+      "bbox_height": 0.5483
+    },
+    {
+      "class_id": 60,
+      "class_name": "target_60",
+      "confidence": 0.5195,
+      "bbox_center_x": 0.4972,
+      "bbox_center_y": 0.4984,
+      "bbox_width": 0.9909,
+      "bbox_height": 0.9877
+    }
+  ]
+}

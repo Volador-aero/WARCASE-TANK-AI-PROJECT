@@ -5,10 +5,9 @@
 class ReacquisitionManager
 {
 public:
+  ReacquisitionManager();
 
-    ReacquisitionManager();
-
-    bool detectReacquisition(
-        const messages::msg::TargetHistory& history,
-        uint32_t target_id);
+  bool detectReacquisition(
+    const messages::msg::TargetHistory & history,
+    uint32_t target_id);
 };

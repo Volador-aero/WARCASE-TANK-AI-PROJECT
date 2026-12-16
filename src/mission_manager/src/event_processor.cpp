@@ -6,7 +6,7 @@ EventProcessor::EventProcessor()
 
 messages::msg::SystemEvent
 EventProcessor::processEvent(
-    const messages::msg::SystemEvent & event)
+  const messages::msg::SystemEvent & event)
 {
-    return event;
+  return event;
 }

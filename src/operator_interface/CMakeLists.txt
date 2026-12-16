@@ -31,6 +31,18 @@ ament_target_dependencies(
   messages
 )
 
+add_executable(
+  target_selection_publisher
+  src/target_selection_publisher.cpp
+)
+
+ament_target_dependencies(
+  target_selection_publisher
+  rclcpp
+  std_msgs
+  messages
+)
+
 if(BUILD_TESTING)
   find_package(ament_lint_auto REQUIRED)
 
@@ -46,6 +58,7 @@ endif()
 install(
   TARGETS
     operator_interface_node
+    target_selection_publisher
   DESTINATION lib/${PROJECT_NAME}
 )
 

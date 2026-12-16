@@ -11,27 +11,25 @@
 class HealthManager
 {
 public:
+  explicit HealthManager(
+    rclcpp::Node::SharedPtr node);
 
-    explicit HealthManager(
-        rclcpp::Node::SharedPtr node);
+  void publishHealth();
 
-    void publishHealth();
-
-    void publishHeartbeat();
+  void publishHeartbeat();
 
 private:
+  rclcpp::Node::SharedPtr node_;
 
-    rclcpp::Node::SharedPtr node_;
+  rclcpp::Publisher<
+    messages::msg::HealthStatus>::SharedPtr
+    health_publisher_;
 
-    rclcpp::Publisher<
-        messages::msg::HealthStatus>::SharedPtr
-        health_publisher_;
+  rclcpp::Publisher<
+    messages::msg::Heartbeat>::SharedPtr
+    heartbeat_publisher_;
 
-    rclcpp::Publisher<
-        messages::msg::Heartbeat>::SharedPtr
-        heartbeat_publisher_;
-
-    uint64_t sequence_number_;
+  uint64_t sequence_number_;
 };
 
 #endif

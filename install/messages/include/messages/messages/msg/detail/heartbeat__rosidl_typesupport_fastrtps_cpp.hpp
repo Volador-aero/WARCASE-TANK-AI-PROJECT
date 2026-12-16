@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/build/messages/rosidl_typesupport_fastrtps_cpp/messages/msg/detail/heartbeat__rosidl_typesupport_fastrtps_cpp.hpp

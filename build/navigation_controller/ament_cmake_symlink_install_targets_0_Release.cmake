@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/adhithyan/tank_ai_ws/build/navigation_controller/navigation_controller_node" "TARGETS" "navigation_controller_node" "DESTINATION" "lib/navigation_controller")

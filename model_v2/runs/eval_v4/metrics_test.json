@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "conf": 0.25,
+  "iou": 0.45,
+  "pt": {
+    "precision": 0.9878,
+    "recall": 0.9423,
+    "f1": 0.9645,
+    "mAP50": 0.9387,
+    "mAP50_95": 0.8034,
+    "save_dir": "/home/nidhin/tank_ai_ws/model_v2/runs/eval_v4/pt_test"
+  },
+  "onnx": {
+    "precision": 0.9725,
+    "recall": 0.9377,
+    "f1": 0.9548,
+    "mAP50": 0.9374,
+    "mAP50_95": 0.7986,
+    "save_dir": "/home/nidhin/tank_ai_ws/model_v2/runs/eval_v4/onnx_test"
+  },
+  "pt_vs_onnx_mAP50_diff": 0.0013,
+  "parity_passed": true
+}

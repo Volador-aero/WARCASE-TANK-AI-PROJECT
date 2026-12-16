@@ -1,0 +1,24 @@
+{
+  "frame_id": "camera_color_optical_frame",
+  "count": 2,
+  "detections": [
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.7827,
+      "bbox_center_x": 0.2313,
+      "bbox_center_y": 0.4511,
+      "bbox_width": 0.2698,
+      "bbox_height": 0.2462
+    },
+    {
+      "class_id": 0,
+      "class_name": "tank",
+      "confidence": 0.7745,
+      "bbox_center_x": 0.7108,
+      "bbox_center_y": 0.4723,
+      "bbox_width": 0.2927,
+      "bbox_height": 0.3519
+    }
+  ]
+}

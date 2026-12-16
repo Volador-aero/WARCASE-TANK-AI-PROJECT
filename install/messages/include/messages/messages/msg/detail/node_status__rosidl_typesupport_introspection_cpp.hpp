@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/build/messages/rosidl_typesupport_introspection_cpp/messages/msg/detail/node_status__rosidl_typesupport_introspection_cpp.hpp

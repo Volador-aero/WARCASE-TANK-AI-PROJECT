@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/src/messages/msg/HealthStatus.msg

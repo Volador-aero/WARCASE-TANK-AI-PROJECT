@@ -1,1 +1,0 @@
-/home/adhithyan/tank_ai_ws/src/detector/launch/detector.launch.py

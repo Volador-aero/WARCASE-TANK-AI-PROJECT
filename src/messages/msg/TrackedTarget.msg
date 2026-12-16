@@ -24,3 +24,8 @@ string sensor_source
 float32 thermal_confidence
 float32 segmentation_confidence
 float32 damage_probability
+uint32 consecutive_misses
+float32 bbox_center_x
+float32 bbox_center_y
+float32 bbox_width
+float32 bbox_height

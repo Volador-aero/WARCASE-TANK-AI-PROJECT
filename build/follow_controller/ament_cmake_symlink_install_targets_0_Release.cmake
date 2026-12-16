@@ -1,1 +1,0 @@
-ament_cmake_symlink_install_targets("TARGET_FILES" "/home/adhithyan/tank_ai_ws/build/follow_controller/follow_controller_node" "TARGETS" "follow_controller_node" "DESTINATION" "lib/follow_controller")
